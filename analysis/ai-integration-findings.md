@@ -33,3 +33,13 @@ The next source step is to add a stationary-tap recognizer that snapshots the fi
 
 ## Build status
 Source analysis only. No modified SWF or APK has been produced. The cloud backend prototype is separate and not yet connected to the game.
+
+
+## NPC tap event implementation trace (verified from decompiled source)
+
+- `TouchInput(cyc)` is an empty method and is called only for the touch-controlled character when `pControl[cyc] == 2`. It is not a general-purpose tap callback.
+- `TouchRelease(e)` is the first central point that receives the released finger's final `stageX` / `stageY`. It identifies the matching touch slot, then clears `cTouch[slot]`. A tap recognizer must evaluate the release coordinates before that clear.
+- `TouchBegin(e)` records the initial stage coordinates in `cTouchSX/SY`; `TouchMove(e)` updates `cTouchX/Y`. A safe recognizer can compare release coordinates with the start coordinates and reject movement beyond a small threshold. It must also reject multi-touch/pinch and promo/menu states.
+- `FindGestures()` uses large movement thresholds (50–100 stage units) for existing gestures. The NPC tap threshold should be independent and substantially smaller; otherwise a short drag could be mistaken for a tap.
+- `TouchingBody()` is currently used in a combat-impact path, not in touch handling. Its two branches mix transformed limb coordinates with character coordinates, so directly passing raw touch coordinates into it has not yet been proven correct for every camera zoom/state. The coordinate transform must be validated before wiring it into release handling.
+- Therefore no NPC selection code has been inserted yet. The next safe source change is a standalone hit-test helper with a verified stage-to-world conversion, followed by wiring it into `TouchRelease()`; do not modify `TouchInput()` or the existing gesture arrays as a shortcut.
