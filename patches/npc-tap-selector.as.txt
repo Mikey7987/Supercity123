@@ -1,0 +1,68 @@
+// Super City NPC tap selector — source patch candidate
+// Target: scripts/scripts/Game_fla/MainTimeline.as
+//
+// Coordinate rule verified from ZoomedX/ZoomedY:
+// worldX = stageX / camZoom - camX
+// worldY = stageY / camZoom - camY
+//
+// This helper deliberately does not call TouchingBody(), because that method
+// mixes stage-space and world-space comparisons in its non-combatant branch.
+
+public function FindTappedNPC(stageX:Number, stageY:Number, playerSlot:int) : int
+{
+   var worldX:Number = NaN;
+   var worldY:Number = NaN;
+   var candidate:int = 0;
+   var candidateCount:int = 0;
+   var v:int = 0;
+   var left:Number = NaN;
+   var right:Number = NaN;
+   var top:Number = NaN;
+   var bottom:Number = NaN;
+   var pad:Number = 0;
+
+   if(this.camZoom <= 0 || this.matchPromo != 0)
+   {
+      return 0;
+   }
+
+   worldX = this.ZoomedX(stageX);
+   worldY = this.ZoomedY(stageY);
+
+   for(v = 1; v <= this.no_plays; ++v)
+   {
+      if(v != playerSlot && this.pActive[v] > 1 && this.pControl[v] == 0 && this.pDead[v] == 0)
+      {
+         pad = 24 * this.pScale[v] / 100;
+         left = Math.min(this.pLimb[v][3].x,this.pLimb[v][5].x) - pad;
+         right = Math.max(this.pLimb[v][3].x,this.pLimb[v][5].x) + pad;
+         top = this.pLimb[v][3].y - 24 * this.pScale[v] / 100;
+         bottom = this.pY[v] + 18 * this.pScale[v] / 100;
+
+         if(worldX >= left && worldX <= right && worldY >= top && worldY <= bottom)
+         {
+            candidate = v;
+            candidateCount += 1;
+         }
+      }
+   }
+
+   // Avoid selecting an arbitrary NPC when sprites overlap.
+   if(candidateCount == 1)
+   {
+      return candidate;
+   }
+   return 0;
+}
+
+// TouchRelease integration requirements (not auto-applied):
+// 1. Find the matching cTouch slot and retain it in a local variable.
+// 2. Before clearing cTouch[slot], require matchPromo == 0 and the active
+//    gameplay screen; reject if either start/end delta exceeds 12 stage units.
+// 3. Reject if a second touch is active or if cPinch != 0.
+// 4. Call FindTappedNPC(e.stageX, e.stageY, matchPlayer) only after those
+//    checks. The caller must open a chat overlay; this selector alone does not.
+// 5. Keep the existing touch-slot clear behavior unchanged for all other input.
+//
+// This is a candidate only. The active gameplay screen and the sprite bounds
+// need runtime validation before patching/recompiling the original SWF.
