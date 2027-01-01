@@ -21,6 +21,11 @@
 - Active in-world character slots are represented by `pActive[cyc]`; their persistent character identity is `pChar[cyc]`. `FindCharacter(char)` maps a persistent character ID back to a live slot.
 - This gives a verified starting point for screen-to-character proximity selection, but it is not yet a true sprite hitbox: the renderer applies limb offsets, scale, bounce, and animation. A production selector must account for those or use a conservative radius and reject ambiguous overlaps.
 
+## Verified NPC identity and display name
+- A live player/NPC slot is `cyc`; `pChar[cyc]` is the persistent character index used by the game's character database.
+- The game's display-name lookup is `charName[pChar[cyc]][pCostume[cyc]]` (costume/name variant 1 or 2). Existing game code uses this same lookup when populating the in-game name label.
+- Therefore the cloud request should send `npcId = pChar[slot]` and `npcName = charName[pChar[slot]][pCostume[slot]]`, not the temporary live slot number. This is important because live slots can change as characters enter or leave the scene.
+
 ## Implementation consequence
 The next source step is to add a stationary-tap recognizer that snapshots the first touch coordinates, rejects joystick/action-button regions and drags, converts the tap into the same camera/zoom coordinate space as the renderer, and selects the nearest active character only when the hit is unambiguous. Then the selected slot's `pChar` identity can be paired with the character name before the cloud request. The actual chat overlay and network integration remain separate work.
 
