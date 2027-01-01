@@ -15,8 +15,14 @@
 - Other `cClick` consumers are in promo dialogue, editor, setup, and menu screens. These cannot be reused as a world NPC selector.
 - There is no verified generic NPC-tap callback yet. A patch at `TouchInput()` alone would be wrong: it would miss the actual world hit-test and risks interfering with the control scheme.
 
+## Verified world-coordinate mapping
+- The character renderer places each character's root at `camX + pX[cyc]` and `camY + pY[cyc] - pBounce[cyc]`, then multiplies those coordinates by `camZoom`.
+- The same camera-space convention is already used by the touch gesture helper `NearestPoint()` (`camX + pX[1]`, `camY + pY[1] - 75`).
+- Active in-world character slots are represented by `pActive[cyc]`; their persistent character identity is `pChar[cyc]`. `FindCharacter(char)` maps a persistent character ID back to a live slot.
+- This gives a verified starting point for screen-to-character proximity selection, but it is not yet a true sprite hitbox: the renderer applies limb offsets, scale, bounce, and animation. A production selector must account for those or use a conservative radius and reject ambiguous overlaps.
+
 ## Implementation consequence
-The next necessary source step is to inspect the main gameplay frame/update routine and its world character rendering/hit-test structures, then build a dedicated stationary-tap recognizer using world coordinates and active-character bounds. Only after that can a reliable NPC ID/name be sent to the cloud chat service.
+The next source step is to add a stationary-tap recognizer that snapshots the first touch coordinates, rejects joystick/action-button regions and drags, converts the tap into the same camera/zoom coordinate space as the renderer, and selects the nearest active character only when the hit is unambiguous. Then the selected slot's `pChar` identity can be paired with the character name before the cloud request. The actual chat overlay and network integration remain separate work.
 
 ## Build status
 Source analysis only. No modified SWF or APK has been produced. The cloud backend prototype is separate and not yet connected to the game.
