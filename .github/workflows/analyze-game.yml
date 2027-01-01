@@ -109,7 +109,7 @@ jobs:
               report.append("=" * 78)
               report.append("FULL METHOD BODIES")
               for name in wanted:
-                  m = re.search(r"public function\\s+" + re.escape(name) + r"\\s*\\([^)]*\\)\\s*:\\s*[^\\n{]+\\{", src)
+                  m = re.search(r"public function\s+" + re.escape(name) + r"\s*\([^)]*\)\s*:\s*[^\n{]+\{", src)
                   if not m:
                       report.append(f"METHOD NOT FOUND: {name}")
                       continue
