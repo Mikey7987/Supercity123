@@ -1,0 +1,4167 @@
+SUPER CITY — NPC INTERACTION INVESTIGATION
+ActionScript files scanned: 583
+
+SOURCE FILE INVENTORY (first 300)
+scripts/Agony01.as
+scripts/Agony02.as
+scripts/Agony03.as
+scripts/AircraftAtmos.as
+scripts/AlarmLoop.as
+scripts/AmericanFootball.as
+scripts/AnnounceSound.as
+scripts/AppleFood.as
+scripts/ArrowClip.as
+scripts/ArrowImpact.as
+scripts/ArrowRelease.as
+scripts/ArrowString.as
+scripts/Axe.as
+scripts/BGClip.as
+scripts/BackArrow.as
+scripts/BackSound.as
+scripts/Backpack.as
+scripts/BagImpact.as
+scripts/BagRustle.as
+scripts/BallSound.as
+scripts/BananaFood.as
+scripts/Barrel.as
+scripts/BaseballBat.as
+scripts/Basketball.as
+scripts/BasketballNet.as
+scripts/BathAtmos.as
+scripts/BeachAtmos.as
+scripts/Bed.as
+scripts/BeerBottle.as
+scripts/BendSound.as
+scripts/Bicep01.as
+scripts/Bicep02.as
+scripts/Bicep03.as
+scripts/Bicep04.as
+scripts/Bicep05.as
+scripts/Bicep06.as
+scripts/Bicep07.as
+scripts/Bicep08.as
+scripts/Bicep09.as
+scripts/Bicep10.as
+scripts/Bicep11.as
+scripts/Bicep12.as
+scripts/Bicep13.as
+scripts/Bicep14.as
+scripts/Bicep15.as
+scripts/Bicep16.as
+scripts/Bicep17.as
+scripts/Bicycle.as
+scripts/Blackout.as
+scripts/BladeImpact.as
+scripts/BleedSound.as
+scripts/BlockSound.as
+scripts/Body01.as
+scripts/Body02.as
+scripts/Body03.as
+scripts/Body04.as
+scripts/Body05.as
+scripts/Body06.as
+scripts/Body07.as
+scripts/Body08.as
+scripts/Body09.as
+scripts/Body10.as
+scripts/Body11.as
+scripts/Body12.as
+scripts/Body13.as
+scripts/Body14.as
+scripts/Body15.as
+scripts/Book.as
+scripts/BookImpact.as
+scripts/BottleImpact.as
+scripts/Bow.as
+scripts/BrassKnucks.as
+scripts/Briefcase.as
+scripts/Broom.as
+scripts/BrowseSound.as
+scripts/BulletClip.as
+scripts/BurgerFood.as
+scripts/Buttons.as
+scripts/CafeAtmos.as
+scripts/Cage.as
+scripts/CageFront.as
+scripts/CageSide.as
+scripts/CalibratorDeck.as
+scripts/CameraWeapon.as
+scripts/Cane.as
+scripts/CaneImpact.as
+scripts/CapeSound.as
+scripts/CardboardBox.as
+scripts/CarrotFood.as
+scripts/CashIcon.as
+scripts/CashProp.as
+scripts/CashSound.as
+scripts/CastTabs.as
+scripts/CaveAtmos.as
+scripts/CellDoorSound.as
+scripts/ChairImpact.as
+scripts/ChairWeapon.as
+scripts/ChickenFood.as
+scripts/ChocFood.as
+scripts/ChokeSound.as
+scripts/ChristmasTree.as
+scripts/Cigarette.as
+scripts/CityAtmos.as
+scripts/ClickSound.as
+scripts/CoconutFood.as
+scripts/Coffin.as
+scripts/CokeCan.as
+scripts/ComicFont.as
+scripts/CommercialBreak.as
+scripts/ComputerDesk.as
+scripts/ComputerTable.as
+scripts/ControlsLegend.as
+scripts/CopyArrow.as
+scripts/CornFood.as
+scripts/Crate.as
+scripts/Crossover.as
+scripts/Crutch.as
+scripts/CrySound.as
+scripts/Crystal.as
+scripts/DPad.as
+scripts/Death01.as
+scripts/Death02.as
+scripts/Death03.as
+scripts/DecreaseSound.as
+scripts/Desk.as
+scripts/DigitalFont.as
+scripts/DoorSound.as
+scripts/Drumkit.as
+scripts/Dumbbell.as
+scripts/EatSound.as
+scripts/EditorBG.as
+scripts/EditorTabs.as
+scripts/ElevatorSound.as
+scripts/EmptyClip.as
+scripts/EngineSound.as
+scripts/ExpireSound.as
+scripts/ExplodeSound.as
+scripts/Explosive.as
+scripts/Extinguisher.as
+scripts/FGClip.as
+scripts/FacebookLogo.as
+scripts/FallEffect.as
+scripts/FemAgony01.as
+scripts/FemAgony02.as
+scripts/FemAgony03.as
+scripts/FemChoke.as
+scripts/FemCry.as
+scripts/FemDeath01.as
+scripts/FemDeath02.as
+scripts/FemDeath03.as
+scripts/FemPain01.as
+scripts/FemPain02.as
+scripts/FemPain03.as
+scripts/FemPain04.as
+scripts/FemPain05.as
+scripts/FemRelief.as
+scripts/FireLoop.as
+scripts/FishFood.as
+scripts/FlameThrower.as
+scripts/FlightSound.as
+scripts/FoldChair.as
+scripts/FoodImpact.as
+scripts/Football.as
+scripts/Forearm01.as
+scripts/Forearm02.as
+scripts/Forearm03.as
+scripts/Forearm04.as
+scripts/Forearm05.as
+scripts/Forearm06.as
+scripts/Forearm07.as
+scripts/Forearm08.as
+scripts/Forearm09.as
+scripts/Fork.as
+scripts/FreezeRay.as
+scripts/GameInputControlName.as
+scripts/GameLogo.as
+scripts/Game_fla/MainTimeline.as
+scripts/Gift.as
+scripts/GlassPane.as
+scripts/GolfClub.as
+scripts/GrapesFood.as
+scripts/Grenade.as
+scripts/GroundExplosion.as
+scripts/GroundTunnel.as
+scripts/GrowSound.as
+scripts/GuideDeck.as
+scripts/GuideKeys.as
+scripts/GuitarImpact.as
+scripts/GuitarNote01.as
+scripts/GuitarNote02.as
+scripts/GuitarNote03.as
+scripts/GuitarWeapon.as
+scripts/GulpSound.as
+scripts/Gun.as
+scripts/GunImpact.as
+scripts/GunShot.as
+scripts/HairClip.as
+scripts/HallAtmos.as
+scripts/HamFood.as
+scripts/Hammer.as
+scripts/HammerImpact.as
+scripts/Hand01.as
+scripts/Hand02.as
+scripts/Hand03.as
+scripts/Hand04.as
+scripts/Hand05.as
+scripts/Hand06.as
+scripts/Hand07.as
+scripts/Hand08.as
+scripts/HardFall.as
+scripts/Head01.as
+scripts/Head02.as
+scripts/Head03.as
+scripts/Head04.as
+scripts/Head05.as
+scripts/Head06.as
+scripts/Head07.as
+scripts/Head08.as
+scripts/Head09.as
+scripts/Head10.as
+scripts/Head100.as
+scripts/Head101.as
+scripts/Head102.as
+scripts/Head103.as
+scripts/Head104.as
+scripts/Head105.as
+scripts/Head106.as
+scripts/Head107.as
+scripts/Head108.as
+scripts/Head109.as
+scripts/Head11.as
+scripts/Head110.as
+scripts/Head111.as
+scripts/Head112.as
+scripts/Head113.as
+scripts/Head114.as
+scripts/Head115.as
+scripts/Head116.as
+scripts/Head117.as
+scripts/Head118.as
+scripts/Head119.as
+scripts/Head12.as
+scripts/Head120.as
+scripts/Head121.as
+scripts/Head122.as
+scripts/Head123.as
+scripts/Head124.as
+scripts/Head13.as
+scripts/Head14.as
+scripts/Head15.as
+scripts/Head16.as
+scripts/Head17.as
+scripts/Head18.as
+scripts/Head19.as
+scripts/Head20.as
+scripts/Head21.as
+scripts/Head22.as
+scripts/Head23.as
+scripts/Head24.as
+scripts/Head25.as
+scripts/Head26.as
+scripts/Head27.as
+scripts/Head28.as
+scripts/Head29.as
+scripts/Head30.as
+scripts/Head31.as
+scripts/Head32.as
+scripts/Head33.as
+scripts/Head34.as
+scripts/Head35.as
+scripts/Head36.as
+scripts/Head37.as
+scripts/Head38.as
+scripts/Head39.as
+scripts/Head40.as
+scripts/Head41.as
+scripts/Head42.as
+scripts/Head43.as
+scripts/Head44.as
+scripts/Head45.as
+scripts/Head46.as
+scripts/Head47.as
+scripts/Head48.as
+scripts/Head49.as
+scripts/Head50.as
+scripts/Head51.as
+scripts/Head52.as
+scripts/Head53.as
+scripts/Head54.as
+scripts/Head55.as
+scripts/Head56.as
+scripts/Head57.as
+scripts/Head58.as
+scripts/Head59.as
+scripts/Head60.as
+scripts/Head61.as
+scripts/Head62.as
+scripts/Head63.as
+scripts/Head64.as
+scripts/Head65.as
+
+==============================================================================
+TERM: MakeSpeech | matches: 561
+--- scripts/Game_fla/MainTimeline.as:64829 ---
+64821:                      this.v = this.pFoc[this.promoFoc];
+64822:                   }
+64823:                   else
+64824:                   {
+64825:                      this.v = 0;
+64826:                   }
+64827:                   if(this.screen == 50)
+64828:                   {
+64829:                      this.MakeSpeech(this.promoFoc,this.v,expression,0);
+64830:                   }
+64831:                   if(this.screen != 50)
+64832:                   {
+64833:                      this.MakeSpeech(this.matchPlayer,this.negVisitor,expression,0);
+64834:                   }
+64835:                }
+64836:                else
+64837:                {
+64838:                   if(this.optGamepad > 0 || this.optDevice <= 1)
+64839:                   {
+64840:                      if(this.foc == 1)
+64841:                      {
+--- scripts/Game_fla/MainTimeline.as:64833 ---
+64825:                      this.v = 0;
+64826:                   }
+64827:                   if(this.screen == 50)
+64828:                   {
+64829:                      this.MakeSpeech(this.promoFoc,this.v,expression,0);
+64830:                   }
+64831:                   if(this.screen != 50)
+64832:                   {
+64833:                      this.MakeSpeech(this.matchPlayer,this.negVisitor,expression,0);
+64834:                   }
+64835:                }
+64836:                else
+64837:                {
+64838:                   if(this.optGamepad > 0 || this.optDevice <= 1)
+64839:                   {
+64840:                      if(this.foc == 1)
+64841:                      {
+64842:                         this.pEyes[this.promoFoc] = 3;
+64843:                      }
+64844:                      if(this.foc == 2)
+64845:                      {
+--- scripts/Game_fla/MainTimeline.as:65442 ---
+65434:             {
+65435:                this.satisfied = 0;
+65436:             }
+65437:          }
+65438:          while(this.its < 100 && this.satisfied == 0);
+65439:          return v;
+65440:       }
+65441:       
+65442:       public function MakeSpeech(cyc:int, v:int, expression:int, gesture:int) : *
+65443:       {
+65444:          if(cyc > 0)
+65445:          {
+65446:             this.promoFoc = cyc;
+65447:             this.pSpeaking[cyc] = 1;
+65448:             if(expression > 0)
+65449:             {
+65450:                this.pEyes[cyc] = expression;
+65451:             }
+65452:             trace("P" + cyc + " making speech to P" + v + " with promoGesture=" + this.promoGesture + " pTaunt=" + this.pTaunt[cyc]);
+65453:             if(gesture == 0 && this.promoGesture != 0 && this.pTaunt[cyc] < 2)
+65454:             {
+--- scripts/Game_fla/MainTimeline.as:66522 ---
+66514:          if(this.matchPromo == 101)
+66515:          {
+66516:             if(this.negStage == 0 && this.promoPage == 1 && this.promoTim <= 0)
+66517:             {
+66518:                this.promoFoc = this.promoActor[2];
+66519:             }
+66520:             if(this.promoPage == 1 && this.promoTim > 0)
+66521:             {
+66522:                this.MakeSpeech(this.promoActor[2],this.promoActor[1],1,0);
+66523:                this.promoLineA = "Hey, " + this.promoName[1] + ", what\'s your problem?";
+66524:                this.promoLineB = "Don\'t touch me unless you want a fight!";
+66525:                if(this.promoTim >= 50 && this.promoReact < this.promoPage)
+66526:                {
+66527:                   this.ChangeStat(this.promoChar[1],1,-this.Rnd(0,1));
+66528:                   this.ChangeRelationship(this.promoChar[2],this.promoChar[1],-1);
+66529:                   this.pMind[this.matchPlayer] -= 250;
+66530:                   this.promoReact = this.promoPage;
+66531:                }
+66532:             }
+66533:             if(this.promoPage > 1 && this.promoTim > 0)
+66534:             {
+--- scripts/Game_fla/MainTimeline.as:66550 ---
+66542:                this.DisplayPhoto(this.promoChar[3]);
+66543:             }
+66544:             if(this.promoPage == 1 && this.promoTim <= 0)
+66545:             {
+66546:                this.promoFoc = this.promoActor[2];
+66547:             }
+66548:             if(this.promoPage == 1 && this.promoTim > 0)
+66549:             {
+66550:                this.MakeSpeech(this.promoActor[2],this.promoActor[1],1,0);
+66551:                this.promoLineA = "Hey, " + this.promoName[1] + ", watch who you mess with!";
+66552:                this.promoLineB = this.promoName[3] + " happens to be a friend of mine...";
+66553:                if(this.promoTim >= 50 && this.promoReact < this.promoPage)
+66554:                {
+66555:                   this.ChangeStat(this.promoChar[1],1,-this.Rnd(0,1));
+66556:                   this.ChangeRelationship(this.promoChar[2],this.promoChar[1],-11);
+66557:                   this.pMind[this.matchPlayer] -= 250;
+66558:                   this.promoReact = this.promoPage;
+66559:                }
+66560:             }
+66561:             if(this.promoPage > 1 && this.promoTim > 0)
+66562:             {
+--- scripts/Game_fla/MainTimeline.as:66575 ---
+66567:          {
+66568:             this.w = this.charPromoVariable[this.promoChar[2]] - 1000;
+66569:             if(this.negStage == 0 && this.promoPage == 1 && this.promoTim <= 0)
+66570:             {
+66571:                this.promoFoc = this.promoActor[2];
+66572:             }
+66573:             if(this.negStage == 0 && this.promoTim > 0 && this.promoPage == 1)
+66574:             {
+66575:                this.MakeSpeech(this.promoActor[2],this.promoActor[1],1,186);
+66576:                this.promoLineA = "Hey, " + this.promoName[1] + ", that\'s MY " + this.weapName[this.stock_weapType[this.w]].toLowerCase() + "!";
+66577:                this.promoLineB = "Give me it back or I\'ll show you what it\'s for!";
+66578:             }
+66579:             if(this.negStage == 0 && this.promoTim > 0 && this.promoPage > 1)
+66580:             {
+66581:                this.NextStage(1);
+66582:             }
+66583:             this.optionA = "Sorry, you can have it back.";
+66584:             this.optionB = "No, it\'s mine now!";
+66585:             if(this.negStage == 1 && this.negVerdict > 0 && this.promoReact == 0)
+66586:             {
+66587:                if(this.pAnim[this.promoActor[1]] == 0 || this.pAnim[this.promoActor[1]] == 10)
+--- scripts/Game_fla/MainTimeline.as:66599 ---
+66591:                else
+66592:                {
+66593:                   this.DropWeapon(this.promoActor[1],1000);
+66594:                }
+66595:                this.promoReact = 1;
+66596:             }
+66597:             if(this.negStage == 2 && this.promoTim > 0 && this.promoPage == 1 && this.negVerdict > 0)
+66598:             {
+66599:                this.MakeSpeech(this.promoActor[2],this.promoActor[1],1,0);
+66600:                this.promoLineA = "That\'s right. Give me what\'s mine before I";
+66601:                this.promoLineB = "take something even more valuable from YOU!";
+66602:                if(this.promoReact < this.promoPage)
+66603:                {
+66604:                   this.ChangeStat(this.promoChar[1],1,-this.Rnd(0,1));
+66605:                   this.promoReact = this.promoPage;
+66606:                }
+66607:                if(this.pControl[this.promoActor[2]] == 0 && this.pHolding[this.promoActor[2]] == 0)
+66608:                {
+66609:                   this.pAgenda[this.promoActor[2]] = 4;
+66610:                   this.pPickUp[this.promoActor[2]] = 100 + this.FindWeapon(this.w);
+66611:                }
+--- scripts/Game_fla/MainTimeline.as:66616 ---
+66608:                {
+66609:                   this.pAgenda[this.promoActor[2]] = 4;
+66610:                   this.pPickUp[this.promoActor[2]] = 100 + this.FindWeapon(this.w);
+66611:                }
+66612:                this.pAnger[this.promoActor[2]] = 0;
+66613:             }
+66614:             if(this.negStage == 2 && this.promoTim > 0 && this.promoPage == 1 && this.negVerdict < 0)
+66615:             {
+66616:                this.MakeSpeech(this.promoActor[2],this.promoActor[1],1,-8);
+66617:                this.promoLineA = "Well you better know how to use it because";
+66618:                this.promoLineB = "I\'m gonna beat on you until you give it up!";
+66619:                this.pAnger[this.promoActor[2]] = this.promoActor[1];
+66620:                if(this.promoReact < this.promoPage)
+66621:                {
+66622:                   this.promoReact = this.promoPage;
+66623:                   if(this.GetRelationship(this.promoChar[2],this.promoChar[1],this.charCostume[this.promoChar[1]]) > -11)
+66624:                   {
+66625:                      this.ChangeRelationship(this.promoChar[2],this.promoChar[1],-11);
+66626:                   }
+66627:                }
+66628:             }
+--- scripts/Game_fla/MainTimeline.as:66651 ---
+66643:                this.DisplayPhoto(this.promoChar[3]);
+66644:             }
+66645:             if(this.promoPage == 1 && this.promoTim <= 0)
+66646:             {
+66647:                this.promoFoc = this.promoActor[2];
+66648:             }
+66649:             if(this.promoPage == 1 && this.promoTim > 0)
+66650:             {
+66651:                this.MakeSpeech(this.promoActor[2],this.promoActor[1],1,-8);
+66652:                this.promoLineA = "Hey, " + this.promoName[3] + " almost died because of you!";
+66653:                this.promoLineB = "Maybe it\'s YOU that needs to be taken out...";
+66654:                if(this.promoTim >= 50 && this.promoReact < this.promoPage)
+66655:                {
+66656:                   this.ChangeRelationship(this.promoChar[2],this.promoChar[3],1);
+66657:                   if(this.GetRelationship(this.promoChar[2],this.promoChar[1],this.charCostume[this.promoChar[1]]) > -11)
+66658:                   {
+66659:                      this.ChangeRelationship(this.promoChar[2],this.promoChar[1],-11);
+66660:                   }
+66661:                   this.promoReact = this.promoPage;
+66662:                }
+66663:             }
+--- scripts/Game_fla/MainTimeline.as:66682 ---
+66674:                this.DisplayPhoto(this.promoChar[3]);
+66675:             }
+66676:             if(this.promoPage == 1 && this.promoTim <= 0)
+66677:             {
+66678:                this.promoFoc = this.promoActor[2];
+66679:             }
+66680:             if(this.promoPage == 1 && this.promoTim > 0)
+66681:             {
+66682:                this.MakeSpeech(this.promoActor[2],this.promoActor[1],1,-8);
+66683:                this.promoLineA = "Hey, " + this.promoName[1] + ", I saw what you did to " + this.promoName[3] + "!";
+66684:                this.promoLineB = "I\'ll make sure YOU suffer the same fate...";
+66685:                if(this.promoTim >= 50 && this.promoReact < this.promoPage)
+66686:                {
+66687:                   if(this.GetRelationship(this.promoChar[2],this.promoChar[1],this.charCostume[this.promoChar[1]]) > -11)
+66688:                   {
+66689:                      this.ChangeRelationship(this.promoChar[2],this.promoChar[1],-11);
+66690:                   }
+66691:                   this.promoReact = this.promoPage;
+66692:                }
+66693:             }
+66694:             if(this.promoPage > 1 && this.promoTim > 0)
+--- scripts/Game_fla/MainTimeline.as:66708 ---
+66700:          if(this.matchPromo == 106)
+66701:          {
+66702:             if(this.promoPage == 1 && this.promoTim <= 0)
+66703:             {
+66704:                this.promoFoc = this.promoActor[2];
+66705:             }
+66706:             if(this.promoPage == 1 && this.promoTim > 0)
+66707:             {
+66708:                this.MakeSpeech(this.promoActor[2],this.promoActor[1],1,-16);
+66709:                this.promoLineA = "Hey, " + this.promoName[1] + ", you could have killed me! You";
+66710:                this.promoLineB = "should have finished the job before I get YOU!";
+66711:                if(this.promoTim >= 50 && this.promoReact < this.promoPage)
+66712:                {
+66713:                   if(this.GetRelationship(this.promoChar[2],this.promoChar[1],this.charCostume[this.promoChar[1]]) > -11)
+66714:                   {
+66715:                      this.ChangeRelationship(this.promoChar[2],this.promoChar[1],-11);
+66716:                   }
+66717:                   this.promoReact = this.promoPage;
+66718:                }
+66719:             }
+66720:             if(this.promoPage > 1 && this.promoTim > 0)
+--- scripts/Game_fla/MainTimeline.as:66734 ---
+66726:          if(this.matchPromo == 107)
+66727:          {
+66728:             if(this.promoPage == 1 && this.promoTim <= 0)
+66729:             {
+66730:                this.promoFoc = this.promoActor[2];
+66731:             }
+66732:             if(this.promoPage == 1 && this.promoTim > 0)
+66733:             {
+66734:                this.MakeSpeech(this.promoActor[2],this.promoActor[1],3,92);
+66735:                this.promoLineA = "Sorry, " + this.promoName[1] + ", I didn\'t mean for anybody to get hurt!";
+66736:                this.promoLineB = "I was just so angry that things got out of control...";
+66737:                if(this.promoTim >= 50 && this.promoReact < this.promoPage)
+66738:                {
+66739:                   this.ChangeStat(this.promoChar[1],1,this.Rnd(0,1));
+66740:                   this.charRelationship[this.promoChar[2]][this.promoChar[1]] = 0;
+66741:                   this.pAnger[this.promoActor[2]] = 0;
+66742:                   this.pMind[this.matchPlayer] += 250;
+66743:                   this.promoReact = this.promoPage;
+66744:                }
+66745:             }
+66746:             if(this.promoPage > 1 && this.promoTim > 0)
+--- scripts/Game_fla/MainTimeline.as:66760 ---
+66752:          {
+66753:             this.g = this.charGender[this.promoChar[3]];
+66754:             if(this.negStage == 0 && this.promoPage == 1 && this.promoTim == 0)
+66755:             {
+66756:                this.DisplayPhoto(this.promoChar[3]);
+66757:             }
+66758:             if(this.negStage == 0 && this.promoTim > 0 && this.promoPage == 1)
+66759:             {
+66760:                this.MakeSpeech(this.promoActor[2],this.promoActor[1],1,-5);
+66761:                this.promoLineA = "Help me, " + this.promoName[1] + "! I\'m not";
+66762:                this.promoLineB = "sure I can handle " + this.promoName[3] + "...";
+66763:             }
+66764:             if(this.negStage == 0 && this.promoTim > 0 && this.promoPage > 1)
+66765:             {
+66766:                this.NextStage(1);
+66767:             }
+66768:             this.optionA = "OK, I\'ll deal with " + this.promoName[3] + ".";
+66769:             this.optionB = "No, fight your own battles!";
+66770:             if(this.negStage == 2 && this.promoTim > 0 && this.promoPage == 1 && this.negVerdict > 0)
+66771:             {
+66772:                this.MakeSpeech(this.promoActor[2],this.promoActor[1],3,-5);
+--- scripts/Game_fla/MainTimeline.as:66772 ---
+66764:             if(this.negStage == 0 && this.promoTim > 0 && this.promoPage > 1)
+66765:             {
+66766:                this.NextStage(1);
+66767:             }
+66768:             this.optionA = "OK, I\'ll deal with " + this.promoName[3] + ".";
+66769:             this.optionB = "No, fight your own battles!";
+66770:             if(this.negStage == 2 && this.promoTim > 0 && this.promoPage == 1 && this.negVerdict > 0)
+66771:             {
+66772:                this.MakeSpeech(this.promoActor[2],this.promoActor[1],3,-5);
+66773:                this.promoLineA = "The cavalry has arrived!";
+66774:                this.promoLineB = "Let\'s get " + this.Him[this.g].toLowerCase() + " together...";
+66775:                if(this.promoReact < this.promoPage)
+66776:                {
+66777:                   if(this.GetRelationship(this.promoChar[1],this.promoChar[3],this.charCostume[this.promoChar[3]]) > -11)
+66778:                   {
+66779:                      this.ChangeRelationship(this.promoChar[1],this.promoChar[3],-11);
+66780:                   }
+66781:                   this.ChangeRelationship(this.promoChar[1],this.promoChar[2],1);
+66782:                   this.promoReact = this.promoPage;
+66783:                }
+66784:                this.pAnger[this.promoActor[3]] = this.promoActor[1];
+--- scripts/Game_fla/MainTimeline.as:66790 ---
+66782:                   this.promoReact = this.promoPage;
+66783:                }
+66784:                this.pAnger[this.promoActor[3]] = this.promoActor[1];
+66785:                this.pAnger[this.promoActor[1]] = this.promoActor[3];
+66786:                this.pAnger[this.promoActor[2]] = this.promoActor[3];
+66787:             }
+66788:             if(this.negStage == 2 && this.promoTim > 0 && this.promoPage == 1 && this.negVerdict < 0)
+66789:             {
+66790:                this.MakeSpeech(this.promoActor[2],this.promoActor[1],1,-8);
+66791:                this.promoLineA = "Thanks for nothing, " + this.promoName[1] + "!";
+66792:                this.promoLineB = "I won\'t ever help YOU again either...";
+66793:                if(this.promoReact < this.promoPage)
+66794:                {
+66795:                   this.ChangeRelationship(this.promoChar[1],this.promoChar[2],-1);
+66796:                   this.ChangeRelationship(this.promoChar[1],this.promoChar[3],1);
+66797:                   this.pMind[this.matchPlayer] -= 500;
+66798:                   this.promoReact = this.promoPage;
+66799:                }
+66800:                this.pAnger[this.promoActor[2]] = this.promoActor[1];
+66801:                this.pAnger[this.promoActor[3]] = this.promoActor[2];
+66802:             }
+--- scripts/Game_fla/MainTimeline.as:66830 ---
+66822:                   this.charCostume[this.promoVariable] = 2;
+66823:                   this.DisplayPhoto(this.promoVariable);
+66824:                   this.charCostume[this.promoVariable] = 1;
+66825:                }
+66826:                this.promoReact = this.promoPage;
+66827:             }
+66828:             if(this.promoPage == 1 && this.promoTim > 0)
+66829:             {
+66830:                this.MakeSpeech(this.promoActor[2],this.promoActor[1],3,0);
+66831:                this.promoLineA = "Listen, " + this.promoName[1] + ", since we\'re on the same side";
+66832:                if(this.GetRelationship(this.promoChar[2],this.promoChar[1],this.charCostume[this.promoChar[1]]) > 0)
+66833:                {
+66834:                   this.promoLineA = "Listen, " + this.promoName[1] + ", since we\'re such good friends";
+66835:                }
+66836:                if(this.charCostume[this.promoChar[2]] == 2)
+66837:                {
+66838:                   this.promoLineB = "you ought to know my real identity is \'" + this.charName[this.promoChar[2]][1] + "\'.";
+66839:                }
+66840:                else
+66841:                {
+66842:                   this.promoLineB = "you ought to know I\'m the one behind \'" + this.charName[this.promoChar[2]][2] + "\'!";
+--- scripts/Game_fla/MainTimeline.as:66856 ---
+66848:                this.charKnowledge[this.promoChar[1]][this.promoChar[2]] = 1;
+66849:                this.matchPromo = 0;
+66850:             }
+66851:          }
+66852:          if(this.matchPromo == 110)
+66853:          {
+66854:             if(this.promoPage == 1 && this.promoTim > 0)
+66855:             {
+66856:                this.MakeSpeech(this.promoActor[2],this.promoActor[1],0,0);
+66857:                if(this.promoTeam[1] == 2)
+66858:                {
+66859:                   this.promoLineA = "Hey, " + this.promoName[1] + ", I understand you\'re a fellow";
+66860:                   this.promoLineB = "criminal? I\'m " + this.promoName[2] + " so I\'ll see you around!";
+66861:                }
+66862:                if(this.promoTeam[1] == 1)
+66863:                {
+66864:                   this.promoLineA = "Hey, " + this.promoName[1] + ", I understand you\'re a hero";
+66865:                   this.promoLineB = "as well? Nice to meet you! I\'m " + this.promoName[2] + ".";
+66866:                }
+66867:                if(this.promoTeam[1] == 0)
+66868:                {
+--- scripts/Game_fla/MainTimeline.as:66883 ---
+66875:                this.ChangeRelationship(this.promoChar[2],this.promoChar[1],1);
+66876:                this.matchPromo = 0;
+66877:             }
+66878:          }
+66879:          if(this.matchPromo == 111)
+66880:          {
+66881:             if(this.promoPage == 1 && this.promoTim > 0)
+66882:             {
+66883:                this.MakeSpeech(this.promoActor[2],this.promoActor[1],1,0);
+66884:                this.promoLineA = "We may be on the same side, " + this.promoName[1] + ", but";
+66885:                this.promoLineB = "that doesn\'t make us friends! Stay out of my way...";
+66886:             }
+66887:             if(this.promoPage > 1 && this.promoTim > 0)
+66888:             {
+66889:                this.ChangeRelationship(this.promoChar[2],this.promoChar[1],-1);
+66890:                this.pAnger[this.promoActor[2]] = this.promoActor[1];
+66891:                this.matchPromo = 0;
+66892:             }
+66893:          }
+66894:          if(this.matchPromo == 112)
+66895:          {
+
+==============================================================================
+TERM: LoadSpeechBubble | matches: 2
+--- scripts/Game_fla/MainTimeline.as:64578 ---
+64570:                this.ChangeAnim(v,0);
+64571:                this.pHP[v] = 0;
+64572:                this.pStagger[v] = this.pX[v] + this.pDir[cyc] * 150;
+64573:             }
+64574:          }
+64575:          return nearest;
+64576:       }
+64577:       
+64578:       public function LoadSpeechBubble() : void
+64579:       {
+64580:          this.gSpeech = new SpeechBubble();
+64581:          addChild(this.gSpeech);
+64582:          this.gSpeech.gotoAndStop(1);
+64583:          this.promoX = this.screenWidth / 2;
+64584:          this.promoY = 355 * this.resY;
+64585:          this.promoTX = this.promoX;
+64586:          if(this.optTV > 0)
+64587:          {
+64588:             this.promoY = 350 * this.resY;
+64589:          }
+64590:          this.gSpeech.x = this.screenWidth / 2;
+--- scripts/Game_fla/MainTimeline.as:90648 ---
+90640:          {
+90641:             this.LoadPools();
+90642:          }
+90643:          this.LoadBullets();
+90644:          if(this.optDisplays > 0)
+90645:          {
+90646:             this.LoadHealthMeter(this.matchPlayer,45 * this.resX,32 * this.resY);
+90647:          }
+90648:          this.LoadSpeechBubble();
+90649:          this.arenaAtmos = this.mapAtmos[this.gamLocation];
+90650:          this.LoadAtmos(this.arenaAtmos);
+90651:          this.PlayerCycle(-1);
+90652:          this.ItemCycle();
+90653:          this.WeaponCycle();
+90654:          this.DepthSorting();
+90655:          this.gScreenBorder = new ScreenBorder();
+90656:          addChild(this.gScreenBorder);
+90657:          this.gScreenBorder.scaleX = this.resX;
+90658:          this.gScreenBorder.scaleY = this.resY;
+90659:          this.mapBorderTim = 0;
+90660:          this.UpdateScreenBorder();
+
+==============================================================================
+TERM: GetRelationship | matches: 118
+--- scripts/Game_fla/MainTimeline.as:8697 ---
+ 8689:                      this.ChangeAnim(cyc,49);
+ 8690:                   }
+ 8691:                }
+ 8692:             }
+ 8693:          }
+ 8694:          this.v = this.pFoc[cyc];
+ 8695:          if(this.v > 0 && cyc != this.v && this.pAnger[cyc] != this.v)
+ 8696:          {
+ 8697:             if(Boolean(this.GetRelationship(this.pChar[cyc],this.pChar[this.v],this.pCostume[this.v]) > 0) && Boolean(this.TauntViable(cyc)) && Boolean(this.TauntViable(this.v)))
+ 8698:             {
+ 8699:                if(this.Facing(cyc,this.pX[this.v]) && this.Facing(this.v,this.pX[cyc]) && this.InLine(cyc,this.v,10))
+ 8700:                {
+ 8701:                   if((this.PromoIntent(this.charPromo[this.pChar[cyc]]) >= 0 || this.pChar[this.v] != this.gamChar) && (this.PromoIntent(this.charPromo[this.pChar[this.v]]) >= 0 || this.pChar[cyc] != this.gamChar))
+ 8702:                   {
+ 8703:                      this.distance = Math.abs(this.pX[cyc] - this.pX[this.v]);
+ 8704:                      if(this.distance > 50 && this.distance < this.screenWidth / 2 && this.Reached(this.pGround[cyc],this.pGround[this.v],50) && this.pAcknowledge[cyc][this.v] < 1 && this.pAnger[this.v] != cyc)
+ 8705:                      {
+ 8706:                         this.pTauntFrame[cyc] = 1040;
+ 8707:                         this.pTaunt[cyc] = 15;
+ 8708:                         if(this.GetRelationship(this.pChar[this.v],this.pChar[cyc],this.pCostume[cyc]) > 0)
+ 8709:                         {
+--- scripts/Game_fla/MainTimeline.as:8708 ---
+ 8700:                {
+ 8701:                   if((this.PromoIntent(this.charPromo[this.pChar[cyc]]) >= 0 || this.pChar[this.v] != this.gamChar) && (this.PromoIntent(this.charPromo[this.pChar[this.v]]) >= 0 || this.pChar[cyc] != this.gamChar))
+ 8702:                   {
+ 8703:                      this.distance = Math.abs(this.pX[cyc] - this.pX[this.v]);
+ 8704:                      if(this.distance > 50 && this.distance < this.screenWidth / 2 && this.Reached(this.pGround[cyc],this.pGround[this.v],50) && this.pAcknowledge[cyc][this.v] < 1 && this.pAnger[this.v] != cyc)
+ 8705:                      {
+ 8706:                         this.pTauntFrame[cyc] = 1040;
+ 8707:                         this.pTaunt[cyc] = 15;
+ 8708:                         if(this.GetRelationship(this.pChar[this.v],this.pChar[cyc],this.pCostume[cyc]) > 0)
+ 8709:                         {
+ 8710:                            this.pTauntFrame[this.v] = 1040;
+ 8711:                            this.pTaunt[this.v] = 15;
+ 8712:                         }
+ 8713:                         this.pAcknowledge[cyc][this.v] = 1;
+ 8714:                         this.pAcknowledge[this.v][cyc] = 1;
+ 8715:                      }
+ 8716:                      if(this.Reached(this.pGround[cyc],this.pGround[this.v],10) && this.pPlatform[cyc] == this.pPlatform[this.v] && this.pAcknowledge[cyc][this.v] < 2)
+ 8717:                      {
+ 8718:                         if(this.GetRelationship(this.pChar[cyc],this.pChar[this.v],this.pCostume[this.v]) == 1 && this.GetRelationship(this.pChar[this.v],this.pChar[cyc],this.pCostume[cyc]) > 0 && this.pAnger[this.v] != cyc)
+ 8719:                         {
+ 8720:                            if(this.distance > 70 && this.distance < 100)
+--- scripts/Game_fla/MainTimeline.as:8718 ---
+ 8710:                            this.pTauntFrame[this.v] = 1040;
+ 8711:                            this.pTaunt[this.v] = 15;
+ 8712:                         }
+ 8713:                         this.pAcknowledge[cyc][this.v] = 1;
+ 8714:                         this.pAcknowledge[this.v][cyc] = 1;
+ 8715:                      }
+ 8716:                      if(this.Reached(this.pGround[cyc],this.pGround[this.v],10) && this.pPlatform[cyc] == this.pPlatform[this.v] && this.pAcknowledge[cyc][this.v] < 2)
+ 8717:                      {
+ 8718:                         if(this.GetRelationship(this.pChar[cyc],this.pChar[this.v],this.pCostume[this.v]) == 1 && this.GetRelationship(this.pChar[this.v],this.pChar[cyc],this.pCostume[cyc]) > 0 && this.pAnger[this.v] != cyc)
+ 8719:                         {
+ 8720:                            if(this.distance > 70 && this.distance < 100)
+ 8721:                            {
+ 8722:                               this.ExecuteMove(cyc,this.v,202,0);
+ 8723:                               this.pWalkTim[cyc] = 0;
+ 8724:                            }
+ 8725:                         }
+ 8726:                         if(this.distance < 50)
+ 8727:                         {
+ 8728:                            this.anim = this.RndOr(203,this.Rnd(203,204));
+ 8729:                            if(this.charGender[this.pChar[cyc]] + this.charGender[this.pChar[this.v]] == 0)
+ 8730:                            {
+--- scripts/Game_fla/MainTimeline.as:10141 ---
+10133:                   do
+10134:                   {
+10135:                      this.v = this.Rnd(1,this.no_plays);
+10136:                   }
+10137:                   while(this.v == cyc);
+10138:                   this.pFoc[cyc] = this.v;
+10139:                   if(this.mapThreat[this.gamLocation] <= 0 && this.pAnger[cyc] == 0 && this.Rnd(0,(3 - this.pCostume[cyc]) * 1) == 0)
+10140:                   {
+10141:                      if(this.pController[cyc] > 0 && this.charTeam[this.pChar[cyc]] == this.charTeam[this.pChar[this.v]] || this.pController[cyc] == 0 && this.charTeam[this.pChar[cyc]] != this.charTeam[this.pChar[this.v]] && this.GetRelationship(this.pChar[cyc],this.pChar[this.v],this.pCostume[this.v]) <= 0)
+10142:                      {
+10143:                         if(this.pCostume[this.v] == 2 || this.charKnowledge[this.pChar[cyc]][this.pChar[this.v]] > 0 || this.charTransform[this.pChar[this.v]] == 0 || this.GetRelationship(this.pChar[cyc],this.pChar[this.v],this.pCostume[this.v]) < 0 || this.Rnd(0,10) == 0)
+10144:                         {
+10145:                            this.pAnger[cyc] = this.v;
+10146:                         }
+10147:                      }
+10148:                   }
+10149:                }
+10150:                if(this.randy >= 1 && this.randy <= this.no_plays && this.randy != cyc)
+10151:                {
+10152:                   this.v = this.randy;
+10153:                   if(this.GetRelationship(this.pChar[cyc],this.pChar[this.v],this.pCostume[this.v]) != 0)
+--- scripts/Game_fla/MainTimeline.as:10143 ---
+10135:                      this.v = this.Rnd(1,this.no_plays);
+10136:                   }
+10137:                   while(this.v == cyc);
+10138:                   this.pFoc[cyc] = this.v;
+10139:                   if(this.mapThreat[this.gamLocation] <= 0 && this.pAnger[cyc] == 0 && this.Rnd(0,(3 - this.pCostume[cyc]) * 1) == 0)
+10140:                   {
+10141:                      if(this.pController[cyc] > 0 && this.charTeam[this.pChar[cyc]] == this.charTeam[this.pChar[this.v]] || this.pController[cyc] == 0 && this.charTeam[this.pChar[cyc]] != this.charTeam[this.pChar[this.v]] && this.GetRelationship(this.pChar[cyc],this.pChar[this.v],this.pCostume[this.v]) <= 0)
+10142:                      {
+10143:                         if(this.pCostume[this.v] == 2 || this.charKnowledge[this.pChar[cyc]][this.pChar[this.v]] > 0 || this.charTransform[this.pChar[this.v]] == 0 || this.GetRelationship(this.pChar[cyc],this.pChar[this.v],this.pCostume[this.v]) < 0 || this.Rnd(0,10) == 0)
+10144:                         {
+10145:                            this.pAnger[cyc] = this.v;
+10146:                         }
+10147:                      }
+10148:                   }
+10149:                }
+10150:                if(this.randy >= 1 && this.randy <= this.no_plays && this.randy != cyc)
+10151:                {
+10152:                   this.v = this.randy;
+10153:                   if(this.GetRelationship(this.pChar[cyc],this.pChar[this.v],this.pCostume[this.v]) != 0)
+10154:                   {
+10155:                      this.pFoc[cyc] = this.v;
+--- scripts/Game_fla/MainTimeline.as:10153 ---
+10145:                            this.pAnger[cyc] = this.v;
+10146:                         }
+10147:                      }
+10148:                   }
+10149:                }
+10150:                if(this.randy >= 1 && this.randy <= this.no_plays && this.randy != cyc)
+10151:                {
+10152:                   this.v = this.randy;
+10153:                   if(this.GetRelationship(this.pChar[cyc],this.pChar[this.v],this.pCostume[this.v]) != 0)
+10154:                   {
+10155:                      this.pFoc[cyc] = this.v;
+10156:                   }
+10157:                   if(this.GetRelationship(this.pChar[cyc],this.pChar[this.v],this.pCostume[this.v]) < 0)
+10158:                   {
+10159:                      this.pAnger[cyc] = this.v;
+10160:                   }
+10161:                }
+10162:                for(this.count = 1; this.count <= 9; ++this.count)
+10163:                {
+10164:                   if(this.randy > this.no_plays * this.count && this.randy <= this.no_plays * (this.count + 1) && this.pController[cyc] == 0)
+10165:                   {
+--- scripts/Game_fla/MainTimeline.as:10157 ---
+10149:                }
+10150:                if(this.randy >= 1 && this.randy <= this.no_plays && this.randy != cyc)
+10151:                {
+10152:                   this.v = this.randy;
+10153:                   if(this.GetRelationship(this.pChar[cyc],this.pChar[this.v],this.pCostume[this.v]) != 0)
+10154:                   {
+10155:                      this.pFoc[cyc] = this.v;
+10156:                   }
+10157:                   if(this.GetRelationship(this.pChar[cyc],this.pChar[this.v],this.pCostume[this.v]) < 0)
+10158:                   {
+10159:                      this.pAnger[cyc] = this.v;
+10160:                   }
+10161:                }
+10162:                for(this.count = 1; this.count <= 9; ++this.count)
+10163:                {
+10164:                   if(this.randy > this.no_plays * this.count && this.randy <= this.no_plays * (this.count + 1) && this.pController[cyc] == 0)
+10165:                   {
+10166:                      this.v = this.randy - this.no_plays * this.count;
+10167:                      if(this.pFoc[cyc] != this.v && this.v != cyc && this.GetRelationship(this.pChar[cyc],this.pChar[this.pFoc[cyc]],this.pCostume[this.pFoc[cyc]]) > -11)
+10168:                      {
+10169:                         if(this.GetRelationship(this.pChar[cyc],this.pChar[this.v],this.pCostume[this.v]) <= -11 && this.v != this.pController[cyc])
+--- scripts/Game_fla/MainTimeline.as:10167 ---
+10159:                      this.pAnger[cyc] = this.v;
+10160:                   }
+10161:                }
+10162:                for(this.count = 1; this.count <= 9; ++this.count)
+10163:                {
+10164:                   if(this.randy > this.no_plays * this.count && this.randy <= this.no_plays * (this.count + 1) && this.pController[cyc] == 0)
+10165:                   {
+10166:                      this.v = this.randy - this.no_plays * this.count;
+10167:                      if(this.pFoc[cyc] != this.v && this.v != cyc && this.GetRelationship(this.pChar[cyc],this.pChar[this.pFoc[cyc]],this.pCostume[this.pFoc[cyc]]) > -11)
+10168:                      {
+10169:                         if(this.GetRelationship(this.pChar[cyc],this.pChar[this.v],this.pCostume[this.v]) <= -11 && this.v != this.pController[cyc])
+10170:                         {
+10171:                            this.pFoc[cyc] = this.v;
+10172:                            if(this.Rnd(0,1) == 0)
+10173:                            {
+10174:                               this.pAgenda[cyc] = 1;
+10175:                            }
+10176:                         }
+10177:                      }
+10178:                   }
+10179:                }
+--- scripts/Game_fla/MainTimeline.as:10169 ---
+10161:                }
+10162:                for(this.count = 1; this.count <= 9; ++this.count)
+10163:                {
+10164:                   if(this.randy > this.no_plays * this.count && this.randy <= this.no_plays * (this.count + 1) && this.pController[cyc] == 0)
+10165:                   {
+10166:                      this.v = this.randy - this.no_plays * this.count;
+10167:                      if(this.pFoc[cyc] != this.v && this.v != cyc && this.GetRelationship(this.pChar[cyc],this.pChar[this.pFoc[cyc]],this.pCostume[this.pFoc[cyc]]) > -11)
+10168:                      {
+10169:                         if(this.GetRelationship(this.pChar[cyc],this.pChar[this.v],this.pCostume[this.v]) <= -11 && this.v != this.pController[cyc])
+10170:                         {
+10171:                            this.pFoc[cyc] = this.v;
+10172:                            if(this.Rnd(0,1) == 0)
+10173:                            {
+10174:                               this.pAgenda[cyc] = 1;
+10175:                            }
+10176:                         }
+10177:                      }
+10178:                   }
+10179:                }
+10180:                if(this.randy >= 1 && this.randy <= this.no_plays && this.randy != cyc && this.pController[cyc] == 0)
+10181:                {
+--- scripts/Game_fla/MainTimeline.as:10190 ---
+10182:                   this.v = this.randy;
+10183:                   threat = 0;
+10184:                   if(cyc != this.v && this.pGrappling[this.v] > 0 && this.pStretched[this.pGrappling[this.v]] != 0)
+10185:                   {
+10186:                      if(this.TeamMates(cyc,this.pGrappling[this.v]) > 0)
+10187:                      {
+10188:                         threat = 1;
+10189:                      }
+10190:                      if(this.GetRelationship(this.pChar[cyc],this.pChar[this.pGrappling[this.v]],this.pCostume[this.pGrappling[this.v]]) > 0)
+10191:                      {
+10192:                         threat = 1;
+10193:                      }
+10194:                   }
+10195:                   if(threat > 0 && this.pFoc[cyc] != this.v && this.pAnger[cyc] == 0)
+10196:                   {
+10197:                      if(this.GetRelationship(this.pChar[cyc],this.pChar[this.pFoc[cyc]],this.pCostume[this.pFoc[cyc]]) > -11)
+10198:                      {
+10199:                         if(this.LineOfSight(cyc,this.v))
+10200:                         {
+10201:                            this.AlertPlayer(cyc,this.v);
+10202:                         }
+--- scripts/Game_fla/MainTimeline.as:10197 ---
+10189:                      }
+10190:                      if(this.GetRelationship(this.pChar[cyc],this.pChar[this.pGrappling[this.v]],this.pCostume[this.pGrappling[this.v]]) > 0)
+10191:                      {
+10192:                         threat = 1;
+10193:                      }
+10194:                   }
+10195:                   if(threat > 0 && this.pFoc[cyc] != this.v && this.pAnger[cyc] == 0)
+10196:                   {
+10197:                      if(this.GetRelationship(this.pChar[cyc],this.pChar[this.pFoc[cyc]],this.pCostume[this.pFoc[cyc]]) > -11)
+10198:                      {
+10199:                         if(this.LineOfSight(cyc,this.v))
+10200:                         {
+10201:                            this.AlertPlayer(cyc,this.v);
+10202:                         }
+10203:                      }
+10204:                   }
+10205:                }
+10206:             }
+10207:             if(this.randy <= this.no_plays && this.matchPromo == 0)
+10208:             {
+10209:                if(this.pAnger[cyc] > 0)
+--- scripts/Game_fla/MainTimeline.as:10284 ---
+10276:                   }
+10277:                }
+10278:                else if(this.Rnd(0,1) == 0)
+10279:                {
+10280:                   this.pPickUp[cyc] = 100 + this.NearestWeapon(cyc,this.pX[cyc],this.pY[cyc],300);
+10281:                }
+10282:                if(this.v > 0)
+10283:                {
+10284:                   if(this.GetRelationship(this.pChar[cyc],this.pChar[this.v],this.pCostume[this.v]) <= 0 || this.pAnger[cyc] > 0)
+10285:                   {
+10286:                      if(this.Rnd(0,2) == 0 && this.pBag[this.v] > 0)
+10287:                      {
+10288:                         this.pPickUp[cyc] = 100 + this.pBag[this.v];
+10289:                      }
+10290:                      if(this.Rnd(0,1) == 0 && this.pHolding[this.v] > 0)
+10291:                      {
+10292:                         this.pPickUp[cyc] = 100 + this.pHolding[this.v];
+10293:                      }
+10294:                   }
+10295:                }
+10296:                if(this.charProp[this.pChar[cyc]] > 0)
+--- scripts/Game_fla/MainTimeline.as:10513 ---
+10505:             }
+10506:             if(this.pSeat[this.v] > 0)
+10507:             {
+10508:                this.pFollowX[cyc] = 60;
+10509:                this.pFollowY[cyc] = 30;
+10510:             }
+10511:             if(this.pAnger[cyc] != this.v)
+10512:             {
+10513:                if(this.GetRelationship(this.pChar[cyc],this.pChar[this.v],this.pCostume[this.v]) > 0 || Boolean(this.TeamMates(cyc,this.v)))
+10514:                {
+10515:                   this.pFollowX[cyc] = 60;
+10516:                   this.pFollowY[cyc] = 20;
+10517:                }
+10518:             }
+10519:             if(this.matchPromo > 0)
+10520:             {
+10521:                this.pFollowX[cyc] = 100;
+10522:                this.pFollowY[cyc] = 20;
+10523:             }
+10524:             if(this.v == this.pAnger[cyc] && this.pHolding[this.v] > 0 && this.pHolding[cyc] == 0 && this.pCarrying[cyc] == 0)
+10525:             {
+--- scripts/Game_fla/MainTimeline.as:10615 ---
+10607:                this.pTX[cyc] = this.weapX[this.v];
+10608:                this.pTY[cyc] = this.weapGround[this.v] - this.optOffsetY;
+10609:                if(this.weapHolder[this.v] > 0)
+10610:                {
+10611:                   this.pTY[cyc] = this.pGround[this.lem] - this.optOffsetY;
+10612:                }
+10613:                if(this.weapHolder[this.v] > 0)
+10614:                {
+10615:                   if(this.GetRelationship(this.pChar[cyc],this.pChar[this.lem],this.pCostume[this.lem]) > 0 || Boolean(this.TeamMates(cyc,this.lem)))
+10616:                   {
+10617:                      this.pAgenda[cyc] = 0;
+10618:                      this.pPickUp[cyc] = 0;
+10619:                   }
+10620:                   if(this.AttackSensible(cyc,this.lem) == 0 || this.pCostume[this.lem] > this.pCostume[cyc])
+10621:                   {
+10622:                      if(this.Rnd(0,25) == 0)
+10623:                      {
+10624:                         this.pAgenda[cyc] = 0;
+10625:                         this.pPickUp[cyc] = 0;
+10626:                      }
+10627:                   }
+--- scripts/Game_fla/MainTimeline.as:10737 ---
+10729:                if(this.AttackSensible(cyc,this.v) == 0)
+10730:                {
+10731:                   this.viable = -1;
+10732:                }
+10733:             }
+10734:             if(this.viable != 0)
+10735:             {
+10736:                intensity = 25;
+10737:                if(this.pAnger[cyc] != this.v && this.pMental[cyc] <= 0 && this.GetRelationship(this.pChar[cyc],this.pChar[this.v],this.pCostume[this.v]) > -11)
+10738:                {
+10739:                   intensity = 1000;
+10740:                }
+10741:                if(this.viable > 1 && this.pGrappling[this.v] == 0)
+10742:                {
+10743:                   intensity *= 2;
+10744:                   if(this.pDT[this.v] <= 0 || this.pDT[this.v] >= this.optLieTim)
+10745:                   {
+10746:                      intensity *= 2;
+10747:                   }
+10748:                }
+10749:                if(this.pTaunt[cyc] > 0)
+--- scripts/Game_fla/MainTimeline.as:11180 ---
+11172:                   }
+11173:                }
+11174:                if(this.pPlatform[cyc] > 100 && this.pPlatform[v] == this.pPlatform[cyc])
+11175:                {
+11176:                   this.distance /= 10;
+11177:                }
+11178:                if(this.pAnger[cyc] != v && this.pMental[cyc] <= 0 && enemy > 0)
+11179:                {
+11180:                   if(this.GetRelationship(this.pChar[cyc],this.pChar[v],this.pCostume[v]) > 0 || Boolean(this.TeamMates(cyc,v)))
+11181:                   {
+11182:                      this.distance *= 4;
+11183:                   }
+11184:                }
+11185:                if(this.pDead[v] > 0)
+11186:                {
+11187:                   this.distance *= 4;
+11188:                }
+11189:                if(this.pAnim[cyc] == 1300)
+11190:                {
+11191:                   if(this.pPlatform[cyc] > 100 && this.pPlatform[v] == this.pPlatform[cyc])
+11192:                   {
+--- scripts/Game_fla/MainTimeline.as:11213 ---
+11205:       
+11206:       public function AttackSensible(cyc:int, v:int) : int
+11207:       {
+11208:          var sensible:int = 0;
+11209:          var relationship:int = 0;
+11210:          sensible = 1;
+11211:          if(this.pAnger[cyc] != v && this.pMental[cyc] <= 0)
+11212:          {
+11213:             relationship = this.GetRelationship(this.pChar[cyc],this.pChar[v],this.pCostume[v]);
+11214:             if(relationship == 0 && Boolean(this.TeamMates(cyc,v)))
+11215:             {
+11216:                sensible = 0;
+11217:             }
+11218:             if(relationship > 0)
+11219:             {
+11220:                sensible = 0;
+11221:             }
+11222:             if(relationship == 0 && this.Rnd(0,250) != 0)
+11223:             {
+11224:                sensible = 0;
+11225:             }
+--- scripts/Game_fla/MainTimeline.as:11238 ---
+11230:             if(this.gamMission > 0 && this.pChar[cyc] == this.missionClient && this.pChar[v] == this.gamChar)
+11231:             {
+11232:                sensible = 0;
+11233:             }
+11234:          }
+11235:          this.lem = this.pController[cyc];
+11236:          if(this.lem > 0)
+11237:          {
+11238:             if(this.GetRelationship(this.pChar[cyc],this.pChar[this.lem],this.pCostume[this.lem]) > 0 || Boolean(this.TeamMates(cyc,this.lem)))
+11239:             {
+11240:                sensible = 0;
+11241:             }
+11242:             if(v == this.lem)
+11243:             {
+11244:                sensible = 0;
+11245:             }
+11246:          }
+11247:          if(this.pGrappler[v] > 0 && cyc != this.pGrappler[v])
+11248:          {
+11249:             this.lem = this.pGrappler[v];
+11250:             if(this.GetRelationship(this.pChar[cyc],this.pChar[this.lem],this.pCostume[this.lem]) > 0 || Boolean(this.TeamMates(cyc,this.lem)))
+
+==============================================================================
+TERM: ChangeRelationship | matches: 235
+--- scripts/Game_fla/MainTimeline.as:15193 ---
+15185:          this.gamMission = 0;
+15186:          this.gamPhonePromo = 0;
+15187:          this.gamWarrant = 0;
+15188:          gamTimeCapsule = "";
+15189:          for(this.v = 1; this.v <= this.no_chars; ++this.v)
+15190:          {
+15191:             if(this.v != this.charPartner[this.gamChar] && this.v != this.charLover[this.gamChar] && this.v != this.charFriend[this.gamChar] && this.v != this.charEnemy[this.gamChar])
+15192:             {
+15193:                this.ChangeRelationship(this.gamChar,this.v,0);
+15194:             }
+15195:             this.charKnowledge[this.gamChar][this.v] = 0;
+15196:             this.charKnowledge[this.v][this.gamChar] = 0;
+15197:             this.charHistory[this.gamChar][this.v] = 0;
+15198:             this.charHistory[this.v][this.gamChar] = 0;
+15199:             this.charPromo[this.v] = 0;
+15200:             if(this.v != this.gamChar && this.CountCharacters(3,1) > this.no_chars * 0.75)
+15201:             {
+15202:                trace("Reducing number of active superhumans from " + this.CountCharacters(3,1));
+15203:                if(this.charTeam[this.v] == 1 && this.CountCharacters(1,1) >= this.CountCharacters(2,1) || this.charTeam[this.v] == 2 && this.CountCharacters(2,1) >= this.CountCharacters(1,1))
+15204:                {
+15205:                   trace("Taking from team " + this.charTeam[this.v] + " because " + this.CountCharacters(1,1) + " vs " + this.CountCharacters(2,1));
+--- scripts/Game_fla/MainTimeline.as:27132 ---
+27124:                         {
+27125:                            this.randy = this.Rnd(-2,1);
+27126:                         }
+27127:                         if(this.randy > 0)
+27128:                         {
+27129:                            this.RiskPromo(this.pChar[this.v],123,1000 + this.weapStockID[this.pHolding[this.v]],2);
+27130:                            if(this.pRole[this.v] != 3 && this.Rnd(0,1) == 0)
+27131:                            {
+27132:                               this.ChangeRelationship(this.pChar[this.v],this.pChar[cyc],1);
+27133:                            }
+27134:                         }
+27135:                         if(this.randy < 0)
+27136:                         {
+27137:                            this.RiskPromo(this.pChar[this.v],124,1000 + this.weapStockID[this.pHolding[this.v]],2);
+27138:                         }
+27139:                      }
+27140:                      if(this.GetRelationship(this.pChar[this.v],this.pChar[cyc],this.pCostume[cyc]) > 0 && this.pAnger[this.v] != cyc && this.Rnd(0,2) == 0)
+27141:                      {
+27142:                         this.ExecuteMove(this.v,cyc,this.Rnd(202,204),0);
+27143:                      }
+27144:                   }
+--- scripts/Game_fla/MainTimeline.as:46344 ---
+46336:                   this.RiskPromo(this.pChar[v],115,0,5);
+46337:                }
+46338:                if(cyc == this.matchPlayer && this.GetRelationship(this.pChar[v],this.pChar[cyc],this.pCostume[cyc]) >= 0 && this.charTeam[this.pChar[cyc]] > 0 && Boolean(this.TeamMates(cyc,v)))
+46339:                {
+46340:                   this.RiskPromo(this.pChar[v],117,0,5);
+46341:                }
+46342:                if(this.Rnd(0,10) == 0)
+46343:                {
+46344:                   this.ChangeRelationship(this.pChar[v],this.pChar[cyc],-1);
+46345:                }
+46346:             }
+46347:             if(this.pAnim[cyc] != 200)
+46348:             {
+46349:                this.pAcknowledge[cyc][v] = 2;
+46350:                this.pAcknowledge[v][cyc] = 2;
+46351:             }
+46352:             this.blindEye = 0;
+46353:             if(this.blindEye == 0)
+46354:             {
+46355:                if(cyc == this.matchPlayer)
+46356:                {
+--- scripts/Game_fla/MainTimeline.as:47915 ---
+47907:             if(this.pAnim[cyc] == 400 && this.pAnim[this.v] >= 100 && this.pAnim[this.v] <= 101)
+47908:             {
+47909:                this.ChokeVoice(this.v,0.5);
+47910:                this.pDead[this.v] = 0;
+47911:                if(this.pHealth[this.v] < 2500)
+47912:                {
+47913:                   this.pHealth[this.v] = 2500;
+47914:                }
+47915:                this.ChangeRelationship(this.pChar[cyc],this.pChar[this.v],1);
+47916:             }
+47917:             this.ImpactChecks(cyc,this.v);
+47918:             if(this.pain > 200)
+47919:             {
+47920:                this.pHurtTim[this.v] = 5;
+47921:             }
+47922:             else
+47923:             {
+47924:                this.pHurtTim[this.v] = 2;
+47925:             }
+47926:             if(this.pHurtTim[this.v] > 0)
+47927:             {
+--- scripts/Game_fla/MainTimeline.as:53238 ---
+53230:                      }
+53231:                      if(gangUp == 1 && this.charTeam[this.char] != this.charTeam[this.gamChar] && this.Rnd(0,1) == 0)
+53232:                      {
+53233:                         if(this.charCostume[this.gamChar] == 2 || this.charKnowledge[this.char][this.gamChar] > 0 || this.charTransform[this.gamChar] == 0)
+53234:                         {
+53235:                            mover = this.gamLocation;
+53236:                            if(this.GetRelationship(this.char,this.gamChar,this.charCostume[this.gamChar]) > -11)
+53237:                            {
+53238:                               this.ChangeRelationship(this.char,this.gamChar,-11);
+53239:                            }
+53240:                            this.charPromo[this.char] = 1004;
+53241:                            if(this.charTransform[this.char] != 0 && this.Rnd(0,this.charFuel[this.char]) > 2000)
+53242:                            {
+53243:                               this.charCostume[this.char] = 2;
+53244:                            }
+53245:                         }
+53246:                      }
+53247:                   }
+53248:                   if(mover > 0 && this.charLocation[this.char] != mover)
+53249:                   {
+53250:                      this.RelocateChar(this.char,mover,0,0);
+--- scripts/Game_fla/MainTimeline.as:53324 ---
+53316:                         }
+53317:                      }
+53318:                   }
+53319:                   this.randy = this.Rnd(1,this.no_chars);
+53320:                   if(this.randy != this.gamChar)
+53321:                   {
+53322:                      if(this.Rnd(0,1000) == 0 && this.charTeam[this.char] == this.charTeam[this.randy])
+53323:                      {
+53324:                         this.ChangeRelationship(this.char,this.randy,1);
+53325:                      }
+53326:                      if(this.Rnd(0,1000) == 0 && this.charTeam[this.char] != this.charTeam[this.randy])
+53327:                      {
+53328:                         this.ChangeRelationship(this.char,this.randy,-1);
+53329:                      }
+53330:                      this.chance = 10000;
+53331:                      if(this.charGender[this.randy] == this.charGender[this.char])
+53332:                      {
+53333:                         this.chance *= 100;
+53334:                      }
+53335:                      if(this.Rnd(0,this.chance) == 0 && this.charTeam[this.char] == this.charTeam[this.randy])
+53336:                      {
+--- scripts/Game_fla/MainTimeline.as:53328 ---
+53320:                   if(this.randy != this.gamChar)
+53321:                   {
+53322:                      if(this.Rnd(0,1000) == 0 && this.charTeam[this.char] == this.charTeam[this.randy])
+53323:                      {
+53324:                         this.ChangeRelationship(this.char,this.randy,1);
+53325:                      }
+53326:                      if(this.Rnd(0,1000) == 0 && this.charTeam[this.char] != this.charTeam[this.randy])
+53327:                      {
+53328:                         this.ChangeRelationship(this.char,this.randy,-1);
+53329:                      }
+53330:                      this.chance = 10000;
+53331:                      if(this.charGender[this.randy] == this.charGender[this.char])
+53332:                      {
+53333:                         this.chance *= 100;
+53334:                      }
+53335:                      if(this.Rnd(0,this.chance) == 0 && this.charTeam[this.char] == this.charTeam[this.randy])
+53336:                      {
+53337:                         this.ChangeRelationship(this.char,this.randy,11);
+53338:                      }
+53339:                   }
+53340:                   if(this.charProp[this.char] > 0 && this.charHolding[this.char] == 0)
+--- scripts/Game_fla/MainTimeline.as:53337 ---
+53329:                      }
+53330:                      this.chance = 10000;
+53331:                      if(this.charGender[this.randy] == this.charGender[this.char])
+53332:                      {
+53333:                         this.chance *= 100;
+53334:                      }
+53335:                      if(this.Rnd(0,this.chance) == 0 && this.charTeam[this.char] == this.charTeam[this.randy])
+53336:                      {
+53337:                         this.ChangeRelationship(this.char,this.randy,11);
+53338:                      }
+53339:                   }
+53340:                   if(this.charProp[this.char] > 0 && this.charHolding[this.char] == 0)
+53341:                   {
+53342:                      if(this.charCostume[this.char] == 2)
+53343:                      {
+53344:                         for(v = 1; v <= this.weapStock; v++)
+53345:                         {
+53346:                            if(this.charHolding[this.char] == 0 && this.stock_weapHolder[v] == 0 && this.stock_weapBag[v] == 0 && this.stock_weapStacked[v] >= 0)
+53347:                            {
+53348:                               if(this.stock_weapType[v] == this.charProp[this.char])
+53349:                               {
+--- scripts/Game_fla/MainTimeline.as:61337 ---
+61329:                   this.chance *= 2;
+61330:                }
+61331:                this.RiskPromo(this.pChar[cyc],145,1000 + this.weapStockID[w],this.chance);
+61332:             }
+61333:             if(this.pRole[cyc] != 3 && this.matchPromo == 0 && this.charPromo[this.pChar[v]] != 103)
+61334:             {
+61335:                if(this.Rnd(0,2) == 0)
+61336:                {
+61337:                   this.ChangeRelationship(this.pChar[v],this.pChar[cyc],-1);
+61338:                }
+61339:             }
+61340:          }
+61341:       }
+61342:       
+61343:       public function WeaponImpact(cyc:int, v:int, bodyPart:int, level:int) : void
+61344:       {
+61345:          var w:int = 0;
+61346:          var pain:int = 0;
+61347:          w = int(this.pHolding[cyc]);
+61348:          if(w > 0)
+61349:          {
+--- scripts/Game_fla/MainTimeline.as:66528 ---
+66520:             if(this.promoPage == 1 && this.promoTim > 0)
+66521:             {
+66522:                this.MakeSpeech(this.promoActor[2],this.promoActor[1],1,0);
+66523:                this.promoLineA = "Hey, " + this.promoName[1] + ", what\'s your problem?";
+66524:                this.promoLineB = "Don\'t touch me unless you want a fight!";
+66525:                if(this.promoTim >= 50 && this.promoReact < this.promoPage)
+66526:                {
+66527:                   this.ChangeStat(this.promoChar[1],1,-this.Rnd(0,1));
+66528:                   this.ChangeRelationship(this.promoChar[2],this.promoChar[1],-1);
+66529:                   this.pMind[this.matchPlayer] -= 250;
+66530:                   this.promoReact = this.promoPage;
+66531:                }
+66532:             }
+66533:             if(this.promoPage > 1 && this.promoTim > 0)
+66534:             {
+66535:                this.matchPromo = 0;
+66536:             }
+66537:          }
+66538:          if(this.matchPromo == 102)
+66539:          {
+66540:             if(this.promoTim == 0 && this.promoPage == 1)
+--- scripts/Game_fla/MainTimeline.as:66556 ---
+66548:             if(this.promoPage == 1 && this.promoTim > 0)
+66549:             {
+66550:                this.MakeSpeech(this.promoActor[2],this.promoActor[1],1,0);
+66551:                this.promoLineA = "Hey, " + this.promoName[1] + ", watch who you mess with!";
+66552:                this.promoLineB = this.promoName[3] + " happens to be a friend of mine...";
+66553:                if(this.promoTim >= 50 && this.promoReact < this.promoPage)
+66554:                {
+66555:                   this.ChangeStat(this.promoChar[1],1,-this.Rnd(0,1));
+66556:                   this.ChangeRelationship(this.promoChar[2],this.promoChar[1],-11);
+66557:                   this.pMind[this.matchPlayer] -= 250;
+66558:                   this.promoReact = this.promoPage;
+66559:                }
+66560:             }
+66561:             if(this.promoPage > 1 && this.promoTim > 0)
+66562:             {
+66563:                this.matchPromo = 0;
+66564:             }
+66565:          }
+66566:          if(this.matchPromo == 103)
+66567:          {
+66568:             this.w = this.charPromoVariable[this.promoChar[2]] - 1000;
+--- scripts/Game_fla/MainTimeline.as:66625 ---
+66617:                this.promoLineA = "Well you better know how to use it because";
+66618:                this.promoLineB = "I\'m gonna beat on you until you give it up!";
+66619:                this.pAnger[this.promoActor[2]] = this.promoActor[1];
+66620:                if(this.promoReact < this.promoPage)
+66621:                {
+66622:                   this.promoReact = this.promoPage;
+66623:                   if(this.GetRelationship(this.promoChar[2],this.promoChar[1],this.charCostume[this.promoChar[1]]) > -11)
+66624:                   {
+66625:                      this.ChangeRelationship(this.promoChar[2],this.promoChar[1],-11);
+66626:                   }
+66627:                }
+66628:             }
+66629:             if(this.negStage == 2 && this.promoTim > 0 && this.promoPage > 1)
+66630:             {
+66631:                if(this.pControl[this.promoActor[2]] == 0 && this.pHolding[this.promoActor[2]] == 0)
+66632:                {
+66633:                   this.pAgenda[this.promoActor[2]] = 4;
+66634:                   this.pPickUp[this.promoActor[2]] = 100 + this.FindWeapon(this.w);
+66635:                }
+66636:                this.matchPromo = 0;
+66637:             }
+--- scripts/Game_fla/MainTimeline.as:66656 ---
+66648:             }
+66649:             if(this.promoPage == 1 && this.promoTim > 0)
+66650:             {
+66651:                this.MakeSpeech(this.promoActor[2],this.promoActor[1],1,-8);
+66652:                this.promoLineA = "Hey, " + this.promoName[3] + " almost died because of you!";
+66653:                this.promoLineB = "Maybe it\'s YOU that needs to be taken out...";
+66654:                if(this.promoTim >= 50 && this.promoReact < this.promoPage)
+66655:                {
+66656:                   this.ChangeRelationship(this.promoChar[2],this.promoChar[3],1);
+66657:                   if(this.GetRelationship(this.promoChar[2],this.promoChar[1],this.charCostume[this.promoChar[1]]) > -11)
+66658:                   {
+66659:                      this.ChangeRelationship(this.promoChar[2],this.promoChar[1],-11);
+66660:                   }
+66661:                   this.promoReact = this.promoPage;
+66662:                }
+66663:             }
+66664:             if(this.promoPage > 1 && this.promoTim > 0)
+66665:             {
+66666:                this.pAnger[this.promoActor[2]] = this.promoActor[1];
+66667:                this.matchPromo = 0;
+66668:             }
+--- scripts/Game_fla/MainTimeline.as:66659 ---
+66651:                this.MakeSpeech(this.promoActor[2],this.promoActor[1],1,-8);
+66652:                this.promoLineA = "Hey, " + this.promoName[3] + " almost died because of you!";
+66653:                this.promoLineB = "Maybe it\'s YOU that needs to be taken out...";
+66654:                if(this.promoTim >= 50 && this.promoReact < this.promoPage)
+66655:                {
+66656:                   this.ChangeRelationship(this.promoChar[2],this.promoChar[3],1);
+66657:                   if(this.GetRelationship(this.promoChar[2],this.promoChar[1],this.charCostume[this.promoChar[1]]) > -11)
+66658:                   {
+66659:                      this.ChangeRelationship(this.promoChar[2],this.promoChar[1],-11);
+66660:                   }
+66661:                   this.promoReact = this.promoPage;
+66662:                }
+66663:             }
+66664:             if(this.promoPage > 1 && this.promoTim > 0)
+66665:             {
+66666:                this.pAnger[this.promoActor[2]] = this.promoActor[1];
+66667:                this.matchPromo = 0;
+66668:             }
+66669:          }
+66670:          if(this.matchPromo == 105)
+66671:          {
+--- scripts/Game_fla/MainTimeline.as:66689 ---
+66681:             {
+66682:                this.MakeSpeech(this.promoActor[2],this.promoActor[1],1,-8);
+66683:                this.promoLineA = "Hey, " + this.promoName[1] + ", I saw what you did to " + this.promoName[3] + "!";
+66684:                this.promoLineB = "I\'ll make sure YOU suffer the same fate...";
+66685:                if(this.promoTim >= 50 && this.promoReact < this.promoPage)
+66686:                {
+66687:                   if(this.GetRelationship(this.promoChar[2],this.promoChar[1],this.charCostume[this.promoChar[1]]) > -11)
+66688:                   {
+66689:                      this.ChangeRelationship(this.promoChar[2],this.promoChar[1],-11);
+66690:                   }
+66691:                   this.promoReact = this.promoPage;
+66692:                }
+66693:             }
+66694:             if(this.promoPage > 1 && this.promoTim > 0)
+66695:             {
+66696:                this.pAnger[this.promoActor[2]] = this.promoActor[1];
+66697:                this.matchPromo = 0;
+66698:             }
+66699:          }
+66700:          if(this.matchPromo == 106)
+66701:          {
+--- scripts/Game_fla/MainTimeline.as:66715 ---
+66707:             {
+66708:                this.MakeSpeech(this.promoActor[2],this.promoActor[1],1,-16);
+66709:                this.promoLineA = "Hey, " + this.promoName[1] + ", you could have killed me! You";
+66710:                this.promoLineB = "should have finished the job before I get YOU!";
+66711:                if(this.promoTim >= 50 && this.promoReact < this.promoPage)
+66712:                {
+66713:                   if(this.GetRelationship(this.promoChar[2],this.promoChar[1],this.charCostume[this.promoChar[1]]) > -11)
+66714:                   {
+66715:                      this.ChangeRelationship(this.promoChar[2],this.promoChar[1],-11);
+66716:                   }
+66717:                   this.promoReact = this.promoPage;
+66718:                }
+66719:             }
+66720:             if(this.promoPage > 1 && this.promoTim > 0)
+66721:             {
+66722:                this.pAnger[this.promoActor[2]] = this.promoActor[1];
+66723:                this.matchPromo = 0;
+66724:             }
+66725:          }
+66726:          if(this.matchPromo == 107)
+66727:          {
+--- scripts/Game_fla/MainTimeline.as:66779 ---
+66771:             {
+66772:                this.MakeSpeech(this.promoActor[2],this.promoActor[1],3,-5);
+66773:                this.promoLineA = "The cavalry has arrived!";
+66774:                this.promoLineB = "Let\'s get " + this.Him[this.g].toLowerCase() + " together...";
+66775:                if(this.promoReact < this.promoPage)
+66776:                {
+66777:                   if(this.GetRelationship(this.promoChar[1],this.promoChar[3],this.charCostume[this.promoChar[3]]) > -11)
+66778:                   {
+66779:                      this.ChangeRelationship(this.promoChar[1],this.promoChar[3],-11);
+66780:                   }
+66781:                   this.ChangeRelationship(this.promoChar[1],this.promoChar[2],1);
+66782:                   this.promoReact = this.promoPage;
+66783:                }
+66784:                this.pAnger[this.promoActor[3]] = this.promoActor[1];
+66785:                this.pAnger[this.promoActor[1]] = this.promoActor[3];
+66786:                this.pAnger[this.promoActor[2]] = this.promoActor[3];
+66787:             }
+66788:             if(this.negStage == 2 && this.promoTim > 0 && this.promoPage == 1 && this.negVerdict < 0)
+66789:             {
+66790:                this.MakeSpeech(this.promoActor[2],this.promoActor[1],1,-8);
+66791:                this.promoLineA = "Thanks for nothing, " + this.promoName[1] + "!";
+--- scripts/Game_fla/MainTimeline.as:66781 ---
+66773:                this.promoLineA = "The cavalry has arrived!";
+66774:                this.promoLineB = "Let\'s get " + this.Him[this.g].toLowerCase() + " together...";
+66775:                if(this.promoReact < this.promoPage)
+66776:                {
+66777:                   if(this.GetRelationship(this.promoChar[1],this.promoChar[3],this.charCostume[this.promoChar[3]]) > -11)
+66778:                   {
+66779:                      this.ChangeRelationship(this.promoChar[1],this.promoChar[3],-11);
+66780:                   }
+66781:                   this.ChangeRelationship(this.promoChar[1],this.promoChar[2],1);
+66782:                   this.promoReact = this.promoPage;
+66783:                }
+66784:                this.pAnger[this.promoActor[3]] = this.promoActor[1];
+66785:                this.pAnger[this.promoActor[1]] = this.promoActor[3];
+66786:                this.pAnger[this.promoActor[2]] = this.promoActor[3];
+66787:             }
+66788:             if(this.negStage == 2 && this.promoTim > 0 && this.promoPage == 1 && this.negVerdict < 0)
+66789:             {
+66790:                this.MakeSpeech(this.promoActor[2],this.promoActor[1],1,-8);
+66791:                this.promoLineA = "Thanks for nothing, " + this.promoName[1] + "!";
+66792:                this.promoLineB = "I won\'t ever help YOU again either...";
+66793:                if(this.promoReact < this.promoPage)
+
+==============================================================================
+TERM: GenerateRelationships | matches: 5
+--- scripts/Game_fla/MainTimeline.as:15546 ---
+15538:             ++this.coz;
+15539:          }
+15540:          this.GenerateStats(char);
+15541:          this.GenerateGimmick(char,0);
+15542:          this.GenerateAttacks(char,0);
+15543:          this.GenerateMoves(char,0);
+15544:          this.ResetCharacter(char,1);
+15545:          this.RemoveRelationships(char);
+15546:          this.GenerateRelationships(char);
+15547:          trace("Generated character #" + char);
+15548:       }
+15549:       
+15550:       public function GenerateStats(char:int) : void
+15551:       {
+15552:          var count:int = 0;
+15553:          this.charStat[char] = new Array();
+15554:          for(count = 1; count <= 8; count++)
+15555:          {
+15556:             this.idol = this.Rnd(-this.no_chars,this.no_chars);
+15557:             if(this.idol > 0)
+15558:             {
+--- scripts/Game_fla/MainTimeline.as:15755 ---
+15747:                this.charRelationship[char][v] = -1;
+15748:                this.charRelationship[v][char] = -1;
+15749:                this.charKnowledge[char][v] = 1;
+15750:                this.charKnowledge[v][char] = 1;
+15751:             }
+15752:          }
+15753:       }
+15754:       
+15755:       public function GenerateRelationships(char:int) : void
+15756:       {
+15757:          var v:int = 0;
+15758:          trace("Generating relationships for char=" + char);
+15759:          this.AssumeRelationships(char);
+15760:          for(v = 1; v <= this.no_chars; v++)
+15761:          {
+15762:             if(v != this.gamChar && this.charRelationship[char][v] == 0)
+15763:             {
+15764:                if(this.charTeam[char] == this.charTeam[v])
+15765:                {
+15766:                   this.chance = this.no_chars / 10;
+15767:                   if(this.Rnd(0,this.chance) == 0)
+--- scripts/Game_fla/MainTimeline.as:16192 ---
+16184:          trace("Loaded " + this.no_saved + " characters.");
+16185:          this.loadedDefaultChars = 1;
+16186:          this.GenerateCharacter(0);
+16187:          if(this.optRestore > 0)
+16188:          {
+16189:             this.char = 1;
+16190:             while(this.char <= this.no_chars)
+16191:             {
+16192:                this.GenerateRelationships(this.char);
+16193:                ++this.char;
+16194:             }
+16195:          }
+16196:          this.AssignWeapons(1);
+16197:          this.AssignWeapons(0);
+16198:          this.AssignBosses();
+16199:          if(this.optRestore > 0 && this.loadedDeviceChars == 0)
+16200:          {
+16201:             this.LoadDeviceData();
+16202:          }
+16203:          if(this.loadedFrames == 0)
+16204:          {
+--- scripts/Game_fla/MainTimeline.as:85689 ---
+85681:                   while(this.char <= this.no_chars)
+85682:                   {
+85683:                      this.RemoveRelationships(this.char);
+85684:                      ++this.char;
+85685:                   }
+85686:                   this.char = 1;
+85687:                   while(this.char <= this.no_chars)
+85688:                   {
+85689:                      this.GenerateRelationships(this.char);
+85690:                      ++this.char;
+85691:                   }
+85692:                }
+85693:                if(this.screenAgenda == -2)
+85694:                {
+85695:                   this.char = 1;
+85696:                   while(this.char <= this.no_chars)
+85697:                   {
+85698:                      this.GenerateRelationships(this.char);
+85699:                      ++this.char;
+85700:                   }
+85701:                }
+--- scripts/Game_fla/MainTimeline.as:85698 ---
+85690:                      ++this.char;
+85691:                   }
+85692:                }
+85693:                if(this.screenAgenda == -2)
+85694:                {
+85695:                   this.char = 1;
+85696:                   while(this.char <= this.no_chars)
+85697:                   {
+85698:                      this.GenerateRelationships(this.char);
+85699:                      ++this.char;
+85700:                   }
+85701:                }
+85702:                if(this.screenAgenda == -1 || this.screenAgenda == -2)
+85703:                {
+85704:                   if(this.gamMode > 0)
+85705:                   {
+85706:                      this.LayoutItems();
+85707:                      this.LayoutWeapons();
+85708:                   }
+85709:                   this.AssignWeapons(1);
+85710:                   this.AssignWeapons(0);
+
+==============================================================================
+TERM: SpeechBubble | matches: 5
+--- scripts/SpeechBubble.as:6 ---
+    1: package
+    2: {
+    3:    import flash.display.MovieClip;
+    4:    
+    5:    [Embed(source="/_assets/assets.swf", symbol="symbol1151")]
+    6:    public dynamic class SpeechBubble extends MovieClip
+    7:    {
+    8:       
+    9:       public var Mouth:MovieClip;
+   10:       
+   11:       public function SpeechBubble()
+   12:       {
+   13:          super();
+   14:       }
+   15:    }
+   16: }
+   17: 
+--- scripts/SpeechBubble.as:11 ---
+    3:    import flash.display.MovieClip;
+    4:    
+    5:    [Embed(source="/_assets/assets.swf", symbol="symbol1151")]
+    6:    public dynamic class SpeechBubble extends MovieClip
+    7:    {
+    8:       
+    9:       public var Mouth:MovieClip;
+   10:       
+   11:       public function SpeechBubble()
+   12:       {
+   13:          super();
+   14:       }
+   15:    }
+   16: }
+   17: 
+--- scripts/Game_fla/MainTimeline.as:64578 ---
+64570:                this.ChangeAnim(v,0);
+64571:                this.pHP[v] = 0;
+64572:                this.pStagger[v] = this.pX[v] + this.pDir[cyc] * 150;
+64573:             }
+64574:          }
+64575:          return nearest;
+64576:       }
+64577:       
+64578:       public function LoadSpeechBubble() : void
+64579:       {
+64580:          this.gSpeech = new SpeechBubble();
+64581:          addChild(this.gSpeech);
+64582:          this.gSpeech.gotoAndStop(1);
+64583:          this.promoX = this.screenWidth / 2;
+64584:          this.promoY = 355 * this.resY;
+64585:          this.promoTX = this.promoX;
+64586:          if(this.optTV > 0)
+64587:          {
+64588:             this.promoY = 350 * this.resY;
+64589:          }
+64590:          this.gSpeech.x = this.screenWidth / 2;
+--- scripts/Game_fla/MainTimeline.as:64580 ---
+64572:                this.pStagger[v] = this.pX[v] + this.pDir[cyc] * 150;
+64573:             }
+64574:          }
+64575:          return nearest;
+64576:       }
+64577:       
+64578:       public function LoadSpeechBubble() : void
+64579:       {
+64580:          this.gSpeech = new SpeechBubble();
+64581:          addChild(this.gSpeech);
+64582:          this.gSpeech.gotoAndStop(1);
+64583:          this.promoX = this.screenWidth / 2;
+64584:          this.promoY = 355 * this.resY;
+64585:          this.promoTX = this.promoX;
+64586:          if(this.optTV > 0)
+64587:          {
+64588:             this.promoY = 350 * this.resY;
+64589:          }
+64590:          this.gSpeech.x = this.screenWidth / 2;
+64591:          this.gSpeech.y = this.promoY;
+64592:          this.gSpeech.scaleX = this.resX;
+--- scripts/Game_fla/MainTimeline.as:90648 ---
+90640:          {
+90641:             this.LoadPools();
+90642:          }
+90643:          this.LoadBullets();
+90644:          if(this.optDisplays > 0)
+90645:          {
+90646:             this.LoadHealthMeter(this.matchPlayer,45 * this.resX,32 * this.resY);
+90647:          }
+90648:          this.LoadSpeechBubble();
+90649:          this.arenaAtmos = this.mapAtmos[this.gamLocation];
+90650:          this.LoadAtmos(this.arenaAtmos);
+90651:          this.PlayerCycle(-1);
+90652:          this.ItemCycle();
+90653:          this.WeaponCycle();
+90654:          this.DepthSorting();
+90655:          this.gScreenBorder = new ScreenBorder();
+90656:          addChild(this.gScreenBorder);
+90657:          this.gScreenBorder.scaleX = this.resX;
+90658:          this.gScreenBorder.scaleY = this.resY;
+90659:          this.mapBorderTim = 0;
+90660:          this.UpdateScreenBorder();
+
+==============================================================================
+TERM: gSpeech | matches: 20
+--- scripts/Game_fla/MainTimeline.as:2551 ---
+ 2543:       public var promoChar:Array;
+ 2544:       
+ 2545:       public var promoTeam:Array;
+ 2546:       
+ 2547:       public var promoName:Array;
+ 2548:       
+ 2549:       public var promoUsed:Array;
+ 2550:       
+ 2551:       public var gSpeech:MovieClip;
+ 2552:       
+ 2553:       public var gTanoy:MovieClip;
+ 2554:       
+ 2555:       public var gPortraitBG:Array;
+ 2556:       
+ 2557:       public var gPortraitOverlay:Array;
+ 2558:       
+ 2559:       public var gPortrait:Array;
+ 2560:       
+ 2561:       public var gPortraitX:Array;
+ 2562:       
+ 2563:       public var gPortraitY:Array;
+--- scripts/Game_fla/MainTimeline.as:64580 ---
+64572:                this.pStagger[v] = this.pX[v] + this.pDir[cyc] * 150;
+64573:             }
+64574:          }
+64575:          return nearest;
+64576:       }
+64577:       
+64578:       public function LoadSpeechBubble() : void
+64579:       {
+64580:          this.gSpeech = new SpeechBubble();
+64581:          addChild(this.gSpeech);
+64582:          this.gSpeech.gotoAndStop(1);
+64583:          this.promoX = this.screenWidth / 2;
+64584:          this.promoY = 355 * this.resY;
+64585:          this.promoTX = this.promoX;
+64586:          if(this.optTV > 0)
+64587:          {
+64588:             this.promoY = 350 * this.resY;
+64589:          }
+64590:          this.gSpeech.x = this.screenWidth / 2;
+64591:          this.gSpeech.y = this.promoY;
+64592:          this.gSpeech.scaleX = this.resX;
+--- scripts/Game_fla/MainTimeline.as:64581 ---
+64573:             }
+64574:          }
+64575:          return nearest;
+64576:       }
+64577:       
+64578:       public function LoadSpeechBubble() : void
+64579:       {
+64580:          this.gSpeech = new SpeechBubble();
+64581:          addChild(this.gSpeech);
+64582:          this.gSpeech.gotoAndStop(1);
+64583:          this.promoX = this.screenWidth / 2;
+64584:          this.promoY = 355 * this.resY;
+64585:          this.promoTX = this.promoX;
+64586:          if(this.optTV > 0)
+64587:          {
+64588:             this.promoY = 350 * this.resY;
+64589:          }
+64590:          this.gSpeech.x = this.screenWidth / 2;
+64591:          this.gSpeech.y = this.promoY;
+64592:          this.gSpeech.scaleX = this.resX;
+64593:          this.gSpeech.scaleY = this.resY;
+--- scripts/Game_fla/MainTimeline.as:64582 ---
+64574:          }
+64575:          return nearest;
+64576:       }
+64577:       
+64578:       public function LoadSpeechBubble() : void
+64579:       {
+64580:          this.gSpeech = new SpeechBubble();
+64581:          addChild(this.gSpeech);
+64582:          this.gSpeech.gotoAndStop(1);
+64583:          this.promoX = this.screenWidth / 2;
+64584:          this.promoY = 355 * this.resY;
+64585:          this.promoTX = this.promoX;
+64586:          if(this.optTV > 0)
+64587:          {
+64588:             this.promoY = 350 * this.resY;
+64589:          }
+64590:          this.gSpeech.x = this.screenWidth / 2;
+64591:          this.gSpeech.y = this.promoY;
+64592:          this.gSpeech.scaleX = this.resX;
+64593:          this.gSpeech.scaleY = this.resY;
+64594:          if(this.optTV > 0)
+--- scripts/Game_fla/MainTimeline.as:64590 ---
+64582:          this.gSpeech.gotoAndStop(1);
+64583:          this.promoX = this.screenWidth / 2;
+64584:          this.promoY = 355 * this.resY;
+64585:          this.promoTX = this.promoX;
+64586:          if(this.optTV > 0)
+64587:          {
+64588:             this.promoY = 350 * this.resY;
+64589:          }
+64590:          this.gSpeech.x = this.screenWidth / 2;
+64591:          this.gSpeech.y = this.promoY;
+64592:          this.gSpeech.scaleX = this.resX;
+64593:          this.gSpeech.scaleY = this.resY;
+64594:          if(this.optTV > 0)
+64595:          {
+64596:             this.gSpeech.scaleX *= 0.95;
+64597:          }
+64598:          this.gSpeech.visible = false;
+64599:          if(this.screen == 50)
+64600:          {
+64601:             this.gTanoy = new TanoyIcon();
+64602:             addChild(this.gTanoy);
+--- scripts/Game_fla/MainTimeline.as:64591 ---
+64583:          this.promoX = this.screenWidth / 2;
+64584:          this.promoY = 355 * this.resY;
+64585:          this.promoTX = this.promoX;
+64586:          if(this.optTV > 0)
+64587:          {
+64588:             this.promoY = 350 * this.resY;
+64589:          }
+64590:          this.gSpeech.x = this.screenWidth / 2;
+64591:          this.gSpeech.y = this.promoY;
+64592:          this.gSpeech.scaleX = this.resX;
+64593:          this.gSpeech.scaleY = this.resY;
+64594:          if(this.optTV > 0)
+64595:          {
+64596:             this.gSpeech.scaleX *= 0.95;
+64597:          }
+64598:          this.gSpeech.visible = false;
+64599:          if(this.screen == 50)
+64600:          {
+64601:             this.gTanoy = new TanoyIcon();
+64602:             addChild(this.gTanoy);
+64603:             this.gTanoy.x = -5 * this.resX;
+--- scripts/Game_fla/MainTimeline.as:64592 ---
+64584:          this.promoY = 355 * this.resY;
+64585:          this.promoTX = this.promoX;
+64586:          if(this.optTV > 0)
+64587:          {
+64588:             this.promoY = 350 * this.resY;
+64589:          }
+64590:          this.gSpeech.x = this.screenWidth / 2;
+64591:          this.gSpeech.y = this.promoY;
+64592:          this.gSpeech.scaleX = this.resX;
+64593:          this.gSpeech.scaleY = this.resY;
+64594:          if(this.optTV > 0)
+64595:          {
+64596:             this.gSpeech.scaleX *= 0.95;
+64597:          }
+64598:          this.gSpeech.visible = false;
+64599:          if(this.screen == 50)
+64600:          {
+64601:             this.gTanoy = new TanoyIcon();
+64602:             addChild(this.gTanoy);
+64603:             this.gTanoy.x = -5 * this.resX;
+64604:             this.gTanoy.y = this.promoY;
+--- scripts/Game_fla/MainTimeline.as:64593 ---
+64585:          this.promoTX = this.promoX;
+64586:          if(this.optTV > 0)
+64587:          {
+64588:             this.promoY = 350 * this.resY;
+64589:          }
+64590:          this.gSpeech.x = this.screenWidth / 2;
+64591:          this.gSpeech.y = this.promoY;
+64592:          this.gSpeech.scaleX = this.resX;
+64593:          this.gSpeech.scaleY = this.resY;
+64594:          if(this.optTV > 0)
+64595:          {
+64596:             this.gSpeech.scaleX *= 0.95;
+64597:          }
+64598:          this.gSpeech.visible = false;
+64599:          if(this.screen == 50)
+64600:          {
+64601:             this.gTanoy = new TanoyIcon();
+64602:             addChild(this.gTanoy);
+64603:             this.gTanoy.x = -5 * this.resX;
+64604:             this.gTanoy.y = this.promoY;
+64605:             this.gTanoy.scaleX = this.resX;
+--- scripts/Game_fla/MainTimeline.as:64596 ---
+64588:             this.promoY = 350 * this.resY;
+64589:          }
+64590:          this.gSpeech.x = this.screenWidth / 2;
+64591:          this.gSpeech.y = this.promoY;
+64592:          this.gSpeech.scaleX = this.resX;
+64593:          this.gSpeech.scaleY = this.resY;
+64594:          if(this.optTV > 0)
+64595:          {
+64596:             this.gSpeech.scaleX *= 0.95;
+64597:          }
+64598:          this.gSpeech.visible = false;
+64599:          if(this.screen == 50)
+64600:          {
+64601:             this.gTanoy = new TanoyIcon();
+64602:             addChild(this.gTanoy);
+64603:             this.gTanoy.x = -5 * this.resX;
+64604:             this.gTanoy.y = this.promoY;
+64605:             this.gTanoy.scaleX = this.resX;
+64606:             this.gTanoy.scaleY = this.resY;
+64607:             this.gTanoy.visible = false;
+64608:          }
+--- scripts/Game_fla/MainTimeline.as:64598 ---
+64590:          this.gSpeech.x = this.screenWidth / 2;
+64591:          this.gSpeech.y = this.promoY;
+64592:          this.gSpeech.scaleX = this.resX;
+64593:          this.gSpeech.scaleY = this.resY;
+64594:          if(this.optTV > 0)
+64595:          {
+64596:             this.gSpeech.scaleX *= 0.95;
+64597:          }
+64598:          this.gSpeech.visible = false;
+64599:          if(this.screen == 50)
+64600:          {
+64601:             this.gTanoy = new TanoyIcon();
+64602:             addChild(this.gTanoy);
+64603:             this.gTanoy.x = -5 * this.resX;
+64604:             this.gTanoy.y = this.promoY;
+64605:             this.gTanoy.scaleX = this.resX;
+64606:             this.gTanoy.scaleY = this.resY;
+64607:             this.gTanoy.visible = false;
+64608:          }
+64609:       }
+64610:       
+--- scripts/Game_fla/MainTimeline.as:64897 ---
+64889:                }
+64890:             }
+64891:             if(this.matchPromo != 0 && this.promoTim > 0 && (this.promoLineA != "" || this.promoLineB != ""))
+64892:             {
+64893:                this.DisplayPromo();
+64894:             }
+64895:             else
+64896:             {
+64897:                this.gSpeech.visible = false;
+64898:             }
+64899:             if(this.screen == 50)
+64900:             {
+64901:                if(this.matchPromo > 0 && this.matchPromo < 100)
+64902:                {
+64903:                   if(this.gTanoy.visible == false)
+64904:                   {
+64905:                      this.gTanoy.visible = true;
+64906:                   }
+64907:                   setChildIndex(this.gTanoy,numChildren - 1);
+64908:                   if(this.promoEnded > 0)
+64909:                   {
+--- scripts/Game_fla/MainTimeline.as:64951 ---
+64943:                   this.gPortrait[0] = null;
+64944:                }
+64945:             }
+64946:          }
+64947:       }
+64948:       
+64949:       public function DisplayPromo() : void
+64950:       {
+64951:          if(this.gSpeech.visible == false)
+64952:          {
+64953:             this.gSpeech.visible = true;
+64954:          }
+64955:          setChildIndex(this.gSpeech,numChildren - 1);
+64956:          if(this.promoFoc > 0)
+64957:          {
+64958:             if(this.gSpeech.Mouth.visible == false)
+64959:             {
+64960:                this.gSpeech.Mouth.visible = true;
+64961:             }
+64962:             this.promoTX = (this.pX[this.promoFoc] + this.camX) * this.camZoom - this.screenWidth / 2;
+64963:             this.promoX = this.promoTX;
+--- scripts/Game_fla/MainTimeline.as:64953 ---
+64945:             }
+64946:          }
+64947:       }
+64948:       
+64949:       public function DisplayPromo() : void
+64950:       {
+64951:          if(this.gSpeech.visible == false)
+64952:          {
+64953:             this.gSpeech.visible = true;
+64954:          }
+64955:          setChildIndex(this.gSpeech,numChildren - 1);
+64956:          if(this.promoFoc > 0)
+64957:          {
+64958:             if(this.gSpeech.Mouth.visible == false)
+64959:             {
+64960:                this.gSpeech.Mouth.visible = true;
+64961:             }
+64962:             this.promoTX = (this.pX[this.promoFoc] + this.camX) * this.camZoom - this.screenWidth / 2;
+64963:             this.promoX = this.promoTX;
+64964:             if(this.promoX < -245)
+64965:             {
+--- scripts/Game_fla/MainTimeline.as:64955 ---
+64947:       }
+64948:       
+64949:       public function DisplayPromo() : void
+64950:       {
+64951:          if(this.gSpeech.visible == false)
+64952:          {
+64953:             this.gSpeech.visible = true;
+64954:          }
+64955:          setChildIndex(this.gSpeech,numChildren - 1);
+64956:          if(this.promoFoc > 0)
+64957:          {
+64958:             if(this.gSpeech.Mouth.visible == false)
+64959:             {
+64960:                this.gSpeech.Mouth.visible = true;
+64961:             }
+64962:             this.promoTX = (this.pX[this.promoFoc] + this.camX) * this.camZoom - this.screenWidth / 2;
+64963:             this.promoX = this.promoTX;
+64964:             if(this.promoX < -245)
+64965:             {
+64966:                this.promoX = -245;
+64967:             }
+--- scripts/Game_fla/MainTimeline.as:64958 ---
+64950:       {
+64951:          if(this.gSpeech.visible == false)
+64952:          {
+64953:             this.gSpeech.visible = true;
+64954:          }
+64955:          setChildIndex(this.gSpeech,numChildren - 1);
+64956:          if(this.promoFoc > 0)
+64957:          {
+64958:             if(this.gSpeech.Mouth.visible == false)
+64959:             {
+64960:                this.gSpeech.Mouth.visible = true;
+64961:             }
+64962:             this.promoTX = (this.pX[this.promoFoc] + this.camX) * this.camZoom - this.screenWidth / 2;
+64963:             this.promoX = this.promoTX;
+64964:             if(this.promoX < -245)
+64965:             {
+64966:                this.promoX = -245;
+64967:             }
+64968:             if(this.promoX > 245)
+64969:             {
+64970:                this.promoX = 245;
+--- scripts/Game_fla/MainTimeline.as:64960 ---
+64952:          {
+64953:             this.gSpeech.visible = true;
+64954:          }
+64955:          setChildIndex(this.gSpeech,numChildren - 1);
+64956:          if(this.promoFoc > 0)
+64957:          {
+64958:             if(this.gSpeech.Mouth.visible == false)
+64959:             {
+64960:                this.gSpeech.Mouth.visible = true;
+64961:             }
+64962:             this.promoTX = (this.pX[this.promoFoc] + this.camX) * this.camZoom - this.screenWidth / 2;
+64963:             this.promoX = this.promoTX;
+64964:             if(this.promoX < -245)
+64965:             {
+64966:                this.promoX = -245;
+64967:             }
+64968:             if(this.promoX > 245)
+64969:             {
+64970:                this.promoX = 245;
+64971:             }
+64972:             this.gSpeech.Mouth.x = this.promoX;
+--- scripts/Game_fla/MainTimeline.as:64972 ---
+64964:             if(this.promoX < -245)
+64965:             {
+64966:                this.promoX = -245;
+64967:             }
+64968:             if(this.promoX > 245)
+64969:             {
+64970:                this.promoX = 245;
+64971:             }
+64972:             this.gSpeech.Mouth.x = this.promoX;
+64973:          }
+64974:          else if(this.gSpeech.Mouth.visible == true)
+64975:          {
+64976:             this.gSpeech.Mouth.visible = false;
+64977:          }
+64978:          this.promoX = this.screenWidth / 2;
+64979:          this.rangeX = 50;
+64980:          if(this.screen == 50 && this.matchPromo > 0 && this.matchPromo < 100)
+64981:          {
+64982:             this.promoX += 20 * this.resX;
+64983:             this.rangeX -= 5;
+64984:             if(this.optTV > 0)
+--- scripts/Game_fla/MainTimeline.as:64974 ---
+64966:                this.promoX = -245;
+64967:             }
+64968:             if(this.promoX > 245)
+64969:             {
+64970:                this.promoX = 245;
+64971:             }
+64972:             this.gSpeech.Mouth.x = this.promoX;
+64973:          }
+64974:          else if(this.gSpeech.Mouth.visible == true)
+64975:          {
+64976:             this.gSpeech.Mouth.visible = false;
+64977:          }
+64978:          this.promoX = this.screenWidth / 2;
+64979:          this.rangeX = 50;
+64980:          if(this.screen == 50 && this.matchPromo > 0 && this.matchPromo < 100)
+64981:          {
+64982:             this.promoX += 20 * this.resX;
+64983:             this.rangeX -= 5;
+64984:             if(this.optTV > 0)
+64985:             {
+64986:                this.promoX += 10;
+
+==============================================================================
+TERM: MouseEvent | matches: 4
+--- scripts/Game_fla/MainTimeline.as:7455 ---
+ 7447:                if(this.cCirclePoint == this.cOldCirclePoint - 2 || this.cCirclePoint == 7 && this.cOldCirclePoint == 1)
+ 7448:                {
+ 7449:                   --this.cCircleProgress;
+ 7450:                }
+ 7451:             }
+ 7452:          }
+ 7453:       }
+ 7454:       
+ 7455:       public function MousePress(event:MouseEvent) : void
+ 7456:       {
+ 7457:          if(this.cClick <= 0)
+ 7458:          {
+ 7459:             this.cMouseSX = mouseX;
+ 7460:             this.cMouseSY = mouseY;
+ 7461:          }
+ 7462:          this.cMouseX = mouseX;
+ 7463:          this.cMouseY = mouseY;
+ 7464:          this.cClick = 1;
+ 7465:          if(this.optDevice <= 1)
+ 7466:          {
+ 7467:             Mouse.show();
+--- scripts/Game_fla/MainTimeline.as:7471 ---
+ 7463:          this.cMouseY = mouseY;
+ 7464:          this.cClick = 1;
+ 7465:          if(this.optDevice <= 1)
+ 7466:          {
+ 7467:             Mouse.show();
+ 7468:          }
+ 7469:       }
+ 7470:       
+ 7471:       public function MouseRelease(event:MouseEvent) : void
+ 7472:       {
+ 7473:          this.cClick = -1;
+ 7474:       }
+ 7475:       
+ 7476:       public function KeyPress(event:KeyboardEvent) : void
+ 7477:       {
+ 7478:          this.SetKeyStatus(event.keyCode,1);
+ 7479:          if(event.keyCode == Keyboard.MENU || event.keyCode == Keyboard.BACK || event.keyCode == Keyboard.SEARCH)
+ 7480:          {
+ 7481:             event.preventDefault();
+ 7482:          }
+ 7483:          if(this.optGamepad > 0 && event.keyCode == Keyboard.HOME)
+--- scripts/Game_fla/MainTimeline.as:86632 ---
+86624:          this.cCircleProgress = 0;
+86625:          this.cClick = 0;
+86626:          this.cMouseX = 0;
+86627:          this.cMouseY = 0;
+86628:          this.cMouseSX = 0;
+86629:          this.cMouseSY = 0;
+86630:          this.cMouseOldX = 0;
+86631:          this.cMouseOldY = 0;
+86632:          stage.addEventListener(MouseEvent.MOUSE_DOWN,this.MousePress);
+86633:          stage.addEventListener(MouseEvent.MOUSE_UP,this.MouseRelease);
+86634:          this.cExit = 0;
+86635:          this.cAccess = 0;
+86636:          this.cPause = 0;
+86637:          this.cUp = 0;
+86638:          this.cDown = 0;
+86639:          this.cLeft = 0;
+86640:          this.cRight = 0;
+86641:          this.keyEnter = 0;
+86642:          this.keySpace = 0;
+86643:          this.keyCtrl = 0;
+86644:          this.keyShift = 0;
+--- scripts/Game_fla/MainTimeline.as:86633 ---
+86625:          this.cClick = 0;
+86626:          this.cMouseX = 0;
+86627:          this.cMouseY = 0;
+86628:          this.cMouseSX = 0;
+86629:          this.cMouseSY = 0;
+86630:          this.cMouseOldX = 0;
+86631:          this.cMouseOldY = 0;
+86632:          stage.addEventListener(MouseEvent.MOUSE_DOWN,this.MousePress);
+86633:          stage.addEventListener(MouseEvent.MOUSE_UP,this.MouseRelease);
+86634:          this.cExit = 0;
+86635:          this.cAccess = 0;
+86636:          this.cPause = 0;
+86637:          this.cUp = 0;
+86638:          this.cDown = 0;
+86639:          this.cLeft = 0;
+86640:          this.cRight = 0;
+86641:          this.keyEnter = 0;
+86642:          this.keySpace = 0;
+86643:          this.keyCtrl = 0;
+86644:          this.keyShift = 0;
+86645:          this.keyA = 0;
+
+==============================================================================
+TERM: TouchEvent | matches: 6
+--- scripts/Game_fla/MainTimeline.as:7233 ---
+ 7225:             if(this.optDevice != 3)
+ 7226:             {
+ 7227:                this.RestoreSounds();
+ 7228:             }
+ 7229:             this.screenPaused = 0;
+ 7230:          }
+ 7231:       }
+ 7232:       
+ 7233:       public function TouchBegin(e:TouchEvent) : void
+ 7234:       {
+ 7235:          if(!(this.screen == 50 && this.matchPromo > 0 && this.promoTim > 0 && e.stageY > 335 * this.resY))
+ 7236:          {
+ 7237:             if(this.optControl == 1)
+ 7238:             {
+ 7239:                if(e.stageX < this.screenWidth / 2)
+ 7240:                {
+ 7241:                   this.cTouchCount = 1;
+ 7242:                }
+ 7243:                else if(this.cTouch[2] > 0)
+ 7244:                {
+ 7245:                   this.cTouchCount = 3;
+--- scripts/Game_fla/MainTimeline.as:7282 ---
+ 7274:             if(this.optCircles > 0)
+ 7275:             {
+ 7276:                this.cyc = 1;
+ 7277:                this.cCirclePoint = this.NearestPoint(this.camX + this.pX[this.cyc],this.camY + (this.pY[this.cyc] - 75),this.cTouchX[this.t],this.cTouchY[this.t],4);
+ 7278:             }
+ 7279:          }
+ 7280:       }
+ 7281:       
+ 7282:       public function TouchMove(e:TouchEvent) : void
+ 7283:       {
+ 7284:          if(this.cTouch[1] == e.touchPointID + 1)
+ 7285:          {
+ 7286:             this.t = 1;
+ 7287:          }
+ 7288:          if(this.cTouch[2] == e.touchPointID + 1)
+ 7289:          {
+ 7290:             this.t = 2;
+ 7291:          }
+ 7292:          if(this.cTouch[3] == e.touchPointID + 1)
+ 7293:          {
+ 7294:             this.t = 3;
+--- scripts/Game_fla/MainTimeline.as:7300 ---
+ 7292:          if(this.cTouch[3] == e.touchPointID + 1)
+ 7293:          {
+ 7294:             this.t = 3;
+ 7295:          }
+ 7296:          this.cTouchX[this.t] = e.stageX;
+ 7297:          this.cTouchY[this.t] = e.stageY;
+ 7298:       }
+ 7299:       
+ 7300:       public function TouchRelease(e:TouchEvent) : void
+ 7301:       {
+ 7302:          if(this.cTouch[1] == e.touchPointID + 1)
+ 7303:          {
+ 7304:             this.t = 1;
+ 7305:          }
+ 7306:          if(this.cTouch[2] == e.touchPointID + 1)
+ 7307:          {
+ 7308:             this.t = 2;
+ 7309:          }
+ 7310:          if(this.cTouch[3] == e.touchPointID + 1)
+ 7311:          {
+ 7312:             this.t = 3;
+--- scripts/Game_fla/MainTimeline.as:86616 ---
+86608:             this.cTouch[this.t] = 0;
+86609:             this.cTouchTim[this.t] = 0;
+86610:             this.cTouchX[this.t] = 0;
+86611:             this.cTouchY[this.t] = 0;
+86612:             this.cTouchSX[this.t] = 0;
+86613:             this.cTouchSY[this.t] = 0;
+86614:          }
+86615:          Multitouch.inputMode = MultitouchInputMode.TOUCH_POINT;
+86616:          stage.addEventListener(TouchEvent.TOUCH_BEGIN,this.TouchBegin);
+86617:          stage.addEventListener(TouchEvent.TOUCH_MOVE,this.TouchMove);
+86618:          stage.addEventListener(TouchEvent.TOUCH_END,this.TouchRelease);
+86619:          this.nearestPoint = 0;
+86620:          this.cPinch = 0;
+86621:          this.cZigZag = 0;
+86622:          this.cCirclePoint = 0;
+86623:          this.cOldCirclePoint = 0;
+86624:          this.cCircleProgress = 0;
+86625:          this.cClick = 0;
+86626:          this.cMouseX = 0;
+86627:          this.cMouseY = 0;
+86628:          this.cMouseSX = 0;
+--- scripts/Game_fla/MainTimeline.as:86617 ---
+86609:             this.cTouchTim[this.t] = 0;
+86610:             this.cTouchX[this.t] = 0;
+86611:             this.cTouchY[this.t] = 0;
+86612:             this.cTouchSX[this.t] = 0;
+86613:             this.cTouchSY[this.t] = 0;
+86614:          }
+86615:          Multitouch.inputMode = MultitouchInputMode.TOUCH_POINT;
+86616:          stage.addEventListener(TouchEvent.TOUCH_BEGIN,this.TouchBegin);
+86617:          stage.addEventListener(TouchEvent.TOUCH_MOVE,this.TouchMove);
+86618:          stage.addEventListener(TouchEvent.TOUCH_END,this.TouchRelease);
+86619:          this.nearestPoint = 0;
+86620:          this.cPinch = 0;
+86621:          this.cZigZag = 0;
+86622:          this.cCirclePoint = 0;
+86623:          this.cOldCirclePoint = 0;
+86624:          this.cCircleProgress = 0;
+86625:          this.cClick = 0;
+86626:          this.cMouseX = 0;
+86627:          this.cMouseY = 0;
+86628:          this.cMouseSX = 0;
+86629:          this.cMouseSY = 0;
+--- scripts/Game_fla/MainTimeline.as:86618 ---
+86610:             this.cTouchX[this.t] = 0;
+86611:             this.cTouchY[this.t] = 0;
+86612:             this.cTouchSX[this.t] = 0;
+86613:             this.cTouchSY[this.t] = 0;
+86614:          }
+86615:          Multitouch.inputMode = MultitouchInputMode.TOUCH_POINT;
+86616:          stage.addEventListener(TouchEvent.TOUCH_BEGIN,this.TouchBegin);
+86617:          stage.addEventListener(TouchEvent.TOUCH_MOVE,this.TouchMove);
+86618:          stage.addEventListener(TouchEvent.TOUCH_END,this.TouchRelease);
+86619:          this.nearestPoint = 0;
+86620:          this.cPinch = 0;
+86621:          this.cZigZag = 0;
+86622:          this.cCirclePoint = 0;
+86623:          this.cOldCirclePoint = 0;
+86624:          this.cCircleProgress = 0;
+86625:          this.cClick = 0;
+86626:          this.cMouseX = 0;
+86627:          this.cMouseY = 0;
+86628:          this.cMouseSX = 0;
+86629:          this.cMouseSY = 0;
+86630:          this.cMouseOldX = 0;
+
+==============================================================================
+TERM: MOUSE_DOWN | matches: 1
+--- scripts/Game_fla/MainTimeline.as:86632 ---
+86624:          this.cCircleProgress = 0;
+86625:          this.cClick = 0;
+86626:          this.cMouseX = 0;
+86627:          this.cMouseY = 0;
+86628:          this.cMouseSX = 0;
+86629:          this.cMouseSY = 0;
+86630:          this.cMouseOldX = 0;
+86631:          this.cMouseOldY = 0;
+86632:          stage.addEventListener(MouseEvent.MOUSE_DOWN,this.MousePress);
+86633:          stage.addEventListener(MouseEvent.MOUSE_UP,this.MouseRelease);
+86634:          this.cExit = 0;
+86635:          this.cAccess = 0;
+86636:          this.cPause = 0;
+86637:          this.cUp = 0;
+86638:          this.cDown = 0;
+86639:          this.cLeft = 0;
+86640:          this.cRight = 0;
+86641:          this.keyEnter = 0;
+86642:          this.keySpace = 0;
+86643:          this.keyCtrl = 0;
+86644:          this.keyShift = 0;
+
+==============================================================================
+TERM: MOUSE_UP | matches: 1
+--- scripts/Game_fla/MainTimeline.as:86633 ---
+86625:          this.cClick = 0;
+86626:          this.cMouseX = 0;
+86627:          this.cMouseY = 0;
+86628:          this.cMouseSX = 0;
+86629:          this.cMouseSY = 0;
+86630:          this.cMouseOldX = 0;
+86631:          this.cMouseOldY = 0;
+86632:          stage.addEventListener(MouseEvent.MOUSE_DOWN,this.MousePress);
+86633:          stage.addEventListener(MouseEvent.MOUSE_UP,this.MouseRelease);
+86634:          this.cExit = 0;
+86635:          this.cAccess = 0;
+86636:          this.cPause = 0;
+86637:          this.cUp = 0;
+86638:          this.cDown = 0;
+86639:          this.cLeft = 0;
+86640:          this.cRight = 0;
+86641:          this.keyEnter = 0;
+86642:          this.keySpace = 0;
+86643:          this.keyCtrl = 0;
+86644:          this.keyShift = 0;
+86645:          this.keyA = 0;
+
+==============================================================================
+TERM: CLICK | matches: 188
+--- scripts/ClickSound.as:5 ---
+    1: package
+    2: {
+    3:    import flash.media.Sound;
+    4:    
+    5:    [Embed(source="/_assets/138_ClickSound.mp3")]
+    6:    public dynamic class ClickSound extends Sound
+    7:    {
+    8:       
+    9:       public function ClickSound()
+   10:       {
+   11:          super();
+   12:       }
+   13:    }
+   14: }
+   15: 
+--- scripts/ClickSound.as:6 ---
+    1: package
+    2: {
+    3:    import flash.media.Sound;
+    4:    
+    5:    [Embed(source="/_assets/138_ClickSound.mp3")]
+    6:    public dynamic class ClickSound extends Sound
+    7:    {
+    8:       
+    9:       public function ClickSound()
+   10:       {
+   11:          super();
+   12:       }
+   13:    }
+   14: }
+   15: 
+--- scripts/ClickSound.as:9 ---
+    1: package
+    2: {
+    3:    import flash.media.Sound;
+    4:    
+    5:    [Embed(source="/_assets/138_ClickSound.mp3")]
+    6:    public dynamic class ClickSound extends Sound
+    7:    {
+    8:       
+    9:       public function ClickSound()
+   10:       {
+   11:          super();
+   12:       }
+   13:    }
+   14: }
+   15: 
+--- scripts/Game_fla/MainTimeline.as:549 ---
+  541:       public var adShowing:int;
+  542:       
+  543:       public var adShown:int;
+  544:       
+  545:       public var adLoaded:int;
+  546:       
+  547:       public var adTim:int;
+  548:       
+  549:       public var adClicked:int;
+  550:       
+  551:       public var adLinked:int;
+  552:       
+  553:       public var adRequest:int;
+  554:       
+  555:       public var adSpacing:int;
+  556:       
+  557:       public var adDelay:int;
+  558:       
+  559:       public var adWindow:StageWebView;
+  560:       
+  561:       public var adURL:String;
+--- scripts/Game_fla/MainTimeline.as:595 ---
+  587:       public var chThemeVol:Number;
+  588:       
+  589:       public var chThemeTarget:Number;
+  590:       
+  591:       public var chThemeChange:int;
+  592:       
+  593:       public var sTheme:*;
+  594:       
+  595:       public var sClick:Sound;
+  596:       
+  597:       public var sBrowse:Sound;
+  598:       
+  599:       public var sProceed:Sound;
+  600:       
+  601:       public var sBack:Sound;
+  602:       
+  603:       public var sBlock:Sound;
+  604:       
+  605:       public var sIncrease:Sound;
+  606:       
+  607:       public var sDecrease:Sound;
+--- scripts/Game_fla/MainTimeline.as:937 ---
+  929:       public var menuOldVariable:Array;
+  930:       
+  931:       public var menuEntry:Array;
+  932:       
+  933:       public var menuActive:Array;
+  934:       
+  935:       public var menuColoured:Array;
+  936:       
+  937:       public var menuClicked:Array;
+  938:       
+  939:       public var menuPortrait:Array;
+  940:       
+  941:       public var menuIcon:Array;
+  942:       
+  943:       public var menuSlider:Array;
+  944:       
+  945:       public var menuSliderClicked:Array;
+  946:       
+  947:       public var menuArrow:Array;
+  948:       
+  949:       public var menuArrowTim:Array;
+--- scripts/Game_fla/MainTimeline.as:945 ---
+  937:       public var menuClicked:Array;
+  938:       
+  939:       public var menuPortrait:Array;
+  940:       
+  941:       public var menuIcon:Array;
+  942:       
+  943:       public var menuSlider:Array;
+  944:       
+  945:       public var menuSliderClicked:Array;
+  946:       
+  947:       public var menuArrow:Array;
+  948:       
+  949:       public var menuArrowTim:Array;
+  950:       
+  951:       public var menuActiveColourA:*;
+  952:       
+  953:       public var menuInactiveColourA:*;
+  954:       
+  955:       public var menuActiveColourB:*;
+  956:       
+  957:       public var menuInactiveColourB:*;
+--- scripts/Game_fla/MainTimeline.as:1027 ---
+ 1019:       public var cZigZag:int;
+ 1020:       
+ 1021:       public var cCirclePoint:int;
+ 1022:       
+ 1023:       public var cOldCirclePoint:int;
+ 1024:       
+ 1025:       public var cCircleProgress:int;
+ 1026:       
+ 1027:       public var cClick:int;
+ 1028:       
+ 1029:       public var cMouseX:Number;
+ 1030:       
+ 1031:       public var cMouseY:Number;
+ 1032:       
+ 1033:       public var cMouseSX:Number;
+ 1034:       
+ 1035:       public var cMouseSY:Number;
+ 1036:       
+ 1037:       public var cMouseOldX:Number;
+ 1038:       
+ 1039:       public var cMouseOldY:Number;
+--- scripts/Game_fla/MainTimeline.as:3703 ---
+ 3695:                   if(this.screenSize >= 7 && this.screen != 50 && this.Rnd(0,1) == 0)
+ 3696:                   {
+ 3697:                      adSize = AdMobAdType.IAB_LEADERBOARD;
+ 3698:                   }
+ 3699:                   AdMob.showAd(adSize,alignX,alignY);
+ 3700:                }
+ 3701:                this.adLoaded = 1;
+ 3702:                this.adLinked = 0;
+ 3703:                this.adClicked = 0;
+ 3704:                this.adTim = 0;
+ 3705:             }
+ 3706:             if(this.adType == 3)
+ 3707:             {
+ 3708:                if(startY > this.screenHeight / 2)
+ 3709:                {
+ 3710:                   IAd.iAd.createBannerAd(IAdBannerAlignment.BOTTOM,IAdContentSize.LANDSCAPE);
+ 3711:                   this.adLoaded = 1;
+ 3712:                }
+ 3713:                else
+ 3714:                {
+ 3715:                   IAd.iAd.createBannerAd(IAdBannerAlignment.TOP,IAdContentSize.LANDSCAPE);
+--- scripts/Game_fla/MainTimeline.as:3721 ---
+ 3713:                else
+ 3714:                {
+ 3715:                   IAd.iAd.createBannerAd(IAdBannerAlignment.TOP,IAdContentSize.LANDSCAPE);
+ 3716:                   this.adLoaded = 2;
+ 3717:                }
+ 3718:                IAd.iAd.setBannerVisibility(true,true);
+ 3719:                this.adShown = 0;
+ 3720:                this.adLinked = 0;
+ 3721:                this.adClicked = 0;
+ 3722:                this.adTim = 0;
+ 3723:             }
+ 3724:             if(this.adType == 4)
+ 3725:             {
+ 3726:                if(startY > this.screenHeight / 2)
+ 3727:                {
+ 3728:                   align = BannerPosition.BOTTOM;
+ 3729:                   if(startX == 0)
+ 3730:                   {
+ 3731:                      align = BannerPosition.BOTTOM_LEFT;
+ 3732:                   }
+ 3733:                   if(startX == this.screenWidth - this.adWidth)
+--- scripts/Game_fla/MainTimeline.as:3755 ---
+ 3747:                   {
+ 3748:                      align = BannerPosition.TOP_RIGHT;
+ 3749:                   }
+ 3750:                   this.adShowing = 2;
+ 3751:                }
+ 3752:                AdinCube.Banner.show(BannerSize.BANNER_320x50,align);
+ 3753:                this.adLoaded = 1;
+ 3754:                this.adLinked = 0;
+ 3755:                this.adClicked = 0;
+ 3756:                this.adTim = 0;
+ 3757:             }
+ 3758:          }
+ 3759:       }
+ 3760:       
+ 3761:       public function LoadedHTML(event:Event) : void
+ 3762:       {
+ 3763:          this.adLoaded += 1;
+ 3764:          if(this.optDevice <= 1 && this.adLoaded >= 2 && this.adLinked == 0)
+ 3765:          {
+ 3766:             this.adClicked = 1;
+ 3767:             this.adLinked = 1;
+--- scripts/Game_fla/MainTimeline.as:3766 ---
+ 3758:          }
+ 3759:       }
+ 3760:       
+ 3761:       public function LoadedHTML(event:Event) : void
+ 3762:       {
+ 3763:          this.adLoaded += 1;
+ 3764:          if(this.optDevice <= 1 && this.adLoaded >= 2 && this.adLinked == 0)
+ 3765:          {
+ 3766:             this.adClicked = 1;
+ 3767:             this.adLinked = 1;
+ 3768:             this.RemoveAd();
+ 3769:          }
+ 3770:       }
+ 3771:       
+ 3772:       public function UpdateHTML(event:LocationChangeEvent) : void
+ 3773:       {
+ 3774:          if(this.adLoaded > 0 && event.location != this.adURL && event.location != this.adPassback && this.adLinked == 0)
+ 3775:          {
+ 3776:             this.sBrowse.play();
+ 3777:             navigateToURL(new URLRequest(event.location));
+ 3778:             this.adClicked = 1;
+--- scripts/Game_fla/MainTimeline.as:3778 ---
+ 3770:       }
+ 3771:       
+ 3772:       public function UpdateHTML(event:LocationChangeEvent) : void
+ 3773:       {
+ 3774:          if(this.adLoaded > 0 && event.location != this.adURL && event.location != this.adPassback && this.adLinked == 0)
+ 3775:          {
+ 3776:             this.sBrowse.play();
+ 3777:             navigateToURL(new URLRequest(event.location));
+ 3778:             this.adClicked = 1;
+ 3779:             this.adLinked = 1;
+ 3780:             this.RemoveAd();
+ 3781:          }
+ 3782:       }
+ 3783:       
+ 3784:       public function MoveAd(newPosition:int) : void
+ 3785:       {
+ 3786:          this.adShowing = newPosition;
+ 3787:       }
+ 3788:       
+ 3789:       public function RemoveAd() : void
+ 3790:       {
+--- scripts/Game_fla/MainTimeline.as:5173 ---
+ 5165:                this.menuBox[cyc].scaleX = this.resX;
+ 5166:                this.menuBox[cyc].scaleY = this.resY;
+ 5167:                this.menuX[cyc] *= this.resX;
+ 5168:                this.menuY[cyc] *= this.resY;
+ 5169:                this.menuBox[cyc].x = this.menuX[cyc];
+ 5170:                this.menuBox[cyc].y = this.menuY[cyc];
+ 5171:                this.menuActive[cyc] = 1;
+ 5172:                this.menuColoured[cyc] = 1;
+ 5173:                this.menuClicked[cyc] = 0;
+ 5174:                if(this.menuBox[cyc].Highlight != null)
+ 5175:                {
+ 5176:                   this.ChangeColour(this.menuBox[cyc].Highlight,1,0.7,0.4);
+ 5177:                   this.menuBox[cyc].Highlight.alpha = 0;
+ 5178:                }
+ 5179:                if(this.menuBox[cyc].Tick != null)
+ 5180:                {
+ 5181:                   this.menuBox[cyc].Tick.visible = false;
+ 5182:                }
+ 5183:             }
+ 5184:          }
+ 5185:          if(this.optLanguage > 0)
+--- scripts/Game_fla/MainTimeline.as:5218 ---
+ 5210:       
+ 5211:       public function MenuCycle() : void
+ 5212:       {
+ 5213:          var cyc:int = 0;
+ 5214:          var tempX:Number = NaN;
+ 5215:          var tempY:Number = NaN;
+ 5216:          var tempWidth:Number = NaN;
+ 5217:          var tempHeight:Number = NaN;
+ 5218:          var oldClick:int = 0;
+ 5219:          var speeder:Number = NaN;
+ 5220:          if(this.no_boxes > 0)
+ 5221:          {
+ 5222:             for(cyc = 1; cyc <= this.no_boxes; cyc++)
+ 5223:             {
+ 5224:                tempX = Number(this.menuX[cyc]);
+ 5225:                tempY = Number(this.menuY[cyc]);
+ 5226:                tempWidth = 140 * this.menuBox[cyc].scaleX / 2;
+ 5227:                tempHeight = 30 * this.menuBox[cyc].scaleY / 2;
+ 5228:                if(this.menuType[cyc] >= 3 && this.menuType[cyc] <= 4)
+ 5229:                {
+ 5230:                   tempWidth = 280 * this.menuBox[cyc].scaleX / 2;
+--- scripts/Game_fla/MainTimeline.as:5236 ---
+ 5228:                if(this.menuType[cyc] >= 3 && this.menuType[cyc] <= 4)
+ 5229:                {
+ 5230:                   tempWidth = 280 * this.menuBox[cyc].scaleX / 2;
+ 5231:                }
+ 5232:                if(this.menuType[cyc] == 7)
+ 5233:                {
+ 5234:                   tempWidth = 60 * this.menuBox[cyc].scaleX / 2;
+ 5235:                }
+ 5236:                oldClick = int(this.menuClicked[cyc]);
+ 5237:                this.menuClicked[cyc] = 0;
+ 5238:                if(this.menuActive[cyc] >= 0)
+ 5239:                {
+ 5240:                   if(this.menuBox[cyc].TitleText != null)
+ 5241:                   {
+ 5242:                      this.menuBox[cyc].TitleText.selectable = false;
+ 5243:                   }
+ 5244:                   if(this.menuBox[cyc].ValueText != null)
+ 5245:                   {
+ 5246:                      this.menuBox[cyc].ValueText.selectable = false;
+ 5247:                   }
+ 5248:                   if(this.gotim > 5)
+--- scripts/Game_fla/MainTimeline.as:5237 ---
+ 5229:                {
+ 5230:                   tempWidth = 280 * this.menuBox[cyc].scaleX / 2;
+ 5231:                }
+ 5232:                if(this.menuType[cyc] == 7)
+ 5233:                {
+ 5234:                   tempWidth = 60 * this.menuBox[cyc].scaleX / 2;
+ 5235:                }
+ 5236:                oldClick = int(this.menuClicked[cyc]);
+ 5237:                this.menuClicked[cyc] = 0;
+ 5238:                if(this.menuActive[cyc] >= 0)
+ 5239:                {
+ 5240:                   if(this.menuBox[cyc].TitleText != null)
+ 5241:                   {
+ 5242:                      this.menuBox[cyc].TitleText.selectable = false;
+ 5243:                   }
+ 5244:                   if(this.menuBox[cyc].ValueText != null)
+ 5245:                   {
+ 5246:                      this.menuBox[cyc].ValueText.selectable = false;
+ 5247:                   }
+ 5248:                   if(this.gotim > 5)
+ 5249:                   {
+--- scripts/Game_fla/MainTimeline.as:5272 ---
+ 5264:                                  this.menuBox[cyc].ValueText.selectable = true;
+ 5265:                               }
+ 5266:                               else
+ 5267:                               {
+ 5268:                                  this.menuBox[cyc].TitleText.selectable = true;
+ 5269:                               }
+ 5270:                            }
+ 5271:                            this.viable = 1;
+ 5272:                            if(this.cClick > 0 && this.viable > 0)
+ 5273:                            {
+ 5274:                               if(mouseX >= tempX)
+ 5275:                               {
+ 5276:                                  this.menuClicked[cyc] = 1;
+ 5277:                               }
+ 5278:                               else
+ 5279:                               {
+ 5280:                                  this.menuClicked[cyc] = -1;
+ 5281:                               }
+ 5282:                               this.foc = cyc;
+ 5283:                            }
+ 5284:                         }
+
+==============================================================================
+TERM: addEventListener | matches: 56
+--- scripts/Game_fla/MainTimeline.as:9246 ---
+ 9238:                trace("Device ID: " + device.id + " Device Name: " + device.name);
+ 9239:                if(this.padConnected[cyc] > 0)
+ 9240:                {
+ 9241:                   for(count = 0; count < device.numControls; count++)
+ 9242:                   {
+ 9243:                      control = device.getControlAt(count);
+ 9244:                      if(cyc <= 1 || cyc > 4)
+ 9245:                      {
+ 9246:                         control.addEventListener(Event.CHANGE,this.UpdateP1Gamepad);
+ 9247:                      }
+ 9248:                      if(cyc == 2)
+ 9249:                      {
+ 9250:                         control.addEventListener(Event.CHANGE,this.UpdateP2Gamepad);
+ 9251:                      }
+ 9252:                      if(cyc == 3)
+ 9253:                      {
+ 9254:                         control.addEventListener(Event.CHANGE,this.UpdateP3Gamepad);
+ 9255:                      }
+ 9256:                      if(cyc == 4)
+ 9257:                      {
+ 9258:                         control.addEventListener(Event.CHANGE,this.UpdateP4Gamepad);
+--- scripts/Game_fla/MainTimeline.as:9250 ---
+ 9242:                   {
+ 9243:                      control = device.getControlAt(count);
+ 9244:                      if(cyc <= 1 || cyc > 4)
+ 9245:                      {
+ 9246:                         control.addEventListener(Event.CHANGE,this.UpdateP1Gamepad);
+ 9247:                      }
+ 9248:                      if(cyc == 2)
+ 9249:                      {
+ 9250:                         control.addEventListener(Event.CHANGE,this.UpdateP2Gamepad);
+ 9251:                      }
+ 9252:                      if(cyc == 3)
+ 9253:                      {
+ 9254:                         control.addEventListener(Event.CHANGE,this.UpdateP3Gamepad);
+ 9255:                      }
+ 9256:                      if(cyc == 4)
+ 9257:                      {
+ 9258:                         control.addEventListener(Event.CHANGE,this.UpdateP4Gamepad);
+ 9259:                      }
+ 9260:                   }
+ 9261:                   if(this.screen == 0 && cyc == 1)
+ 9262:                   {
+--- scripts/Game_fla/MainTimeline.as:9254 ---
+ 9246:                         control.addEventListener(Event.CHANGE,this.UpdateP1Gamepad);
+ 9247:                      }
+ 9248:                      if(cyc == 2)
+ 9249:                      {
+ 9250:                         control.addEventListener(Event.CHANGE,this.UpdateP2Gamepad);
+ 9251:                      }
+ 9252:                      if(cyc == 3)
+ 9253:                      {
+ 9254:                         control.addEventListener(Event.CHANGE,this.UpdateP3Gamepad);
+ 9255:                      }
+ 9256:                      if(cyc == 4)
+ 9257:                      {
+ 9258:                         control.addEventListener(Event.CHANGE,this.UpdateP4Gamepad);
+ 9259:                      }
+ 9260:                   }
+ 9261:                   if(this.screen == 0 && cyc == 1)
+ 9262:                   {
+ 9263:                      this.LoadCalibration();
+ 9264:                   }
+ 9265:                   if(this.screen == 0 || this.gamPPV > 0)
+ 9266:                   {
+--- scripts/Game_fla/MainTimeline.as:9258 ---
+ 9250:                         control.addEventListener(Event.CHANGE,this.UpdateP2Gamepad);
+ 9251:                      }
+ 9252:                      if(cyc == 3)
+ 9253:                      {
+ 9254:                         control.addEventListener(Event.CHANGE,this.UpdateP3Gamepad);
+ 9255:                      }
+ 9256:                      if(cyc == 4)
+ 9257:                      {
+ 9258:                         control.addEventListener(Event.CHANGE,this.UpdateP4Gamepad);
+ 9259:                      }
+ 9260:                   }
+ 9261:                   if(this.screen == 0 && cyc == 1)
+ 9262:                   {
+ 9263:                      this.LoadCalibration();
+ 9264:                   }
+ 9265:                   if(this.screen == 0 || this.gamPPV > 0)
+ 9266:                   {
+ 9267:                      this.optGamepad = 1;
+ 9268:                   }
+ 9269:                   if(this.optDevice <= 1)
+ 9270:                   {
+--- scripts/Game_fla/MainTimeline.as:11795 ---
+11787:       
+11788:       public function LoadFrames() : void
+11789:       {
+11790:          trace("Loading animation.");
+11791:          if(this.optLoad == 1)
+11792:          {
+11793:             fileDir = new URLRequest("Frames.txt");
+11794:             this.file.load(fileDir);
+11795:             this.file.addEventListener(Event.COMPLETE,this.FramesLoaded);
+11796:          }
+11797:          else
+11798:          {
+11799:             this.file = File.applicationDirectory.resolvePath("Frames.txt");
+11800:             this.file.addEventListener(Event.COMPLETE,this.FramesLoaded);
+11801:             this.file.load();
+11802:          }
+11803:       }
+11804:       
+11805:       public function FramesLoaded(event:Event) : void
+11806:       {
+11807:          this.fileString = this.file.data;
+--- scripts/Game_fla/MainTimeline.as:11800 ---
+11792:          {
+11793:             fileDir = new URLRequest("Frames.txt");
+11794:             this.file.load(fileDir);
+11795:             this.file.addEventListener(Event.COMPLETE,this.FramesLoaded);
+11796:          }
+11797:          else
+11798:          {
+11799:             this.file = File.applicationDirectory.resolvePath("Frames.txt");
+11800:             this.file.addEventListener(Event.COMPLETE,this.FramesLoaded);
+11801:             this.file.load();
+11802:          }
+11803:       }
+11804:       
+11805:       public function FramesLoaded(event:Event) : void
+11806:       {
+11807:          this.fileString = this.file.data;
+11808:          this.fileContents = this.fileString.split("|");
+11809:          this.fileCount = 0;
+11810:          this.no_saved = int(this.fileContents[this.fileCount]);
+11811:          this.fileCount += 1;
+11812:          for(this.cyc = 0; this.cyc <= this.no_saved; ++this.cyc)
+--- scripts/Game_fla/MainTimeline.as:16012 ---
+16004:       
+16005:       public function LoadDefaultChars() : void
+16006:       {
+16007:          trace("Loading characters.");
+16008:          if(this.optLoad == 1)
+16009:          {
+16010:             fileDir = new URLRequest("Characters.txt");
+16011:             this.file.load(fileDir);
+16012:             this.file.addEventListener(Event.COMPLETE,this.LoadedDefaultChars);
+16013:          }
+16014:          else
+16015:          {
+16016:             this.file = File.applicationDirectory.resolvePath("Characters.txt");
+16017:             this.file.addEventListener(Event.COMPLETE,this.LoadedDefaultChars);
+16018:             this.file.load();
+16019:          }
+16020:       }
+16021:       
+16022:       public function LoadedDefaultChars(event:Event) : void
+16023:       {
+16024:          this.fileString = this.file.data;
+--- scripts/Game_fla/MainTimeline.as:16017 ---
+16009:          {
+16010:             fileDir = new URLRequest("Characters.txt");
+16011:             this.file.load(fileDir);
+16012:             this.file.addEventListener(Event.COMPLETE,this.LoadedDefaultChars);
+16013:          }
+16014:          else
+16015:          {
+16016:             this.file = File.applicationDirectory.resolvePath("Characters.txt");
+16017:             this.file.addEventListener(Event.COMPLETE,this.LoadedDefaultChars);
+16018:             this.file.load();
+16019:          }
+16020:       }
+16021:       
+16022:       public function LoadedDefaultChars(event:Event) : void
+16023:       {
+16024:          this.fileString = this.file.data;
+16025:          this.fileContents = this.fileString.split("|");
+16026:          this.fileCount = 0;
+16027:          this.no_saved = int(this.fileContents[this.fileCount]);
+16028:          this.fileCount += 1;
+16029:          if(this.no_saved > this.no_chars)
+--- scripts/Game_fla/MainTimeline.as:86207 ---
+86199:          this.productSubs = new Array();
+86200:          this.productKey = "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA722LWRry/n235hiQvEPP9sFp8jeSrxugdYNU0zbKZ4bntUMyyotUj9HWxPdO8S3mX098XomT2ZmSE7RwCNN6xYfAH9NWJ29/AMsXZYuLpAMr4LQ+0NniwMYkN0Rh8dN1B1+xFHowEK1YImb0wPKpcdMAialIx4n/Yk73wXaVvndpdhmBmGBoRkE/IHYTYYq5I3F+fMu+ePwmEqJKJT+tlyNgBMuPjXPhDrmRjgV/hhQMwCRLgujwe4audY6B6TM6zV1JzunrOEtT+xv108+QzKfAb3Sxl7Y14Lfigsq0LLLP86KfI5sElmK7tTqb0U04eHKKp9RbCvBFLQD2zvuMrQIDAQAB";
+86201:          this.productToken = "None";
+86202:          this.productSignature = "None";
+86203:          this.testReport = "";
+86204:          this.optPurchases = 0;
+86205:          if(Boolean(InAppBilling.isSupported) && InAppBilling.service.implementation == "Android")
+86206:          {
+86207:             InAppBilling.service.addEventListener(InAppBillingEvent.SETUP_SUCCESS,this.setup_successHandler);
+86208:             InAppBilling.service.addEventListener(InAppBillingEvent.SETUP_FAILURE,this.setup_failureHandler);
+86209:             InAppBilling.service.addEventListener(InAppBillingEvent.PRODUCTS_LOADED,this.products_loadedHandler);
+86210:             InAppBilling.service.addEventListener(InAppBillingEvent.PRODUCTS_FAILED,this.products_failedHandler);
+86211:             InAppBilling.service.addEventListener(InAppBillingEvent.INVALID_PRODUCT,this.product_invalidHandler);
+86212:             InAppBilling.service.addEventListener(InAppBillingEvent.RESTORE_PURCHASES_SUCCESS,this.restorePurchases_successHandler);
+86213:             InAppBilling.service.addEventListener(InAppBillingEvent.RESTORE_PURCHASES_FAILED,this.restorePurchases_failedHandler);
+86214:             InAppBilling.service.addEventListener(PurchaseEvent.PURCHASES_UPDATED,this.purchases_updatedHandler);
+86215:             InAppBilling.service.addEventListener(PurchaseEvent.PURCHASE_FAILED,this.purchase_failedHandler);
+86216:             InAppBilling.service.addEventListener(PurchaseRequestEvent.SHOULD_ADD_PURCHASE,this.purchaseRequest_shouldAddPurchaseHandler);
+86217:             if(InAppBilling.service.isGetPurchasesSupported)
+86218:             {
+86219:                InAppBilling.service.addEventListener(PurchaseEvent.GET_PURCHASES_COMPLETE,this.getPurchasesCompleteHandler);
+--- scripts/Game_fla/MainTimeline.as:86208 ---
+86200:          this.productKey = "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA722LWRry/n235hiQvEPP9sFp8jeSrxugdYNU0zbKZ4bntUMyyotUj9HWxPdO8S3mX098XomT2ZmSE7RwCNN6xYfAH9NWJ29/AMsXZYuLpAMr4LQ+0NniwMYkN0Rh8dN1B1+xFHowEK1YImb0wPKpcdMAialIx4n/Yk73wXaVvndpdhmBmGBoRkE/IHYTYYq5I3F+fMu+ePwmEqJKJT+tlyNgBMuPjXPhDrmRjgV/hhQMwCRLgujwe4audY6B6TM6zV1JzunrOEtT+xv108+QzKfAb3Sxl7Y14Lfigsq0LLLP86KfI5sElmK7tTqb0U04eHKKp9RbCvBFLQD2zvuMrQIDAQAB";
+86201:          this.productToken = "None";
+86202:          this.productSignature = "None";
+86203:          this.testReport = "";
+86204:          this.optPurchases = 0;
+86205:          if(Boolean(InAppBilling.isSupported) && InAppBilling.service.implementation == "Android")
+86206:          {
+86207:             InAppBilling.service.addEventListener(InAppBillingEvent.SETUP_SUCCESS,this.setup_successHandler);
+86208:             InAppBilling.service.addEventListener(InAppBillingEvent.SETUP_FAILURE,this.setup_failureHandler);
+86209:             InAppBilling.service.addEventListener(InAppBillingEvent.PRODUCTS_LOADED,this.products_loadedHandler);
+86210:             InAppBilling.service.addEventListener(InAppBillingEvent.PRODUCTS_FAILED,this.products_failedHandler);
+86211:             InAppBilling.service.addEventListener(InAppBillingEvent.INVALID_PRODUCT,this.product_invalidHandler);
+86212:             InAppBilling.service.addEventListener(InAppBillingEvent.RESTORE_PURCHASES_SUCCESS,this.restorePurchases_successHandler);
+86213:             InAppBilling.service.addEventListener(InAppBillingEvent.RESTORE_PURCHASES_FAILED,this.restorePurchases_failedHandler);
+86214:             InAppBilling.service.addEventListener(PurchaseEvent.PURCHASES_UPDATED,this.purchases_updatedHandler);
+86215:             InAppBilling.service.addEventListener(PurchaseEvent.PURCHASE_FAILED,this.purchase_failedHandler);
+86216:             InAppBilling.service.addEventListener(PurchaseRequestEvent.SHOULD_ADD_PURCHASE,this.purchaseRequest_shouldAddPurchaseHandler);
+86217:             if(InAppBilling.service.isGetPurchasesSupported)
+86218:             {
+86219:                InAppBilling.service.addEventListener(PurchaseEvent.GET_PURCHASES_COMPLETE,this.getPurchasesCompleteHandler);
+86220:                InAppBilling.service.addEventListener(PurchaseEvent.GET_PURCHASES_FAILED,this.getPurchasesFailedHandler);
+--- scripts/Game_fla/MainTimeline.as:86209 ---
+86201:          this.productToken = "None";
+86202:          this.productSignature = "None";
+86203:          this.testReport = "";
+86204:          this.optPurchases = 0;
+86205:          if(Boolean(InAppBilling.isSupported) && InAppBilling.service.implementation == "Android")
+86206:          {
+86207:             InAppBilling.service.addEventListener(InAppBillingEvent.SETUP_SUCCESS,this.setup_successHandler);
+86208:             InAppBilling.service.addEventListener(InAppBillingEvent.SETUP_FAILURE,this.setup_failureHandler);
+86209:             InAppBilling.service.addEventListener(InAppBillingEvent.PRODUCTS_LOADED,this.products_loadedHandler);
+86210:             InAppBilling.service.addEventListener(InAppBillingEvent.PRODUCTS_FAILED,this.products_failedHandler);
+86211:             InAppBilling.service.addEventListener(InAppBillingEvent.INVALID_PRODUCT,this.product_invalidHandler);
+86212:             InAppBilling.service.addEventListener(InAppBillingEvent.RESTORE_PURCHASES_SUCCESS,this.restorePurchases_successHandler);
+86213:             InAppBilling.service.addEventListener(InAppBillingEvent.RESTORE_PURCHASES_FAILED,this.restorePurchases_failedHandler);
+86214:             InAppBilling.service.addEventListener(PurchaseEvent.PURCHASES_UPDATED,this.purchases_updatedHandler);
+86215:             InAppBilling.service.addEventListener(PurchaseEvent.PURCHASE_FAILED,this.purchase_failedHandler);
+86216:             InAppBilling.service.addEventListener(PurchaseRequestEvent.SHOULD_ADD_PURCHASE,this.purchaseRequest_shouldAddPurchaseHandler);
+86217:             if(InAppBilling.service.isGetPurchasesSupported)
+86218:             {
+86219:                InAppBilling.service.addEventListener(PurchaseEvent.GET_PURCHASES_COMPLETE,this.getPurchasesCompleteHandler);
+86220:                InAppBilling.service.addEventListener(PurchaseEvent.GET_PURCHASES_FAILED,this.getPurchasesFailedHandler);
+86221:             }
+--- scripts/Game_fla/MainTimeline.as:86210 ---
+86202:          this.productSignature = "None";
+86203:          this.testReport = "";
+86204:          this.optPurchases = 0;
+86205:          if(Boolean(InAppBilling.isSupported) && InAppBilling.service.implementation == "Android")
+86206:          {
+86207:             InAppBilling.service.addEventListener(InAppBillingEvent.SETUP_SUCCESS,this.setup_successHandler);
+86208:             InAppBilling.service.addEventListener(InAppBillingEvent.SETUP_FAILURE,this.setup_failureHandler);
+86209:             InAppBilling.service.addEventListener(InAppBillingEvent.PRODUCTS_LOADED,this.products_loadedHandler);
+86210:             InAppBilling.service.addEventListener(InAppBillingEvent.PRODUCTS_FAILED,this.products_failedHandler);
+86211:             InAppBilling.service.addEventListener(InAppBillingEvent.INVALID_PRODUCT,this.product_invalidHandler);
+86212:             InAppBilling.service.addEventListener(InAppBillingEvent.RESTORE_PURCHASES_SUCCESS,this.restorePurchases_successHandler);
+86213:             InAppBilling.service.addEventListener(InAppBillingEvent.RESTORE_PURCHASES_FAILED,this.restorePurchases_failedHandler);
+86214:             InAppBilling.service.addEventListener(PurchaseEvent.PURCHASES_UPDATED,this.purchases_updatedHandler);
+86215:             InAppBilling.service.addEventListener(PurchaseEvent.PURCHASE_FAILED,this.purchase_failedHandler);
+86216:             InAppBilling.service.addEventListener(PurchaseRequestEvent.SHOULD_ADD_PURCHASE,this.purchaseRequest_shouldAddPurchaseHandler);
+86217:             if(InAppBilling.service.isGetPurchasesSupported)
+86218:             {
+86219:                InAppBilling.service.addEventListener(PurchaseEvent.GET_PURCHASES_COMPLETE,this.getPurchasesCompleteHandler);
+86220:                InAppBilling.service.addEventListener(PurchaseEvent.GET_PURCHASES_FAILED,this.getPurchasesFailedHandler);
+86221:             }
+86222:             InAppBilling.service.setup(this.productKey);
+--- scripts/Game_fla/MainTimeline.as:86211 ---
+86203:          this.testReport = "";
+86204:          this.optPurchases = 0;
+86205:          if(Boolean(InAppBilling.isSupported) && InAppBilling.service.implementation == "Android")
+86206:          {
+86207:             InAppBilling.service.addEventListener(InAppBillingEvent.SETUP_SUCCESS,this.setup_successHandler);
+86208:             InAppBilling.service.addEventListener(InAppBillingEvent.SETUP_FAILURE,this.setup_failureHandler);
+86209:             InAppBilling.service.addEventListener(InAppBillingEvent.PRODUCTS_LOADED,this.products_loadedHandler);
+86210:             InAppBilling.service.addEventListener(InAppBillingEvent.PRODUCTS_FAILED,this.products_failedHandler);
+86211:             InAppBilling.service.addEventListener(InAppBillingEvent.INVALID_PRODUCT,this.product_invalidHandler);
+86212:             InAppBilling.service.addEventListener(InAppBillingEvent.RESTORE_PURCHASES_SUCCESS,this.restorePurchases_successHandler);
+86213:             InAppBilling.service.addEventListener(InAppBillingEvent.RESTORE_PURCHASES_FAILED,this.restorePurchases_failedHandler);
+86214:             InAppBilling.service.addEventListener(PurchaseEvent.PURCHASES_UPDATED,this.purchases_updatedHandler);
+86215:             InAppBilling.service.addEventListener(PurchaseEvent.PURCHASE_FAILED,this.purchase_failedHandler);
+86216:             InAppBilling.service.addEventListener(PurchaseRequestEvent.SHOULD_ADD_PURCHASE,this.purchaseRequest_shouldAddPurchaseHandler);
+86217:             if(InAppBilling.service.isGetPurchasesSupported)
+86218:             {
+86219:                InAppBilling.service.addEventListener(PurchaseEvent.GET_PURCHASES_COMPLETE,this.getPurchasesCompleteHandler);
+86220:                InAppBilling.service.addEventListener(PurchaseEvent.GET_PURCHASES_FAILED,this.getPurchasesFailedHandler);
+86221:             }
+86222:             InAppBilling.service.setup(this.productKey);
+86223:          }
+--- scripts/Game_fla/MainTimeline.as:86212 ---
+86204:          this.optPurchases = 0;
+86205:          if(Boolean(InAppBilling.isSupported) && InAppBilling.service.implementation == "Android")
+86206:          {
+86207:             InAppBilling.service.addEventListener(InAppBillingEvent.SETUP_SUCCESS,this.setup_successHandler);
+86208:             InAppBilling.service.addEventListener(InAppBillingEvent.SETUP_FAILURE,this.setup_failureHandler);
+86209:             InAppBilling.service.addEventListener(InAppBillingEvent.PRODUCTS_LOADED,this.products_loadedHandler);
+86210:             InAppBilling.service.addEventListener(InAppBillingEvent.PRODUCTS_FAILED,this.products_failedHandler);
+86211:             InAppBilling.service.addEventListener(InAppBillingEvent.INVALID_PRODUCT,this.product_invalidHandler);
+86212:             InAppBilling.service.addEventListener(InAppBillingEvent.RESTORE_PURCHASES_SUCCESS,this.restorePurchases_successHandler);
+86213:             InAppBilling.service.addEventListener(InAppBillingEvent.RESTORE_PURCHASES_FAILED,this.restorePurchases_failedHandler);
+86214:             InAppBilling.service.addEventListener(PurchaseEvent.PURCHASES_UPDATED,this.purchases_updatedHandler);
+86215:             InAppBilling.service.addEventListener(PurchaseEvent.PURCHASE_FAILED,this.purchase_failedHandler);
+86216:             InAppBilling.service.addEventListener(PurchaseRequestEvent.SHOULD_ADD_PURCHASE,this.purchaseRequest_shouldAddPurchaseHandler);
+86217:             if(InAppBilling.service.isGetPurchasesSupported)
+86218:             {
+86219:                InAppBilling.service.addEventListener(PurchaseEvent.GET_PURCHASES_COMPLETE,this.getPurchasesCompleteHandler);
+86220:                InAppBilling.service.addEventListener(PurchaseEvent.GET_PURCHASES_FAILED,this.getPurchasesFailedHandler);
+86221:             }
+86222:             InAppBilling.service.setup(this.productKey);
+86223:          }
+86224:          else
+--- scripts/Game_fla/MainTimeline.as:86213 ---
+86205:          if(Boolean(InAppBilling.isSupported) && InAppBilling.service.implementation == "Android")
+86206:          {
+86207:             InAppBilling.service.addEventListener(InAppBillingEvent.SETUP_SUCCESS,this.setup_successHandler);
+86208:             InAppBilling.service.addEventListener(InAppBillingEvent.SETUP_FAILURE,this.setup_failureHandler);
+86209:             InAppBilling.service.addEventListener(InAppBillingEvent.PRODUCTS_LOADED,this.products_loadedHandler);
+86210:             InAppBilling.service.addEventListener(InAppBillingEvent.PRODUCTS_FAILED,this.products_failedHandler);
+86211:             InAppBilling.service.addEventListener(InAppBillingEvent.INVALID_PRODUCT,this.product_invalidHandler);
+86212:             InAppBilling.service.addEventListener(InAppBillingEvent.RESTORE_PURCHASES_SUCCESS,this.restorePurchases_successHandler);
+86213:             InAppBilling.service.addEventListener(InAppBillingEvent.RESTORE_PURCHASES_FAILED,this.restorePurchases_failedHandler);
+86214:             InAppBilling.service.addEventListener(PurchaseEvent.PURCHASES_UPDATED,this.purchases_updatedHandler);
+86215:             InAppBilling.service.addEventListener(PurchaseEvent.PURCHASE_FAILED,this.purchase_failedHandler);
+86216:             InAppBilling.service.addEventListener(PurchaseRequestEvent.SHOULD_ADD_PURCHASE,this.purchaseRequest_shouldAddPurchaseHandler);
+86217:             if(InAppBilling.service.isGetPurchasesSupported)
+86218:             {
+86219:                InAppBilling.service.addEventListener(PurchaseEvent.GET_PURCHASES_COMPLETE,this.getPurchasesCompleteHandler);
+86220:                InAppBilling.service.addEventListener(PurchaseEvent.GET_PURCHASES_FAILED,this.getPurchasesFailedHandler);
+86221:             }
+86222:             InAppBilling.service.setup(this.productKey);
+86223:          }
+86224:          else
+86225:          {
+--- scripts/Game_fla/MainTimeline.as:86214 ---
+86206:          {
+86207:             InAppBilling.service.addEventListener(InAppBillingEvent.SETUP_SUCCESS,this.setup_successHandler);
+86208:             InAppBilling.service.addEventListener(InAppBillingEvent.SETUP_FAILURE,this.setup_failureHandler);
+86209:             InAppBilling.service.addEventListener(InAppBillingEvent.PRODUCTS_LOADED,this.products_loadedHandler);
+86210:             InAppBilling.service.addEventListener(InAppBillingEvent.PRODUCTS_FAILED,this.products_failedHandler);
+86211:             InAppBilling.service.addEventListener(InAppBillingEvent.INVALID_PRODUCT,this.product_invalidHandler);
+86212:             InAppBilling.service.addEventListener(InAppBillingEvent.RESTORE_PURCHASES_SUCCESS,this.restorePurchases_successHandler);
+86213:             InAppBilling.service.addEventListener(InAppBillingEvent.RESTORE_PURCHASES_FAILED,this.restorePurchases_failedHandler);
+86214:             InAppBilling.service.addEventListener(PurchaseEvent.PURCHASES_UPDATED,this.purchases_updatedHandler);
+86215:             InAppBilling.service.addEventListener(PurchaseEvent.PURCHASE_FAILED,this.purchase_failedHandler);
+86216:             InAppBilling.service.addEventListener(PurchaseRequestEvent.SHOULD_ADD_PURCHASE,this.purchaseRequest_shouldAddPurchaseHandler);
+86217:             if(InAppBilling.service.isGetPurchasesSupported)
+86218:             {
+86219:                InAppBilling.service.addEventListener(PurchaseEvent.GET_PURCHASES_COMPLETE,this.getPurchasesCompleteHandler);
+86220:                InAppBilling.service.addEventListener(PurchaseEvent.GET_PURCHASES_FAILED,this.getPurchasesFailedHandler);
+86221:             }
+86222:             InAppBilling.service.setup(this.productKey);
+86223:          }
+86224:          else
+86225:          {
+86226:             this.optPurchases = -1;
+--- scripts/Game_fla/MainTimeline.as:86215 ---
+86207:             InAppBilling.service.addEventListener(InAppBillingEvent.SETUP_SUCCESS,this.setup_successHandler);
+86208:             InAppBilling.service.addEventListener(InAppBillingEvent.SETUP_FAILURE,this.setup_failureHandler);
+86209:             InAppBilling.service.addEventListener(InAppBillingEvent.PRODUCTS_LOADED,this.products_loadedHandler);
+86210:             InAppBilling.service.addEventListener(InAppBillingEvent.PRODUCTS_FAILED,this.products_failedHandler);
+86211:             InAppBilling.service.addEventListener(InAppBillingEvent.INVALID_PRODUCT,this.product_invalidHandler);
+86212:             InAppBilling.service.addEventListener(InAppBillingEvent.RESTORE_PURCHASES_SUCCESS,this.restorePurchases_successHandler);
+86213:             InAppBilling.service.addEventListener(InAppBillingEvent.RESTORE_PURCHASES_FAILED,this.restorePurchases_failedHandler);
+86214:             InAppBilling.service.addEventListener(PurchaseEvent.PURCHASES_UPDATED,this.purchases_updatedHandler);
+86215:             InAppBilling.service.addEventListener(PurchaseEvent.PURCHASE_FAILED,this.purchase_failedHandler);
+86216:             InAppBilling.service.addEventListener(PurchaseRequestEvent.SHOULD_ADD_PURCHASE,this.purchaseRequest_shouldAddPurchaseHandler);
+86217:             if(InAppBilling.service.isGetPurchasesSupported)
+86218:             {
+86219:                InAppBilling.service.addEventListener(PurchaseEvent.GET_PURCHASES_COMPLETE,this.getPurchasesCompleteHandler);
+86220:                InAppBilling.service.addEventListener(PurchaseEvent.GET_PURCHASES_FAILED,this.getPurchasesFailedHandler);
+86221:             }
+86222:             InAppBilling.service.setup(this.productKey);
+86223:          }
+86224:          else
+86225:          {
+86226:             this.optPurchases = -1;
+86227:             trace("Purchases not supported");
+--- scripts/Game_fla/MainTimeline.as:86216 ---
+86208:             InAppBilling.service.addEventListener(InAppBillingEvent.SETUP_FAILURE,this.setup_failureHandler);
+86209:             InAppBilling.service.addEventListener(InAppBillingEvent.PRODUCTS_LOADED,this.products_loadedHandler);
+86210:             InAppBilling.service.addEventListener(InAppBillingEvent.PRODUCTS_FAILED,this.products_failedHandler);
+86211:             InAppBilling.service.addEventListener(InAppBillingEvent.INVALID_PRODUCT,this.product_invalidHandler);
+86212:             InAppBilling.service.addEventListener(InAppBillingEvent.RESTORE_PURCHASES_SUCCESS,this.restorePurchases_successHandler);
+86213:             InAppBilling.service.addEventListener(InAppBillingEvent.RESTORE_PURCHASES_FAILED,this.restorePurchases_failedHandler);
+86214:             InAppBilling.service.addEventListener(PurchaseEvent.PURCHASES_UPDATED,this.purchases_updatedHandler);
+86215:             InAppBilling.service.addEventListener(PurchaseEvent.PURCHASE_FAILED,this.purchase_failedHandler);
+86216:             InAppBilling.service.addEventListener(PurchaseRequestEvent.SHOULD_ADD_PURCHASE,this.purchaseRequest_shouldAddPurchaseHandler);
+86217:             if(InAppBilling.service.isGetPurchasesSupported)
+86218:             {
+86219:                InAppBilling.service.addEventListener(PurchaseEvent.GET_PURCHASES_COMPLETE,this.getPurchasesCompleteHandler);
+86220:                InAppBilling.service.addEventListener(PurchaseEvent.GET_PURCHASES_FAILED,this.getPurchasesFailedHandler);
+86221:             }
+86222:             InAppBilling.service.setup(this.productKey);
+86223:          }
+86224:          else
+86225:          {
+86226:             this.optPurchases = -1;
+86227:             trace("Purchases not supported");
+86228:          }
+
+==============================================================================
+TERM: onPress | matches: 27
+--- scripts/Game_fla/MainTimeline.as:5838 ---
+ 5830:                }
+ 5831:                this.TogglePauseMenu();
+ 5832:             }
+ 5833:          }
+ 5834:          if(this.matchPaused > 0)
+ 5835:          {
+ 5836:             if(this.screenPage == 2)
+ 5837:             {
+ 5838:                if((this.cClick > 0 || this.cExit > 0 || this.ButtonPressed(1) > 0) && this.keytim <= 0)
+ 5839:                {
+ 5840:                   this.sPage.play();
+ 5841:                   this.keytim = 10;
+ 5842:                   if(this.gControls != null)
+ 5843:                   {
+ 5844:                      removeChild(this.gControls);
+ 5845:                      this.gControls = null;
+ 5846:                   }
+ 5847:                   this.screenPage = 0;
+ 5848:                   this.ChangeMenu();
+ 5849:                   this.foc = 2;
+ 5850:                }
+--- scripts/Game_fla/MainTimeline.as:5854 ---
+ 5846:                   }
+ 5847:                   this.screenPage = 0;
+ 5848:                   this.ChangeMenu();
+ 5849:                   this.foc = 2;
+ 5850:                }
+ 5851:             }
+ 5852:             if(this.screenPage == 3)
+ 5853:             {
+ 5854:                if((this.cClick > 0 || this.cExit > 0 || this.ButtonPressed(1) > 0) && this.keytim <= 0)
+ 5855:                {
+ 5856:                   this.sPage.play();
+ 5857:                   this.keytim = 10;
+ 5858:                   this.gMap.visible = false;
+ 5859:                   this.gMapHighlightLarge.visible = false;
+ 5860:                   this.gMapHighlightSmall.visible = false;
+ 5861:                   this.screenPage = 0;
+ 5862:                   this.ChangeMenu();
+ 5863:                   this.foc = 3;
+ 5864:                }
+ 5865:             }
+ 5866:             if(this.screenPage == 0)
+--- scripts/Game_fla/MainTimeline.as:8834 ---
+ 8826:             if(this.pControl[cyc] == 2 && this.cPinch < 0)
+ 8827:             {
+ 8828:                returnValue = false;
+ 8829:             }
+ 8830:          }
+ 8831:          return returnValue;
+ 8832:       }
+ 8833:       
+ 8834:       public function ActionPressed(cyc:int) : Boolean
+ 8835:       {
+ 8836:          var returnValue:Boolean = false;
+ 8837:          returnValue = false;
+ 8838:          if(this.pGrapple[cyc] > 0 || this.pAttack[cyc] > 0 || this.pRun[cyc] > 0 || this.pPickUp[cyc] != 0)
+ 8839:          {
+ 8840:             returnValue = true;
+ 8841:          }
+ 8842:          if(this.pBlock[cyc] > 0 && this.pAnim[cyc] != 61)
+ 8843:          {
+ 8844:             returnValue = true;
+ 8845:          }
+ 8846:          if(this.pControl[cyc] == 1)
+--- scripts/Game_fla/MainTimeline.as:9515 ---
+ 9507:                {
+ 9508:                   this.padMap[n][this.foc] = "???";
+ 9509:                   this.foc += 1;
+ 9510:                }
+ 9511:             }
+ 9512:          }
+ 9513:       }
+ 9514:       
+ 9515:       public function ButtonPressed(port:int) : int
+ 9516:       {
+ 9517:          var button:int = 0;
+ 9518:          button = 0;
+ 9519:          if(this.padButtonA[port] > 0 || this.padButtonS[port] > 0 || this.padButtonZ[port] > 0)
+ 9520:          {
+ 9521:             button = 1;
+ 9522:          }
+ 9523:          if(this.padButtonX[port] > 0 && this.cExit == 0)
+ 9524:          {
+ 9525:             button = 1;
+ 9526:          }
+ 9527:          if(this.padStart[port] > 0)
+--- scripts/Game_fla/MainTimeline.as:19757 ---
+19749:                if(this.pControl[cyc] > 0)
+19750:                {
+19751:                   dismount = 1;
+19752:                }
+19753:                if(this.pAnimTim[cyc] > 10 && dismount > 0)
+19754:                {
+19755:                   if(this.iSeat[this.iType[this.v]] == 2)
+19756:                   {
+19757:                      if(this.pControl[cyc] == 0 || this.pMental[cyc] > 0 || this.pControl[cyc] == 1 && this.ActionPressed(cyc))
+19758:                      {
+19759:                         this.ChangeAnim(cyc,5);
+19760:                         this.iAnim[this.v] = 1;
+19761:                         this.iAnimTim[this.v] = 0;
+19762:                      }
+19763:                   }
+19764:                   else
+19765:                   {
+19766:                      trace("X distance=" + Math.abs(this.pTX[cyc] - this.pX[cyc]) + " Y distance=" + Math.abs(this.pTY[cyc] - this.pY[cyc]));
+19767:                      if(Math.abs(this.pTX[cyc] - this.pX[cyc]) > 5 || Math.abs(this.pTY[cyc] - this.pY[cyc]) > 5 || this.pControl[cyc] == 1 && this.ActionPressed(cyc))
+19768:                      {
+19769:                         this.ChangeAnim(cyc,5);
+--- scripts/Game_fla/MainTimeline.as:19767 ---
+19759:                         this.ChangeAnim(cyc,5);
+19760:                         this.iAnim[this.v] = 1;
+19761:                         this.iAnimTim[this.v] = 0;
+19762:                      }
+19763:                   }
+19764:                   else
+19765:                   {
+19766:                      trace("X distance=" + Math.abs(this.pTX[cyc] - this.pX[cyc]) + " Y distance=" + Math.abs(this.pTY[cyc] - this.pY[cyc]));
+19767:                      if(Math.abs(this.pTX[cyc] - this.pX[cyc]) > 5 || Math.abs(this.pTY[cyc] - this.pY[cyc]) > 5 || this.pControl[cyc] == 1 && this.ActionPressed(cyc))
+19768:                      {
+19769:                         this.ChangeAnim(cyc,5);
+19770:                         if(this.v > 0)
+19771:                         {
+19772:                            this.iAnim[this.v] = 1;
+19773:                            this.iAnimTim[this.v] = 0;
+19774:                         }
+19775:                      }
+19776:                   }
+19777:                }
+19778:                this.pHP[cyc] += 1;
+19779:                if(this.iSeat[this.iType[this.v]] != 2)
+--- scripts/Game_fla/MainTimeline.as:19966 ---
+19958:                this.iWheelSpin[this.v] = this.speedY * 2;
+19959:             }
+19960:             if(this.pX[cyc] >= this.tX - this.pFollowX[cyc] && this.pX[cyc] <= this.tX + this.pFollowX[cyc] && this.pY[cyc] - this.optOffsetY >= this.pTY[cyc] - this.pFollowY[cyc] && this.pY[cyc] - this.optOffsetY <= this.pTY[cyc] + this.pFollowY[cyc])
+19961:             {
+19962:                this.ChangeAnim(cyc,4);
+19963:                this.pAnimTim[cyc] = 10;
+19964:                this.pSatisfied[cyc] = 10;
+19965:             }
+19966:             if((this.pControl[cyc] == 0 || this.pMental[cyc] > 0) && this.Rnd(0,1000) <= 1 || this.pControl[cyc] == 1 && this.ActionPressed(cyc) || this.pControl[cyc] == 2 && this.cPinch != 0)
+19967:             {
+19968:                this.ChangeAnim(cyc,5);
+19969:                this.iAnim[this.v] = 1;
+19970:                this.iAnimTim[this.v] = 0;
+19971:                this.iRider[this.pSeat[cyc]] = 0;
+19972:                this.pSeat[cyc] = 0;
+19973:             }
+19974:             if(this.pAnim[cyc] == 6)
+19975:             {
+19976:                if(this.pWalkTim[cyc] == 1)
+19977:                {
+19978:                   this.ResetStings(cyc);
+--- scripts/Game_fla/MainTimeline.as:20015 ---
+20007:          {
+20008:             this.pAnimFrame[cyc] = 1093;
+20009:             this.pBlinkTim[cyc] = 2;
+20010:             this.pTransition[cyc] = 10;
+20011:             this.BindToSeat(cyc,this.pSeat[cyc]);
+20012:             this.SleepEffects(cyc);
+20013:             if(this.pAnimTim[cyc] >= 25 && this.pHealth[cyc] > 1100)
+20014:             {
+20015:                if(this.pControl[cyc] == 0 || this.ActionPressed(cyc) || this.DirPressed(cyc) || this.pHealth[cyc] >= 10000)
+20016:                {
+20017:                   this.ChangeAnim(cyc,4);
+20018:                }
+20019:             }
+20020:          }
+20021:          if(this.pAnim[cyc] == 4 || this.pAnim[cyc] == 6 || this.pAnim[cyc] == 7)
+20022:          {
+20023:             if(this.pSeat[cyc] > 0 && this.screen == 50)
+20024:             {
+20025:                this.v = this.pSeat[cyc];
+20026:                if(this.iCarrier[this.v] > 0 || this.iBroken[this.v] > 0)
+20027:                {
+--- scripts/Game_fla/MainTimeline.as:22430 ---
+22422:                this.pHurtTim[cyc] = this.pHurtTim[cyc] - 1;
+22423:             }
+22424:             else
+22425:             {
+22426:                this.FaceTarget(cyc,this.pTX[cyc]);
+22427:             }
+22428:             if(this.pHurtTim[cyc] <= 0)
+22429:             {
+22430:                if(this.pBlock[cyc] <= 0 || this.ActionPressed(cyc))
+22431:                {
+22432:                   if(this.pOldAnim[cyc] == 96)
+22433:                   {
+22434:                      this.ChangeAnim(cyc,this.pOldAnim[cyc]);
+22435:                   }
+22436:                   else
+22437:                   {
+22438:                      this.ChangeAnim(cyc,0);
+22439:                   }
+22440:                   this.pSell[cyc] = 0;
+22441:                }
+22442:             }
+--- scripts/Game_fla/MainTimeline.as:23192 ---
+23184:                   this.recoverTim = 10;
+23185:                }
+23186:                if(this.animTim >= this.recoverTim)
+23187:                {
+23188:                   if(this.pAnim[cyc] == 90 && this.pGrappler[cyc] == 0)
+23189:                   {
+23190:                      if(this.pDT[cyc] < this.optLieTim)
+23191:                      {
+23192:                         if(this.DirPressed(cyc) || this.ActionPressed(cyc) || this.pControl[cyc] == 0 || this.pMental[cyc] > 0)
+23193:                         {
+23194:                            if(this.pDT[cyc] < this.optCrawlTim / 2 && this.Rnd(50,this.pStat[cyc][4]) > 75)
+23195:                            {
+23196:                               this.ChangeAnim(cyc,99);
+23197:                            }
+23198:                            else
+23199:                            {
+23200:                               this.ChangeAnim(cyc,92);
+23201:                            }
+23202:                         }
+23203:                      }
+23204:                      if(this.pAnim[cyc] == 92)
+--- scripts/Game_fla/MainTimeline.as:23289 ---
+23281:                   }
+23282:                }
+23283:                if(this.animTim >= this.recoverTim)
+23284:                {
+23285:                   if(this.pAnim[cyc] == 91 && this.pGrappler[cyc] == 0)
+23286:                   {
+23287:                      if(this.pDT[cyc] < this.optLieTim)
+23288:                      {
+23289:                         if(this.DirPressed(cyc) || this.ActionPressed(cyc) || this.pControl[cyc] == 0 || this.pMental[cyc] > 0)
+23290:                         {
+23291:                            this.ChangeAnim(cyc,92);
+23292:                         }
+23293:                      }
+23294:                   }
+23295:                }
+23296:                if(this.pHealth[cyc] <= 0 && this.pGrappler[cyc] == 0)
+23297:                {
+23298:                   this.TriggerDeath(cyc,101);
+23299:                }
+23300:                if(this.animTim <= 10)
+23301:                {
+--- scripts/Game_fla/MainTimeline.as:23368 ---
+23360:                   this.pDT[cyc] = this.optLieTim + int(Math.random() * 100);
+23361:                }
+23362:                if(this.pDT[cyc] >= this.optLieTim)
+23363:                {
+23364:                   this.ChangeAnim(cyc,77);
+23365:                }
+23366:                if(this.pDT[cyc] < this.optCrawlTim)
+23367:                {
+23368:                   if(this.ActionPressed(cyc) || this.pControl[cyc] == 0 || this.pMental[cyc] > 0)
+23369:                   {
+23370:                      this.ChangeAnim(cyc,95);
+23371:                   }
+23372:                }
+23373:             }
+23374:             if(this.pPlatform[cyc] == 0)
+23375:             {
+23376:                this.pLimbZ[cyc][8] = 5000;
+23377:                this.pLimbZ[cyc][9] = 5000;
+23378:                this.pLimbZ[cyc][10] = 5000;
+23379:                this.pLimbZ[cyc][11] = -5000;
+23380:                this.pLimbZ[cyc][12] = -5000;
+--- scripts/Game_fla/MainTimeline.as:23471 ---
+23463:                this.pDT[cyc] = this.optLieTim + int(Math.random() * 100);
+23464:             }
+23465:             if(this.pDT[cyc] >= this.optLieTim)
+23466:             {
+23467:                this.ChangeAnim(cyc,77);
+23468:             }
+23469:             if(this.pDT[cyc] < this.optCrawlTim)
+23470:             {
+23471:                if(this.ActionPressed(cyc) || this.pControl[cyc] == 0 || this.pMental[cyc] > 0)
+23472:                {
+23473:                   this.ChangeAnim(cyc,95);
+23474:                }
+23475:             }
+23476:             if(this.pAnim[cyc] == 95 && this.pDT[cyc] >= this.optCrawlTim)
+23477:             {
+23478:                this.pDT[cyc] = this.optCrawlTim - 1;
+23479:             }
+23480:             this.pLimbOffsetA[cyc][3] = (this.pDT[cyc] - this.optLieTim) / 4;
+23481:             if(this.pPlatform[cyc] == 0)
+23482:             {
+23483:                this.pLimbZ[cyc][8] = 5000;
+--- scripts/Game_fla/MainTimeline.as:23535 ---
+23527:                   this.pDT[cyc] = this.optCrawlTim + int(Math.random() * 100);
+23528:                }
+23529:                if(this.pDT[cyc] >= this.optCrawlTim)
+23530:                {
+23531:                   this.ChangeAnim(cyc,79);
+23532:                }
+23533:                if(this.pDT[cyc] <= 0)
+23534:                {
+23535:                   if(this.DirPressed(cyc) || this.ActionPressed(cyc) || this.pControl[cyc] == 0 || this.pMental[cyc] > 0)
+23536:                   {
+23537:                      this.ChangeAnim(cyc,97);
+23538:                   }
+23539:                }
+23540:                else
+23541:                {
+23542:                   this.randy = int(Math.random() * 200);
+23543:                   if(this.randy == 0)
+23544:                   {
+23545:                      this.ChangeAnim(cyc,97);
+23546:                      this.pDizzy[cyc] = 25 + int(Math.random() * 100);
+23547:                   }
+--- scripts/Game_fla/MainTimeline.as:23902 ---
+23894:             this.pTransition[cyc] = 3;
+23895:             this.SleepEffects(cyc);
+23896:             if(this.animTim >= 5 && this.pHealth[cyc] > 1000)
+23897:             {
+23898:                if(this.pControl[cyc] > 0 && this.pMental[cyc] <= 0)
+23899:                {
+23900:                   if(this.matchPromo == 0 && this.gBlackout.visible == false)
+23901:                   {
+23902:                      if(this.DirPressed(cyc) || this.ActionPressed(cyc) || this.pHealth[cyc] >= 10000 && this.pHP[cyc] >= 100)
+23903:                      {
+23904:                         this.ChangeAnim(cyc,105);
+23905:                      }
+23906:                   }
+23907:                }
+23908:                else
+23909:                {
+23910:                   this.chance = 1000;
+23911:                   if(this.gamSpeedUp == 1)
+23912:                   {
+23913:                      this.chance /= 2;
+23914:                   }
+--- scripts/Game_fla/MainTimeline.as:24003 ---
+23995:                }
+23996:                if(this.animTim >= 10)
+23997:                {
+23998:                   if(this.pControl[cyc] == 0 && this.Rnd(0,200) == 0)
+23999:                   {
+24000:                      this.pAnimTim[cyc] = 1000;
+24001:                      this.animTim = this.pAnimTim[cyc];
+24002:                   }
+24003:                   if(this.pControl[cyc] > 0 && (this.ActionPressed(cyc) || this.DirPressed(cyc)))
+24004:                   {
+24005:                      this.pAnimTim[cyc] = 1000;
+24006:                      this.animTim = this.pAnimTim[cyc];
+24007:                   }
+24008:                }
+24009:                this.pFuel[cyc] += 10;
+24010:             }
+24011:             if(this.animTim >= 1000)
+24012:             {
+24013:                if(this.animTim == 1000)
+24014:                {
+24015:                   this.StepSound(cyc,0.5);
+--- scripts/Game_fla/MainTimeline.as:24060 ---
+24052:                }
+24053:                if(this.animTim >= 10)
+24054:                {
+24055:                   if(this.pControl[cyc] == 0 && this.Rnd(0,100) == 0)
+24056:                   {
+24057:                      this.pAnimTim[cyc] = 1000;
+24058:                      this.animTim = this.pAnimTim[cyc];
+24059:                   }
+24060:                   if(this.pControl[cyc] > 0 && (this.ActionPressed(cyc) || this.DirPressed(cyc)))
+24061:                   {
+24062:                      this.pAnimTim[cyc] = 1000;
+24063:                      this.animTim = this.pAnimTim[cyc];
+24064:                   }
+24065:                }
+24066:                this.pFuel[cyc] += 10;
+24067:             }
+24068:             if(this.animTim >= 1000)
+24069:             {
+24070:                if(this.animTim == 1000)
+24071:                {
+24072:                   this.StepSound(cyc,0.5);
+--- scripts/Game_fla/MainTimeline.as:24126 ---
+24118:                }
+24119:                if(this.animTim >= 20)
+24120:                {
+24121:                   if(this.pControl[cyc] == 0 && this.Rnd(0,200) == 0)
+24122:                   {
+24123:                      this.pAnimTim[cyc] = 1000;
+24124:                      this.animTim = this.pAnimTim[cyc];
+24125:                   }
+24126:                   if(this.pControl[cyc] > 0 && (this.ActionPressed(cyc) || this.DirPressed(cyc)))
+24127:                   {
+24128:                      this.pAnimTim[cyc] = 1000;
+24129:                      this.animTim = this.pAnimTim[cyc];
+24130:                   }
+24131:                }
+24132:                this.pFuel[cyc] += 10;
+24133:             }
+24134:             if(this.animTim >= 1000)
+24135:             {
+24136:                if(this.animTim == 1000)
+24137:                {
+24138:                   this.StepSound(cyc,0.5);
+
+==============================================================================
+TERM: dialogue | matches: 2
+--- scripts/Game_fla/MainTimeline.as:76443 ---
+76435:                this.MakeSpeech(this.promoActor[2],this.promoActor[1],1,0);
+76436:                this.promoLineA = "Hey, " + this.promoName[1] + ", do you ever feel that";
+76437:                this.promoLineB = "the people in this city talk too much?";
+76438:             }
+76439:             if(this.promoPage == 2 && this.promoTim > 0)
+76440:             {
+76441:                this.MakeSpeech(this.promoActor[2],this.promoActor[1],3,0);
+76442:                this.promoLineA = "The good news is that you can skip through";
+76443:                this.promoLineB = "dialogue by simply tapping the speech bubble!";
+76444:                if(this.optGamepad > 0 || this.optDevice <= 1)
+76445:                {
+76446:                   this.promoLineB = "dialogue by simply pressing any command!";
+76447:                }
+76448:             }
+76449:             if(this.promoPage == 3 && this.promoTim > 0)
+76450:             {
+76451:                this.MakeSpeech(this.promoActor[2],this.promoActor[1],2,0);
+76452:                this.promoLineA = "Just make sure you don\'t miss anything";
+76453:                this.promoLineB = "important because you need to stay informed...";
+76454:             }
+76455:             if(this.promoPage > 3 && this.promoTim > 0)
+--- scripts/Game_fla/MainTimeline.as:76446 ---
+76438:             }
+76439:             if(this.promoPage == 2 && this.promoTim > 0)
+76440:             {
+76441:                this.MakeSpeech(this.promoActor[2],this.promoActor[1],3,0);
+76442:                this.promoLineA = "The good news is that you can skip through";
+76443:                this.promoLineB = "dialogue by simply tapping the speech bubble!";
+76444:                if(this.optGamepad > 0 || this.optDevice <= 1)
+76445:                {
+76446:                   this.promoLineB = "dialogue by simply pressing any command!";
+76447:                }
+76448:             }
+76449:             if(this.promoPage == 3 && this.promoTim > 0)
+76450:             {
+76451:                this.MakeSpeech(this.promoActor[2],this.promoActor[1],2,0);
+76452:                this.promoLineA = "Just make sure you don\'t miss anything";
+76453:                this.promoLineB = "important because you need to stay informed...";
+76454:             }
+76455:             if(this.promoPage > 3 && this.promoTim > 0)
+76456:             {
+76457:                this.gamTutorial[this.matchPromo - 600] += 1;
+76458:                this.matchPromo = 0;
+
+==============================================================================
+TERM: speech | matches: 587
+--- scripts/SpeechBubble.as:6 ---
+    1: package
+    2: {
+    3:    import flash.display.MovieClip;
+    4:    
+    5:    [Embed(source="/_assets/assets.swf", symbol="symbol1151")]
+    6:    public dynamic class SpeechBubble extends MovieClip
+    7:    {
+    8:       
+    9:       public var Mouth:MovieClip;
+   10:       
+   11:       public function SpeechBubble()
+   12:       {
+   13:          super();
+   14:       }
+   15:    }
+   16: }
+   17: 
+--- scripts/SpeechBubble.as:11 ---
+    3:    import flash.display.MovieClip;
+    4:    
+    5:    [Embed(source="/_assets/assets.swf", symbol="symbol1151")]
+    6:    public dynamic class SpeechBubble extends MovieClip
+    7:    {
+    8:       
+    9:       public var Mouth:MovieClip;
+   10:       
+   11:       public function SpeechBubble()
+   12:       {
+   13:          super();
+   14:       }
+   15:    }
+   16: }
+   17: 
+--- scripts/Game_fla/MainTimeline.as:2551 ---
+ 2543:       public var promoChar:Array;
+ 2544:       
+ 2545:       public var promoTeam:Array;
+ 2546:       
+ 2547:       public var promoName:Array;
+ 2548:       
+ 2549:       public var promoUsed:Array;
+ 2550:       
+ 2551:       public var gSpeech:MovieClip;
+ 2552:       
+ 2553:       public var gTanoy:MovieClip;
+ 2554:       
+ 2555:       public var gPortraitBG:Array;
+ 2556:       
+ 2557:       public var gPortraitOverlay:Array;
+ 2558:       
+ 2559:       public var gPortrait:Array;
+ 2560:       
+ 2561:       public var gPortraitX:Array;
+ 2562:       
+ 2563:       public var gPortraitY:Array;
+--- scripts/Game_fla/MainTimeline.as:64578 ---
+64570:                this.ChangeAnim(v,0);
+64571:                this.pHP[v] = 0;
+64572:                this.pStagger[v] = this.pX[v] + this.pDir[cyc] * 150;
+64573:             }
+64574:          }
+64575:          return nearest;
+64576:       }
+64577:       
+64578:       public function LoadSpeechBubble() : void
+64579:       {
+64580:          this.gSpeech = new SpeechBubble();
+64581:          addChild(this.gSpeech);
+64582:          this.gSpeech.gotoAndStop(1);
+64583:          this.promoX = this.screenWidth / 2;
+64584:          this.promoY = 355 * this.resY;
+64585:          this.promoTX = this.promoX;
+64586:          if(this.optTV > 0)
+64587:          {
+64588:             this.promoY = 350 * this.resY;
+64589:          }
+64590:          this.gSpeech.x = this.screenWidth / 2;
+--- scripts/Game_fla/MainTimeline.as:64580 ---
+64572:                this.pStagger[v] = this.pX[v] + this.pDir[cyc] * 150;
+64573:             }
+64574:          }
+64575:          return nearest;
+64576:       }
+64577:       
+64578:       public function LoadSpeechBubble() : void
+64579:       {
+64580:          this.gSpeech = new SpeechBubble();
+64581:          addChild(this.gSpeech);
+64582:          this.gSpeech.gotoAndStop(1);
+64583:          this.promoX = this.screenWidth / 2;
+64584:          this.promoY = 355 * this.resY;
+64585:          this.promoTX = this.promoX;
+64586:          if(this.optTV > 0)
+64587:          {
+64588:             this.promoY = 350 * this.resY;
+64589:          }
+64590:          this.gSpeech.x = this.screenWidth / 2;
+64591:          this.gSpeech.y = this.promoY;
+64592:          this.gSpeech.scaleX = this.resX;
+--- scripts/Game_fla/MainTimeline.as:64581 ---
+64573:             }
+64574:          }
+64575:          return nearest;
+64576:       }
+64577:       
+64578:       public function LoadSpeechBubble() : void
+64579:       {
+64580:          this.gSpeech = new SpeechBubble();
+64581:          addChild(this.gSpeech);
+64582:          this.gSpeech.gotoAndStop(1);
+64583:          this.promoX = this.screenWidth / 2;
+64584:          this.promoY = 355 * this.resY;
+64585:          this.promoTX = this.promoX;
+64586:          if(this.optTV > 0)
+64587:          {
+64588:             this.promoY = 350 * this.resY;
+64589:          }
+64590:          this.gSpeech.x = this.screenWidth / 2;
+64591:          this.gSpeech.y = this.promoY;
+64592:          this.gSpeech.scaleX = this.resX;
+64593:          this.gSpeech.scaleY = this.resY;
+--- scripts/Game_fla/MainTimeline.as:64582 ---
+64574:          }
+64575:          return nearest;
+64576:       }
+64577:       
+64578:       public function LoadSpeechBubble() : void
+64579:       {
+64580:          this.gSpeech = new SpeechBubble();
+64581:          addChild(this.gSpeech);
+64582:          this.gSpeech.gotoAndStop(1);
+64583:          this.promoX = this.screenWidth / 2;
+64584:          this.promoY = 355 * this.resY;
+64585:          this.promoTX = this.promoX;
+64586:          if(this.optTV > 0)
+64587:          {
+64588:             this.promoY = 350 * this.resY;
+64589:          }
+64590:          this.gSpeech.x = this.screenWidth / 2;
+64591:          this.gSpeech.y = this.promoY;
+64592:          this.gSpeech.scaleX = this.resX;
+64593:          this.gSpeech.scaleY = this.resY;
+64594:          if(this.optTV > 0)
+--- scripts/Game_fla/MainTimeline.as:64590 ---
+64582:          this.gSpeech.gotoAndStop(1);
+64583:          this.promoX = this.screenWidth / 2;
+64584:          this.promoY = 355 * this.resY;
+64585:          this.promoTX = this.promoX;
+64586:          if(this.optTV > 0)
+64587:          {
+64588:             this.promoY = 350 * this.resY;
+64589:          }
+64590:          this.gSpeech.x = this.screenWidth / 2;
+64591:          this.gSpeech.y = this.promoY;
+64592:          this.gSpeech.scaleX = this.resX;
+64593:          this.gSpeech.scaleY = this.resY;
+64594:          if(this.optTV > 0)
+64595:          {
+64596:             this.gSpeech.scaleX *= 0.95;
+64597:          }
+64598:          this.gSpeech.visible = false;
+64599:          if(this.screen == 50)
+64600:          {
+64601:             this.gTanoy = new TanoyIcon();
+64602:             addChild(this.gTanoy);
+--- scripts/Game_fla/MainTimeline.as:64591 ---
+64583:          this.promoX = this.screenWidth / 2;
+64584:          this.promoY = 355 * this.resY;
+64585:          this.promoTX = this.promoX;
+64586:          if(this.optTV > 0)
+64587:          {
+64588:             this.promoY = 350 * this.resY;
+64589:          }
+64590:          this.gSpeech.x = this.screenWidth / 2;
+64591:          this.gSpeech.y = this.promoY;
+64592:          this.gSpeech.scaleX = this.resX;
+64593:          this.gSpeech.scaleY = this.resY;
+64594:          if(this.optTV > 0)
+64595:          {
+64596:             this.gSpeech.scaleX *= 0.95;
+64597:          }
+64598:          this.gSpeech.visible = false;
+64599:          if(this.screen == 50)
+64600:          {
+64601:             this.gTanoy = new TanoyIcon();
+64602:             addChild(this.gTanoy);
+64603:             this.gTanoy.x = -5 * this.resX;
+--- scripts/Game_fla/MainTimeline.as:64592 ---
+64584:          this.promoY = 355 * this.resY;
+64585:          this.promoTX = this.promoX;
+64586:          if(this.optTV > 0)
+64587:          {
+64588:             this.promoY = 350 * this.resY;
+64589:          }
+64590:          this.gSpeech.x = this.screenWidth / 2;
+64591:          this.gSpeech.y = this.promoY;
+64592:          this.gSpeech.scaleX = this.resX;
+64593:          this.gSpeech.scaleY = this.resY;
+64594:          if(this.optTV > 0)
+64595:          {
+64596:             this.gSpeech.scaleX *= 0.95;
+64597:          }
+64598:          this.gSpeech.visible = false;
+64599:          if(this.screen == 50)
+64600:          {
+64601:             this.gTanoy = new TanoyIcon();
+64602:             addChild(this.gTanoy);
+64603:             this.gTanoy.x = -5 * this.resX;
+64604:             this.gTanoy.y = this.promoY;
+--- scripts/Game_fla/MainTimeline.as:64593 ---
+64585:          this.promoTX = this.promoX;
+64586:          if(this.optTV > 0)
+64587:          {
+64588:             this.promoY = 350 * this.resY;
+64589:          }
+64590:          this.gSpeech.x = this.screenWidth / 2;
+64591:          this.gSpeech.y = this.promoY;
+64592:          this.gSpeech.scaleX = this.resX;
+64593:          this.gSpeech.scaleY = this.resY;
+64594:          if(this.optTV > 0)
+64595:          {
+64596:             this.gSpeech.scaleX *= 0.95;
+64597:          }
+64598:          this.gSpeech.visible = false;
+64599:          if(this.screen == 50)
+64600:          {
+64601:             this.gTanoy = new TanoyIcon();
+64602:             addChild(this.gTanoy);
+64603:             this.gTanoy.x = -5 * this.resX;
+64604:             this.gTanoy.y = this.promoY;
+64605:             this.gTanoy.scaleX = this.resX;
+--- scripts/Game_fla/MainTimeline.as:64596 ---
+64588:             this.promoY = 350 * this.resY;
+64589:          }
+64590:          this.gSpeech.x = this.screenWidth / 2;
+64591:          this.gSpeech.y = this.promoY;
+64592:          this.gSpeech.scaleX = this.resX;
+64593:          this.gSpeech.scaleY = this.resY;
+64594:          if(this.optTV > 0)
+64595:          {
+64596:             this.gSpeech.scaleX *= 0.95;
+64597:          }
+64598:          this.gSpeech.visible = false;
+64599:          if(this.screen == 50)
+64600:          {
+64601:             this.gTanoy = new TanoyIcon();
+64602:             addChild(this.gTanoy);
+64603:             this.gTanoy.x = -5 * this.resX;
+64604:             this.gTanoy.y = this.promoY;
+64605:             this.gTanoy.scaleX = this.resX;
+64606:             this.gTanoy.scaleY = this.resY;
+64607:             this.gTanoy.visible = false;
+64608:          }
+--- scripts/Game_fla/MainTimeline.as:64598 ---
+64590:          this.gSpeech.x = this.screenWidth / 2;
+64591:          this.gSpeech.y = this.promoY;
+64592:          this.gSpeech.scaleX = this.resX;
+64593:          this.gSpeech.scaleY = this.resY;
+64594:          if(this.optTV > 0)
+64595:          {
+64596:             this.gSpeech.scaleX *= 0.95;
+64597:          }
+64598:          this.gSpeech.visible = false;
+64599:          if(this.screen == 50)
+64600:          {
+64601:             this.gTanoy = new TanoyIcon();
+64602:             addChild(this.gTanoy);
+64603:             this.gTanoy.x = -5 * this.resX;
+64604:             this.gTanoy.y = this.promoY;
+64605:             this.gTanoy.scaleX = this.resX;
+64606:             this.gTanoy.scaleY = this.resY;
+64607:             this.gTanoy.visible = false;
+64608:          }
+64609:       }
+64610:       
+--- scripts/Game_fla/MainTimeline.as:64829 ---
+64821:                      this.v = this.pFoc[this.promoFoc];
+64822:                   }
+64823:                   else
+64824:                   {
+64825:                      this.v = 0;
+64826:                   }
+64827:                   if(this.screen == 50)
+64828:                   {
+64829:                      this.MakeSpeech(this.promoFoc,this.v,expression,0);
+64830:                   }
+64831:                   if(this.screen != 50)
+64832:                   {
+64833:                      this.MakeSpeech(this.matchPlayer,this.negVisitor,expression,0);
+64834:                   }
+64835:                }
+64836:                else
+64837:                {
+64838:                   if(this.optGamepad > 0 || this.optDevice <= 1)
+64839:                   {
+64840:                      if(this.foc == 1)
+64841:                      {
+--- scripts/Game_fla/MainTimeline.as:64833 ---
+64825:                      this.v = 0;
+64826:                   }
+64827:                   if(this.screen == 50)
+64828:                   {
+64829:                      this.MakeSpeech(this.promoFoc,this.v,expression,0);
+64830:                   }
+64831:                   if(this.screen != 50)
+64832:                   {
+64833:                      this.MakeSpeech(this.matchPlayer,this.negVisitor,expression,0);
+64834:                   }
+64835:                }
+64836:                else
+64837:                {
+64838:                   if(this.optGamepad > 0 || this.optDevice <= 1)
+64839:                   {
+64840:                      if(this.foc == 1)
+64841:                      {
+64842:                         this.pEyes[this.promoFoc] = 3;
+64843:                      }
+64844:                      if(this.foc == 2)
+64845:                      {
+--- scripts/Game_fla/MainTimeline.as:64897 ---
+64889:                }
+64890:             }
+64891:             if(this.matchPromo != 0 && this.promoTim > 0 && (this.promoLineA != "" || this.promoLineB != ""))
+64892:             {
+64893:                this.DisplayPromo();
+64894:             }
+64895:             else
+64896:             {
+64897:                this.gSpeech.visible = false;
+64898:             }
+64899:             if(this.screen == 50)
+64900:             {
+64901:                if(this.matchPromo > 0 && this.matchPromo < 100)
+64902:                {
+64903:                   if(this.gTanoy.visible == false)
+64904:                   {
+64905:                      this.gTanoy.visible = true;
+64906:                   }
+64907:                   setChildIndex(this.gTanoy,numChildren - 1);
+64908:                   if(this.promoEnded > 0)
+64909:                   {
+--- scripts/Game_fla/MainTimeline.as:64951 ---
+64943:                   this.gPortrait[0] = null;
+64944:                }
+64945:             }
+64946:          }
+64947:       }
+64948:       
+64949:       public function DisplayPromo() : void
+64950:       {
+64951:          if(this.gSpeech.visible == false)
+64952:          {
+64953:             this.gSpeech.visible = true;
+64954:          }
+64955:          setChildIndex(this.gSpeech,numChildren - 1);
+64956:          if(this.promoFoc > 0)
+64957:          {
+64958:             if(this.gSpeech.Mouth.visible == false)
+64959:             {
+64960:                this.gSpeech.Mouth.visible = true;
+64961:             }
+64962:             this.promoTX = (this.pX[this.promoFoc] + this.camX) * this.camZoom - this.screenWidth / 2;
+64963:             this.promoX = this.promoTX;
+--- scripts/Game_fla/MainTimeline.as:64953 ---
+64945:             }
+64946:          }
+64947:       }
+64948:       
+64949:       public function DisplayPromo() : void
+64950:       {
+64951:          if(this.gSpeech.visible == false)
+64952:          {
+64953:             this.gSpeech.visible = true;
+64954:          }
+64955:          setChildIndex(this.gSpeech,numChildren - 1);
+64956:          if(this.promoFoc > 0)
+64957:          {
+64958:             if(this.gSpeech.Mouth.visible == false)
+64959:             {
+64960:                this.gSpeech.Mouth.visible = true;
+64961:             }
+64962:             this.promoTX = (this.pX[this.promoFoc] + this.camX) * this.camZoom - this.screenWidth / 2;
+64963:             this.promoX = this.promoTX;
+64964:             if(this.promoX < -245)
+64965:             {
+
+==============================================================================
+TERM: talk | matches: 5
+--- scripts/Game_fla/MainTimeline.as:67985 ---
+67977:                this.NextStage(1);
+67978:             }
+67979:             this.optionA = "Yes, please heal me!";
+67980:             this.optionB = "No, it will heal naturally.";
+67981:             if(this.negStage == 2 && this.promoTim > 0 && this.promoPage == 1 && this.negVerdict > 0)
+67982:             {
+67983:                this.MakeSpeech(this.promoActor[2],this.promoActor[1],3,481);
+67984:                this.promoLineA = "No problem. I\'m such a good doctor that";
+67985:                this.promoLineB = "I can heal you by simply talking to you!";
+67986:                if(this.promoReact < this.promoPage)
+67987:                {
+67988:                   this.ChangeRelationship(this.promoChar[2],this.promoChar[1],1);
+67989:                   this.pHealth[this.matchPlayer] = 10000;
+67990:                   this.pInjured[this.matchPlayer] = 0;
+67991:                   this.ColourHealthMeter();
+67992:                   this.promoReact = this.promoPage;
+67993:                }
+67994:             }
+67995:             if(this.negStage == 2 && this.promoTim > 0 && this.promoPage == 1 && this.negVerdict < 0)
+67996:             {
+67997:                this.MakeSpeech(this.promoActor[2],this.promoActor[1],1,0);
+--- scripts/Game_fla/MainTimeline.as:73123 ---
+73115:             if(this.promoTim > 0 && this.promoPage == 1)
+73116:             {
+73117:                this.promoLineA = "When this city was first built,";
+73118:                this.promoLineB = "there was only a prison and a school!";
+73119:             }
+73120:             if(this.promoTim > 0 && this.promoPage == 2)
+73121:             {
+73122:                this.promoLineA = "Look up the apps \'Hard Time\' and \'School Days\'";
+73123:                this.promoLineB = "if you don\'t know what I\'m talking about...";
+73124:             }
+73125:             if(this.promoTim > 0 && this.promoPage > 2)
+73126:             {
+73127:                this.pMind[this.matchPlayer] += 100;
+73128:                this.matchPromo = 0;
+73129:             }
+73130:          }
+73131:          if(this.matchPromo == 416)
+73132:          {
+73133:             if(this.promoTim > 0 && this.promoPage == 1)
+73134:             {
+73135:                this.pEyes[this.promoFoc] = 3;
+--- scripts/Game_fla/MainTimeline.as:76232 ---
+76224:             {
+76225:                this.MakeSpeech(this.promoActor[2],this.promoActor[1],3,480);
+76226:                this.promoLineA = "Hey, " + this.promoName[1] + ", did you know that most of";
+76227:                this.promoLineB = "the props you can hold have a second function?";
+76228:             }
+76229:             if(this.promoPage == 2 && this.promoTim > 0)
+76230:             {
+76231:                this.MakeSpeech(this.promoActor[2],this.promoActor[1],1,-5);
+76232:                this.promoLineA = "And I\'m not just talking about how you can";
+76233:                this.promoLineB = "use them to hurt people in inventive ways!";
+76234:             }
+76235:             if(this.promoPage == 3 && this.promoTim > 0)
+76236:             {
+76237:                this.MakeSpeech(this.promoActor[2],this.promoActor[1],2,0);
+76238:                if(this.optDevice >= 2)
+76239:                {
+76240:                   this.stringer = "The (T) button";
+76241:                }
+76242:                else
+76243:                {
+76244:                   this.stringer = "Pressing SPACE BAR";
+--- scripts/Game_fla/MainTimeline.as:76437 ---
+76429:             }
+76430:          }
+76431:          if(this.matchPromo == 616)
+76432:          {
+76433:             if(this.promoPage == 1 && this.promoTim > 0)
+76434:             {
+76435:                this.MakeSpeech(this.promoActor[2],this.promoActor[1],1,0);
+76436:                this.promoLineA = "Hey, " + this.promoName[1] + ", do you ever feel that";
+76437:                this.promoLineB = "the people in this city talk too much?";
+76438:             }
+76439:             if(this.promoPage == 2 && this.promoTim > 0)
+76440:             {
+76441:                this.MakeSpeech(this.promoActor[2],this.promoActor[1],3,0);
+76442:                this.promoLineA = "The good news is that you can skip through";
+76443:                this.promoLineB = "dialogue by simply tapping the speech bubble!";
+76444:                if(this.optGamepad > 0 || this.optDevice <= 1)
+76445:                {
+76446:                   this.promoLineB = "dialogue by simply pressing any command!";
+76447:                }
+76448:             }
+76449:             if(this.promoPage == 3 && this.promoTim > 0)
+--- scripts/Game_fla/MainTimeline.as:79292 ---
+79284:                }
+79285:                if(this.promoThread == 85)
+79286:                {
+79287:                   this.promoLineA = "We\'re just ONE step away from restoring order";
+79288:                   this.promoLineB = "now that we have " + this.DescribeLocation(this.gamLocation) + "! I can\'t wait...";
+79289:                }
+79290:                if(this.promoThread == -87)
+79291:                {
+79292:                   this.promoLineA = "A lot of villains talk about \'ruling the world\',";
+79293:                   this.promoLineB = "but how many actually achieved it like I have?!";
+79294:                }
+79295:                if(this.promoThread == 87)
+79296:                {
+79297:                   this.promoLineA = "At last, order has been restored to every corner";
+79298:                   this.promoLineB = "of the city so that people can live in peace!";
+79299:                }
+79300:                if(Math.abs(this.promoThread) == 87 && this.promoTeam[2] == 0)
+79301:                {
+79302:                   this.promoLineA = "Finally, sanity has been restored to a city";
+79303:                   this.promoLineB = "that used to be intoxicated by your fairytales!";
+79304:                }
