@@ -1,0 +1,49 @@
+name: Analyze Super City SWF
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  decompile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Download original APK from release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download v1.0 --repo "${GITHUB_REPOSITORY}" --pattern "super-city-2-030-64.apk" --dir input
+
+      - name: Extract game files
+        run: |
+          mkdir -p extracted
+          unzip -q input/super-city-2-030-64.apk -d extracted
+          test -f extracted/assets/Game.swf
+          ls -lh extracted/assets/Game.swf
+
+      - name: Download FFDec command-line package
+        run: |
+          mkdir -p ffdec
+          gh release download --repo jindrapetrik/jpexs-decompiler --pattern "ffdec_cli_*.zip" --dir ffdec
+          unzip -q ffdec/ffdec_cli_*.zip -d ffdec/cli
+          find ffdec/cli -maxdepth 3 -type f | head -40
+
+      - name: Export ActionScript sources
+        run: |
+          JAR="$(find ffdec/cli -name 'ffdec-cli.jar' -o -name 'ffdec.jar' | head -1)"
+          test -n "$JAR"
+          mkdir -p analysis-output/scripts
+          java -Xmx5g -jar "$JAR" -export script analysis-output/scripts extracted/assets/Game.swf
+          java -Xmx5g -jar "$JAR" -dumpAS3 extracted/assets/Game.swf > analysis-output/actionscript-index.txt || true
+          grep -RniE "MakeSpeech|LoadSpeechBubble|GetRelationship|ChangeRelationship|GenerateRelationships|SpeechBubble|gSpeech" analysis-output/scripts analysis-output/actionscript-index.txt > analysis-output/speech-references.txt || true
+
+      - name: Upload analysis bundle
+        uses: actions/upload-artifact@v4
+        with:
+          name: super-city-swf-analysis
+          path: analysis-output/
+          if-no-files-found: error
+          retention-days: 14
