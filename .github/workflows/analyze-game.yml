@@ -17,6 +17,11 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
 
+      - name: Verify repository checkout
+        run: |
+          git rev-parse --show-toplevel
+          git status --short
+
       - name: Download original APK from release
         env:
           GH_TOKEN: ${{ github.token }}
