@@ -100,6 +100,47 @@ jobs:
                   for n in range(lo, hi):
                       report.append(f"{n+1:5}: {lines[n][:500]}")
               report.append("")
+          # Include complete input and speech methods, not just short search windows.
+          main = root / "Game_fla" / "MainTimeline.as"
+          if main.exists():
+              src = main.read_text(errors="ignore")
+              wanted = ["TouchBegin", "TouchMove", "TouchRelease", "MousePress", "MouseRelease", "MakeSpeech", "LoadSpeechBubble"]
+              report.append("")
+              report.append("=" * 78)
+              report.append("FULL METHOD BODIES")
+              for name in wanted:
+                  m = re.search(r"public function\\s+" + re.escape(name) + r"\\s*\\([^)]*\\)\\s*:\\s*[^\\n{]+\\{", src)
+                  if not m:
+                      report.append(f"METHOD NOT FOUND: {name}")
+                      continue
+                  start = m.start()
+                  brace = src.find("{", m.start())
+                  depth = 0
+                  end = brace
+                  in_string = None
+                  escaped = False
+                  for pos in range(brace, len(src)):
+                      ch = src[pos]
+                      if in_string:
+                          if escaped:
+                              escaped = False
+                          elif ch == "\\\\":
+                              escaped = True
+                          elif ch == in_string:
+                              in_string = None
+                          continue
+                      if ch in ("'", '"'):
+                          in_string = ch
+                      elif ch == "{":
+                          depth += 1
+                      elif ch == "}":
+                          depth -= 1
+                          if depth == 0:
+                              end = pos + 1
+                              break
+                  report.append(f"--- METHOD {name} ---")
+                  report.extend(src[start:end].splitlines())
+          out.write_text("\\n".join(report), encoding="utf-8")
           out.write_text("\n".join(report), encoding="utf-8")
           print(f"Wrote {out} ({out.stat().st_size} bytes)")
           PY
