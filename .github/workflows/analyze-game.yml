@@ -40,6 +40,60 @@ jobs:
           java -Xmx5g -jar "$JAR" -dumpAS3 extracted/assets/Game.swf > analysis-output/actionscript-index.txt || true
           grep -RniE "MakeSpeech|LoadSpeechBubble|GetRelationship|ChangeRelationship|GenerateRelationships|SpeechBubble|gSpeech" analysis-output/scripts analysis-output/actionscript-index.txt > analysis-output/speech-references.txt || true
 
+      - name: Build NPC interaction investigation report
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+
+          root = Path("analysis-output/scripts")
+          out = Path("analysis-output/npc-interaction-report.txt")
+          files = [p for p in root.rglob("*") if p.is_file() and p.suffix.lower() in {".as", ".txt"}]
+          terms = [
+              "MakeSpeech", "LoadSpeechBubble", "GetRelationship", "ChangeRelationship",
+              "GenerateRelationships", "SpeechBubble", "gSpeech", "MouseEvent",
+              "TouchEvent", "MOUSE_DOWN", "MOUSE_UP", "CLICK", "addEventListener",
+              "mouseDown", "mouseUp", "onPress", "onRelease", "selectedCharacter",
+              "currentCharacter", "targetCharacter", "characterID", "characterId",
+              "characterName", "dialogue", "speech", "talk"
+          ]
+          report = []
+          report.append("SUPER CITY — NPC INTERACTION INVESTIGATION")
+          report.append(f"ActionScript files scanned: {len(files)}")
+          report.append("")
+          report.append("SOURCE FILE INVENTORY (first 300)")
+          report.extend(str(p.relative_to(root)) for p in sorted(files)[:300])
+          report.append("")
+          for term in terms:
+              matches = []
+              for p in files:
+                  try:
+                      lines = p.read_text(errors="ignore").splitlines()
+                  except Exception:
+                      continue
+                  for i, line in enumerate(lines):
+                      if term.lower() in line.lower():
+                          matches.append((p, i, lines))
+              if not matches:
+                  continue
+              report.append("=" * 78)
+              report.append(f"TERM: {term} | matches: {sum(1 for _ in matches)}")
+              seen = set()
+              for p, i, lines in matches[:18]:
+                  key = (str(p), i)
+                  if key in seen:
+                      continue
+                  seen.add(key)
+                  report.append(f"--- {p.relative_to(root)}:{i+1} ---")
+                  lo, hi = max(0, i-8), min(len(lines), i+13)
+                  for n in range(lo, hi):
+                      report.append(f"{n+1:5}: {lines[n][:500]}")
+              report.append("")
+          out.write_text("\n".join(report), encoding="utf-8")
+          print(f"Wrote {out} ({out.stat().st_size} bytes)")
+          PY
+          sed -n '1,220p' analysis-output/npc-interaction-report.txt
+
       - name: Upload analysis bundle
         uses: actions/upload-artifact@v4
         with:
