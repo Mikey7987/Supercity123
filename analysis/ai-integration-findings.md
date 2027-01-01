@@ -13,7 +13,9 @@
 ## Additional click-path trace
 - Outside menu handling, the early gameplay `cClick` use near input/control code is a small top-screen hit region in `GamepadInput` (50–215 px wide and under 50 px high), which triggers the player's taunt/action flow. It is not a general NPC hit test.
 - Other `cClick` consumers are in promo dialogue, editor, setup, and menu screens. These cannot be reused as a world NPC selector.
-- There is no verified generic NPC-tap callback yet. A patch at `TouchInput()` alone would be wrong: it would miss the actual world hit-test and risks interfering with the control scheme.
+- A reusable world-character hit test already exists: `TouchingBody(v, tX, tY, range)`. It checks the character's current limb/body bounds in stage-screen coordinates via `ZoomedX()` / `ZoomedY()` and returns 0 for a miss, 1/2/3 for a hit. This is a much better selector than inventing a radius around `pX/pY`.
+- `TouchInput(cyc)` is called once per frame for the touch-controlled player. `TouchBegin` records the initial stage coordinates in `cTouchSX/SY`; `TouchMove` updates current coordinates; `TouchRelease` clears the touch slot. `cTouchTim` is incremented by `FindGestures()` while a touch is held, so a tap recognizer can reject drags by comparing start and current positions before release.
+- The remaining integration detail is to ensure the tap is not also consumed as a movement/action gesture. The selector should only consider active non-player-controlled character slots (`pActive > 1`, `pControl == 0`), reject ambiguous overlaps, and avoid firing in menu/promo screens.
 
 ## Verified world-coordinate mapping
 - The character renderer places each character's root at `camX + pX[cyc]` and `camY + pY[cyc] - pBounce[cyc]`, then multiplies those coordinates by `camZoom`.
