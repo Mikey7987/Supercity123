@@ -17,6 +17,7 @@ const db = new Database(dbPath);
 db.pragma("journal_mode = WAL");
 db.exec(`
   CREATE TABLE IF NOT EXISTS npc_memory (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
     player_id TEXT NOT NULL,
     npc_id TEXT NOT NULL,
     role TEXT NOT NULL CHECK(role IN ('user','assistant')),
